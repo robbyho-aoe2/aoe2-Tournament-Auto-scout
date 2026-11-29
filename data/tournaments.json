@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:58:20.553159+00:00",
+  "generatedAt": "2026-11-29T15:56:28.048247+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -4272,8 +4272,8 @@
       "url": "https://liquipedia.net/ageofempires/Chilean_Cup/2026",
       "tier": "B-Tier",
       "start": "2026-10-12",
-      "end": "2026-12-02",
-      "prize": null,
+      "end": "2026-11-28",
+      "prize": 436,
       "currency": "USD",
       "organizer": "Ogazjoker",
       "format": "1v1, Round Robin & Single Elimination",
@@ -4281,10 +4281,15 @@
       "type": "Online/Offline",
       "region": "Chile",
       "players": 16,
-      "first": "DreamCl",
-      "second": "Felipe Besitos Ricos",
+      "first": "Whitecourt",
+      "second": "DreamCl",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "Whitecourt": 242.13,
+        "DreamCl": 96.85,
+        "Felipe Besitos Ricos": 72.64,
+        "Jürgen": 24.21
+      }
     },
     {
       "id": "Chilean Invitational Cup",
@@ -4941,11 +4946,11 @@
       "type": "Online",
       "region": "World",
       "players": null,
-      "first": "All the lobby smurfs",
-      "second": "Los Bandoleros",
+      "first": "Ctrl Alt Defeat",
+      "second": "Tacos, Asado and Encebollado",
       "third": "",
       "prizeByPlayer": {
-        "All the lobby smurfs": 450
+        "Ctrl Alt Defeat": 450
       }
     },
     {
@@ -6947,8 +6952,8 @@
       "type": "Online",
       "region": "CIS",
       "players": 12,
-      "first": "OLADUSHEK",
-      "second": "The Beatleman",
+      "first": "The Beatleman",
+      "second": "Scatterbrained",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -16794,8 +16799,8 @@
       "type": "Online",
       "region": "World",
       "players": 11,
-      "first": "Togawa Sakikoi",
-      "second": "Starsky",
+      "first": "Kingofn00b5",
+      "second": "FStalker",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -18041,10 +18046,10 @@
       "currency": "USD",
       "organizer": "aeiouswallow",
       "format": "1v1, Single & Double Elimination",
-      "formatType": "unknown",
+      "formatType": "1v1",
       "type": "Online",
       "region": "Taiwan",
-      "players": null,
+      "players": 41,
       "first": "",
       "second": "",
       "third": "",
@@ -18919,11 +18924,11 @@
       "type": "Offline",
       "region": "Germany",
       "players": 8,
-      "first": "Hera",
-      "second": "Sebastian",
+      "first": "Sebastian",
+      "second": "Liereyy",
       "third": "",
       "prizeByPlayer": {
-        "Hera": 46000
+        "Sebastian": 46000
       }
     },
     {
@@ -19161,23 +19166,23 @@
       "type": "Online/Offline",
       "region": "World",
       "players": null,
-      "first": "Team Vitality",
-      "second": "LingYuan",
+      "first": "Onimaru Esports",
+      "second": "Team Vitality",
       "third": "",
       "prizeByPlayer": {
-        "Sebastian": 1250.0,
-        "Nicov": 1250.0,
-        "ACCM": 1250.0,
         "Lucho": 1250.0,
-        "Terz": 1187.5,
+        "Sebastian": 1250.0,
+        "ACCM": 1250.0,
+        "Nicov": 1250.0,
         "Annotoph": 1187.5,
-        "Target331": 1187.5,
+        "Terz": 1187.5,
         "Running": 1187.5,
+        "Target331": 1187.5,
         "StonePleaseAoE": 1466.6666666666667,
-        "Ciskhan": 1466.6666666666667,
         "The Dragonstar": 1466.6666666666667,
-        "JorDan AoE": 1316.6666666666667,
+        "Ciskhan": 1466.6666666666667,
         "DauT": 1316.6666666666667,
+        "JorDan AoE": 1316.6666666666667,
         "FreakinAndy": 1316.6666666666667,
         "Classicpro": 933.3333333333334,
         "Dark": 933.3333333333334,
@@ -20357,11 +20362,11 @@
       "type": "Online",
       "region": "World",
       "players": 16,
-      "first": "UNLeAsHeD",
-      "second": "Chart",
+      "first": "Daywalker",
+      "second": "L3af",
       "third": "",
       "prizeByPlayer": {
-        "UNLeAsHeD": 200
+        "Daywalker": 200
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:58:20.553159+00:00",
+  "generatedAt": "2026-11-29T15:56:28.048247+00:00",
   "sinceDate": "2020-01-01",
   "games": [
     {
@@ -349364,8 +349364,8 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Georgians",
+      "civ2": "Celts",
       "map": "Immersion",
       "mapTypes": [],
       "winner": null
@@ -391328,6 +391328,191 @@
         "open"
       ],
       "winner": null
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Burgundians",
+      "civ2": "Malay",
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Khitans",
+      "civ2": "Jurchens",
+      "map": "Crownwood",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Dravidians",
+      "map": "Immersion",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Romans",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Armenians",
+      "civ2": "Vikings",
+      "map": "Steppe",
+      "mapTypes": [
+        "nomad",
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Aztecs",
+      "map": "Hollow Woodlands",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Whitecourt",
+      "player2": "DreamCl",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 18:40 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Jürgen",
+      "player2": "Felipe Besitos Ricos",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Romans",
+      "civ2": "Maya",
+      "map": "Hollow Woodlands",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 18:40 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Jürgen",
+      "player2": "Felipe Besitos Ricos",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Khmer",
+      "civ2": "Persians",
+      "map": "Crownwood",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Chilean Cup 2026",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 18:40 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Jürgen",
+      "player2": "Felipe Besitos Ricos",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Jurchens",
+      "civ2": "Malay",
+      "map": "Black Forest",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
     },
     {
       "tournament": "Chilean League 2021: Primera Division",
@@ -472646,6 +472831,950 @@
       "civ1": "Saracens",
       "civ2": null,
       "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Rodrixs",
+      "player2": null,
+      "teammates": [
+        "rama xstar",
+        "Chipmunk",
+        "Eärnur"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Inca",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "rama xstar",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Chipmunk",
+        "Eärnur"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Italians",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Chipmunk",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "rama xstar",
+        "Eärnur"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Bengalis",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Eärnur",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "rama xstar",
+        "Chipmunk"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Portuguese",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Bread Pudding",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Malians",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Armazmar",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Malay",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Collllin",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Lithuanians",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "Collllin"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Berbers",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Rodrixs",
+      "player2": null,
+      "teammates": [
+        "Eärnur",
+        "Chipmunk",
+        "Cima"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Maya",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Eärnur",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Chipmunk",
+        "Cima"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Khmer",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Chipmunk",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Eärnur",
+        "Cima"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Saracens",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Cima",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Eärnur",
+        "Chipmunk"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Khitans",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Bread Pudding",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Burmese",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Armazmar",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Gurjaras",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Collllin",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Jurchens",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "Collllin"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Magyars",
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Cima",
+      "player2": null,
+      "teammates": [
+        "Eärnur",
+        "Chipmunk",
+        "Rodrixs"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Slavs",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Eärnur",
+      "player2": null,
+      "teammates": [
+        "Cima",
+        "Chipmunk",
+        "Rodrixs"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Hindustanis",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Chipmunk",
+      "player2": null,
+      "teammates": [
+        "Cima",
+        "Eärnur",
+        "Rodrixs"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Wei",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Rodrixs",
+      "player2": null,
+      "teammates": [
+        "Cima",
+        "Eärnur",
+        "Chipmunk"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Cumans",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Bread Pudding",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Vietnamese",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Armazmar",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Bulgarians",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Collllin",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Poles",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "Collllin"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Goths",
+      "civ2": null,
+      "map": "Land Nomad",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Rodrixs",
+      "player2": null,
+      "teammates": [
+        "Eärnur",
+        "Chipmunk",
+        "Cima"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Japanese",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Eärnur",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Chipmunk",
+        "Cima"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Byzantines",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Chipmunk",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Eärnur",
+        "Cima"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Romans",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Cima",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Eärnur",
+        "Chipmunk"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Wu",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Armazmar",
+      "player2": null,
+      "teammates": [
+        "Collllin",
+        "develement",
+        "Bread Pudding"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Vikings",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Collllin",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "develement",
+        "Bread Pudding"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Franks",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "Collllin",
+        "Bread Pudding"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Burgundians",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Bread Pudding",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Shu",
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Cima",
+      "player2": null,
+      "teammates": [
+        "Rodrixs",
+        "Chipmunk",
+        "Eärnur"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Bohemians",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Rodrixs",
+      "player2": null,
+      "teammates": [
+        "Cima",
+        "Chipmunk",
+        "Eärnur"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Britons",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Chipmunk",
+      "player2": null,
+      "teammates": [
+        "Cima",
+        "Rodrixs",
+        "Eärnur"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Georgians",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Eärnur",
+      "player2": null,
+      "teammates": [
+        "Cima",
+        "Rodrixs",
+        "Chipmunk"
+      ],
+      "team1": "Tacos, Asado and Encebollado",
+      "team2": "Ctrl Alt Defeat",
+      "civ1": "Sicilians",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Bread Pudding",
+      "player2": null,
+      "teammates": [
+        "Armazmar",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Turks",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Armazmar",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Collllin",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Ethiopians",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Collllin",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "develement"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Celts",
+      "civ2": null,
+      "map": "Murkwood",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Continental Cup: The Nomads",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "Bread Pudding",
+        "Armazmar",
+        "Collllin"
+      ],
+      "team1": "Ctrl Alt Defeat",
+      "team2": "Tacos, Asado and Encebollado",
+      "civ1": "Huns",
+      "civ2": null,
+      "map": "Murkwood",
       "mapTypes": [
         "hybrid",
         "nomad"
@@ -674701,6 +675830,59 @@
         "semi-open"
       ],
       "winner": "2"
+    },
+    {
+      "tournament": "Elysium",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 16:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "The Beatleman",
+      "player2": "Scatterbrained",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Maya",
+      "civ2": "Mapuche",
+      "map": "Marshwood",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Elysium",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 16:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "The Beatleman",
+      "player2": "Scatterbrained",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Persians",
+      "civ2": "Tupi",
+      "map": "Stonefront",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Elysium",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 16:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "The Beatleman",
+      "player2": "Scatterbrained",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Malay",
+      "civ2": "Sax",
+      "map": "Graveyards",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
     },
     {
       "tournament": "Empire Wars Arena Mini-Cup",
@@ -1568738,6 +1569920,61 @@
       "winner": null
     },
     {
+      "tournament": "Sudden Death Showdown III",
+      "tier": "C-Tier",
+      "date": "November 28, 2026 - 15:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Kingofn00b5",
+      "player2": "FStalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Shu",
+      "civ2": "Koreans",
+      "map": "Canals",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Sudden Death Showdown III",
+      "tier": "C-Tier",
+      "date": "November 28, 2026 - 15:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Kingofn00b5",
+      "player2": "FStalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Muisca",
+      "civ2": "Sax",
+      "map": "Sardis",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Sudden Death Showdown III",
+      "tier": "C-Tier",
+      "date": "November 28, 2026 - 15:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Kingofn00b5",
+      "player2": "FStalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Aftermath",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
       "tournament": "Sudden Dessaster",
       "tier": "A-Tier",
       "date": "March 14, 2024 - 14:00 {{abbr/GMT}}",
@@ -1705966,6 +1707203,918 @@
       "winner": null
     },
     {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 6, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "garryvideo",
+      "player2": "Tachibana Omina",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 6, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "garryvideo",
+      "player2": "Tachibana Omina",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 6, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "garryvideo",
+      "player2": "Tachibana Omina",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "TW_mickeylin",
+      "player2": "TomBruce",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "TW_mickeylin",
+      "player2": "TomBruce",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "TW_mickeylin",
+      "player2": "TomBruce",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 2, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "OnlyOuOb",
+      "player2": "不溫柔的人",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 2, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "OnlyOuOb",
+      "player2": "不溫柔的人",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 2, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "OnlyOuOb",
+      "player2": "不溫柔的人",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "PekoPeko",
+      "player2": "酒精百變怪",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "PekoPeko",
+      "player2": "酒精百變怪",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "PekoPeko",
+      "player2": "酒精百變怪",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 5, 2026 - 08:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "298",
+      "player2": "黑貓",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 5, 2026 - 08:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "298",
+      "player2": "黑貓",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 5, 2026 - 08:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "298",
+      "player2": "黑貓",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 5, 2026 - 11:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "令人煩躁的海獺",
+      "player2": "29DUCK",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 5, 2026 - 11:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "令人煩躁的海獺",
+      "player2": "29DUCK",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 5, 2026 - 11:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "令人煩躁的海獺",
+      "player2": "29DUCK",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "November 30, 2026 - 06:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "台灣難波萬",
+      "player2": "zzzzeroaoc",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "November 30, 2026 - 06:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "台灣難波萬",
+      "player2": "zzzzeroaoc",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "November 30, 2026 - 06:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "台灣難波萬",
+      "player2": "zzzzeroaoc",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 1, 2026 - 13:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "photon1921",
+      "player2": "實樂",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 1, 2026 - 13:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "photon1921",
+      "player2": "實樂",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 1, 2026 - 13:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "photon1921",
+      "player2": "實樂",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 1, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
+      "player2": "椎名真晝我婆",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 1, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
+      "player2": "椎名真晝我婆",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 1, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
+      "player2": "椎名真晝我婆",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Kevin10_7414",
+      "player2": "The72",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Kevin10_7414",
+      "player2": "The72",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Kevin10_7414",
+      "player2": "The72",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "星空夜羽",
+      "player2": "三隻小花貓",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "星空夜羽",
+      "player2": "三隻小花貓",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "星空夜羽",
+      "player2": "三隻小花貓",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "肉肉小狗",
+      "player2": "CharlieLoki",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "肉肉小狗",
+      "player2": "CharlieLoki",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "肉肉小狗",
+      "player2": "CharlieLoki",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 12, 2026 - 01:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Ning",
+      "player2": "Bensoncat",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 12, 2026 - 01:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Ning",
+      "player2": "Bensoncat",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 12, 2026 - 01:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Ning",
+      "player2": "Bensoncat",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Kw",
+      "player2": "機會同學",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Kw",
+      "player2": "機會同學",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Kw",
+      "player2": "機會同學",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "LeeChia",
+      "player2": "HanShiba",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "LeeChia",
+      "player2": "HanShiba",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "LeeChia",
+      "player2": "HanShiba",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "liang0312",
+      "player2": "tony528528",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "liang0312",
+      "player2": "tony528528",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "liang0312",
+      "player2": "tony528528",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
       "tournament": "Taiwan Open",
       "tier": "B-Tier",
       "date": "October 2, 2021 - 3:30 {{abbr/GMT}}",
@@ -1811009,6 +1813158,132 @@
     {
       "tournament": "The Garrison 2026",
       "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vikings",
+      "civ2": "Hindustanis",
+      "map": "Altstadt",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Italians",
+      "civ2": "Chinese",
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Poles",
+      "civ2": "Portuguese",
+      "map": "Fortress",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Jurchens",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Wu",
+      "civ2": "Japanese",
+      "map": "Chandalar Lake",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mongols",
+      "civ2": "Maya",
+      "map": "Xingu",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
+      "date": "November 29, 2026 - 12:15 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "Sebastian",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Khmer",
+      "civ2": "Mapuche",
+      "map": "King's Hill",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Garrison 2026",
+      "tier": "S-Tier",
       "date": "November 28, 2026 - 12:15 {{abbr/GMT}}",
       "round": 0,
       "format": "team",
@@ -1850010,6 +1852285,1134 @@
         "open"
       ],
       "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Vikings",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Persians",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Spanish",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Koreans",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Liereyy",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Chinese",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Liereyy",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Huns",
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Lewis"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Poles",
+      "civ2": null,
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Lewis"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Gurjaras",
+      "civ2": null,
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Lewis",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Inca",
+      "civ2": null,
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Tupi",
+      "civ2": null,
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Liereyy",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Franks",
+      "civ2": null,
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Liereyy",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Goths",
+      "civ2": null,
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Lewis",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Tatars",
+      "civ2": null,
+      "map": "Grand Bara",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "Lewis",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Hindustanis",
+      "civ2": null,
+      "map": "Grand Bara",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "Lewis",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Muisca",
+      "civ2": null,
+      "map": "Grand Bara",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Portuguese",
+      "civ2": null,
+      "map": "Grand Bara",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Lithuanians",
+      "civ2": null,
+      "map": "Grand Bara",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Maya",
+      "civ2": null,
+      "map": "Grand Bara",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "Lewis",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Khmer",
+      "civ2": null,
+      "map": "Frontline",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Lewis",
+      "player2": null,
+      "teammates": [
+        "Vinchester",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Bohemians",
+      "civ2": null,
+      "map": "Frontline",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "Vinchester",
+        "Lewis"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Cumans",
+      "civ2": null,
+      "map": "Frontline",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Teutons",
+      "civ2": null,
+      "map": "Frontline",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Ethiopians",
+      "civ2": null,
+      "map": "Frontline",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Mapuche",
+      "civ2": null,
+      "map": "Frontline",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Armenians",
+      "civ2": null,
+      "map": "Enemy Archipelago",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Aztecs",
+      "civ2": null,
+      "map": "Enemy Archipelago",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Celts",
+      "civ2": null,
+      "map": "Enemy Archipelago",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Bulgarians",
+      "civ2": null,
+      "map": "Enemy Archipelago",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Sicilians",
+      "civ2": null,
+      "map": "Enemy Archipelago",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Romans",
+      "civ2": null,
+      "map": "Enemy Archipelago",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Magyars",
+      "civ2": null,
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Dan",
+      "civ2": null,
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Malay",
+      "civ2": null,
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Mongols",
+      "civ2": null,
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Liereyy",
+        "Hearttt"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Var",
+      "civ2": null,
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Liereyy",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Bengalis",
+      "civ2": null,
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Sax",
+      "civ2": null,
+      "map": "Menindee",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Malians",
+      "civ2": null,
+      "map": "Menindee",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Vietnamese",
+      "civ2": null,
+      "map": "Menindee",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Byzantines",
+      "civ2": null,
+      "map": "Menindee",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Burgundians",
+      "civ2": null,
+      "map": "Menindee",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Burmese",
+      "civ2": null,
+      "map": "Menindee",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Georgians",
+      "civ2": null,
+      "map": "Tres Leches",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Britons",
+      "civ2": null,
+      "map": "Tres Leches",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Berbers",
+      "civ2": null,
+      "map": "Tres Leches",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Wei",
+      "civ2": null,
+      "map": "Tres Leches",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Jurchens",
+      "civ2": null,
+      "map": "Tres Leches",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Saracens",
+      "civ2": null,
+      "map": "Tres Leches",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TaToH",
+      "player2": null,
+      "teammates": [
+        "TheViper",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Japanese",
+      "civ2": null,
+      "map": "Crescent",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "TheViper",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "Vinchester"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Turks",
+      "civ2": null,
+      "map": "Crescent",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Vinchester",
+      "player2": null,
+      "teammates": [
+        "TaToH",
+        "TheViper"
+      ],
+      "team1": "Onimaru Capybaras",
+      "team2": "Team Vitality",
+      "civ1": "Shu",
+      "civ2": null,
+      "map": "Crescent",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hearttt",
+      "player2": null,
+      "teammates": [
+        "Hera",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Wu",
+      "civ2": null,
+      "map": "Crescent",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Hera",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Liereyy"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Italians",
+      "civ2": null,
+      "map": "Crescent",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "The League: Division 1",
+      "tier": "S-Tier",
+      "date": "November 28, 2026 - 16:20 {{abbr/GMT}}",
+      "round": 3,
+      "format": "team",
+      "player1": "Liereyy",
+      "player2": null,
+      "teammates": [
+        "Hearttt",
+        "Hera"
+      ],
+      "team1": "Team Vitality",
+      "team2": "Onimaru Capybaras",
+      "civ1": "Dravidians",
+      "civ2": null,
+      "map": "Crescent",
+      "mapTypes": [],
+      "winner": "2"
     },
     {
       "tournament": "The League: Division 2",
@@ -1967227,6 +1970630,254 @@
         "semi-open"
       ],
       "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Goths",
+      "civ2": "Turks",
+      "map": "Golden Swamp",
+      "mapTypes": [
+        "hybrid",
+        "open",
+        "semi-open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Huns",
+      "civ2": "Malians",
+      "map": "Hengehold",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bengalis",
+      "civ2": "Portuguese",
+      "map": "Team Islands",
+      "mapTypes": [
+        "water"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Hindustanis",
+      "civ2": "Saracens",
+      "map": "Fez",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Jurchens",
+      "civ2": "Georgians",
+      "map": "Outcrop",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mongols",
+      "civ2": "Persians",
+      "map": "Acaray",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 14:30 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Spaden",
+      "player2": "MaJoR Kd",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Runestones",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Dravidians",
+      "civ2": "Turks",
+      "map": "Spiral",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Slavs",
+      "civ2": "Vietnamese",
+      "map": "Runestones",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Romans",
+      "civ2": "Teutons",
+      "map": "Hengehold",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Huns",
+      "civ2": "Spanish",
+      "map": "Frisia",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Acaray",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Sunburn",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "November 28, 2026 - 20:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "L3af",
+      "player2": "Daywalker",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Outcrop",
+      "mapTypes": [],
+      "winner": null
     },
     {
       "tournament": "V.Power Cup 2022",
