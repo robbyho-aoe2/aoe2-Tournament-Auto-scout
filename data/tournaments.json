@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:56:28.048247+00:00",
+  "generatedAt": "2026-11-30T19:33:10.303120+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -2857,8 +2857,8 @@
       "type": "Online",
       "region": "Belgium",
       "players": 25,
-      "first": "Antocalyptica",
-      "second": "TheLastBender",
+      "first": "Tuskyreaver",
+      "second": "Dieterkiller",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -3659,7 +3659,7 @@
       "tier": "C-Tier",
       "start": "2026-08-10",
       "end": "2026-12-13",
-      "prize": 150,
+      "prize": 252,
       "currency": "USD",
       "organizer": "Mercado del Age",
       "format": "1v1, Round Robin & Single Elimination",
@@ -3667,20 +3667,24 @@
       "type": "Online",
       "region": "Argentina",
       "players": 10,
-      "first": "LautaLk",
-      "second": "Kvothe",
+      "first": "CaboBV",
+      "second": "LautaLk",
       "third": "",
       "prizeByPlayer": {
-        "Tumber": 18.79,
-        "ElMiller": 18.79,
-        "CesarFight": 18.79,
-        "Kvothe": 18.79,
-        "Tobi": 18.79,
-        "Cachivache": 18.79,
-        "Black Monk": 18.79,
-        "Feyern": 9.4,
-        "RivuxTV": 4.7,
-        "Sszafranko": 4.7
+        "ddx": 37.33,
+        "LautaLk": 37.33,
+        "Tumber": 18.67,
+        "ElMiller": 18.67,
+        "CesarFight": 18.67,
+        "Kvothe": 18.67,
+        "Tobi": 18.67,
+        "Rodrigus": 18.67,
+        "Cachivache": 18.67,
+        "Black Monk": 18.67,
+        "El Ti Rex": 9.33,
+        "Feyern": 9.33,
+        "RivuxTV": 4.67,
+        "Sszafranko": 4.67
       }
     },
     {
@@ -6952,7 +6956,7 @@
       "type": "Online",
       "region": "CIS",
       "players": 12,
-      "first": "The Beatleman",
+      "first": "Kiritastrich",
       "second": "Scatterbrained",
       "third": "",
       "prizeByPlayer": {}
@@ -18924,11 +18928,11 @@
       "type": "Offline",
       "region": "Germany",
       "players": 8,
-      "first": "Sebastian",
-      "second": "Liereyy",
+      "first": "Hera",
+      "second": "Sebastian",
       "third": "",
       "prizeByPlayer": {
-        "Sebastian": 46000
+        "Hera": 46000
       }
     },
     {
@@ -19170,23 +19174,23 @@
       "second": "Team Vitality",
       "third": "",
       "prizeByPlayer": {
+        "Nicov": 1250.0,
         "Lucho": 1250.0,
         "Sebastian": 1250.0,
         "ACCM": 1250.0,
-        "Nicov": 1250.0,
-        "Annotoph": 1187.5,
-        "Terz": 1187.5,
         "Running": 1187.5,
+        "Terz": 1187.5,
+        "Annotoph": 1187.5,
         "Target331": 1187.5,
-        "StonePleaseAoE": 1466.6666666666667,
         "The Dragonstar": 1466.6666666666667,
+        "StonePleaseAoE": 1466.6666666666667,
         "Ciskhan": 1466.6666666666667,
-        "DauT": 1316.6666666666667,
         "JorDan AoE": 1316.6666666666667,
         "FreakinAndy": 1316.6666666666667,
+        "DauT": 1316.6666666666667,
+        "IAnTaGoNiStI": 933.3333333333334,
         "Classicpro": 933.3333333333334,
-        "Dark": 933.3333333333334,
-        "IAnTaGoNiStI": 933.3333333333334
+        "Dark": 933.3333333333334
       }
     },
     {
@@ -20171,6 +20175,26 @@
       "players": 16,
       "first": "Kasva",
       "second": "Cyclops",
+      "third": "",
+      "prizeByPlayer": {}
+    },
+    {
+      "id": "Turkiye Challenge League/3",
+      "name": "Turkiye Challenge League 3",
+      "url": "https://liquipedia.net/ageofempires/Turkiye_Challenge_League/3",
+      "tier": "B-Tier",
+      "start": "2026-12-14",
+      "end": "2027-01-17",
+      "prize": null,
+      "currency": "USD",
+      "organizer": "YuYa_AoE",
+      "format": "League + Single-elimination playoffs",
+      "formatType": "unknown",
+      "type": "Online",
+      "region": "Turkey",
+      "players": 16,
+      "first": "",
+      "second": "",
       "third": "",
       "prizeByPlayer": {}
     },
