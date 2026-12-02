@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:33:10.303120+00:00",
+  "generatedAt": "2026-12-02T02:46:47.607055+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3491,7 +3491,7 @@
       "url": "https://liquipedia.net/ageofempires/CZ/SK_AoE_Liga/3v3",
       "tier": "C-Tier",
       "start": "2026-09-15",
-      "end": "2026-11-30",
+      "end": "2026-12-13",
       "prize": null,
       "currency": "USD",
       "organizer": "SponQbob",
@@ -3671,20 +3671,20 @@
       "second": "LautaLk",
       "third": "",
       "prizeByPlayer": {
-        "ddx": 37.33,
-        "LautaLk": 37.33,
-        "Tumber": 18.67,
-        "ElMiller": 18.67,
-        "CesarFight": 18.67,
-        "Kvothe": 18.67,
-        "Tobi": 18.67,
-        "Rodrigus": 18.67,
-        "Cachivache": 18.67,
-        "Black Monk": 18.67,
-        "El Ti Rex": 9.33,
-        "Feyern": 9.33,
-        "RivuxTV": 4.67,
-        "Sszafranko": 4.67
+        "ddx": 37.27,
+        "LautaLk": 37.27,
+        "Tumber": 18.63,
+        "ElMiller": 18.63,
+        "CesarFight": 18.63,
+        "Kvothe": 18.63,
+        "Tobi": 18.63,
+        "Rodrigus": 18.63,
+        "Cachivache": 18.63,
+        "Black Monk": 18.63,
+        "El Ti Rex": 9.32,
+        "Feyern": 9.32,
+        "RivuxTV": 4.66,
+        "Sszafranko": 4.66
       }
     },
     {
@@ -4343,7 +4343,7 @@
       "url": "https://liquipedia.net/ageofempires/China_Zhongsheng_Group_International_Invitational/2026/November",
       "tier": "B-Tier",
       "start": "2026-11-16",
-      "end": "2026-11-29",
+      "end": "2026-12-06",
       "prize": 300,
       "currency": "USD",
       "organizer": "CN ZhongSheng",
@@ -4352,11 +4352,11 @@
       "type": "Online",
       "region": "World",
       "players": 8,
-      "first": "StonePleaseAoE",
-      "second": "Mihai06",
+      "first": "Demon",
+      "second": "Chart",
       "third": "",
       "prizeByPlayer": {
-        "StonePleaseAoE": 300
+        "Demon": 300
       }
     },
     {
@@ -6956,8 +6956,8 @@
       "type": "Online",
       "region": "CIS",
       "players": 12,
-      "first": "Kiritastrich",
-      "second": "Scatterbrained",
+      "first": "Wide",
+      "second": "Lamo",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -18054,8 +18054,8 @@
       "type": "Online",
       "region": "Taiwan",
       "players": 41,
-      "first": "",
-      "second": "",
+      "first": "游樂比",
+      "second": "椎名真晝我婆",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -20182,7 +20182,7 @@
       "id": "Turkiye Challenge League/3",
       "name": "Turkiye Challenge League 3",
       "url": "https://liquipedia.net/ageofempires/Turkiye_Challenge_League/3",
-      "tier": "B-Tier",
+      "tier": "C-Tier",
       "start": "2026-12-14",
       "end": "2027-01-17",
       "prize": null,
