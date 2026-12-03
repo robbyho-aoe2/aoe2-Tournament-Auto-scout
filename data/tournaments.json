@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:46:47.607055+00:00",
+  "generatedAt": "2026-12-03T07:36:58.137835+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3647,7 +3647,7 @@
       "type": "Online",
       "region": "Argentina",
       "players": 10,
-      "first": "Lucho",
+      "first": "Biry",
       "second": "Carbo",
       "third": "",
       "prizeByPlayer": {}
@@ -3659,7 +3659,7 @@
       "tier": "C-Tier",
       "start": "2026-08-10",
       "end": "2026-12-13",
-      "prize": 252,
+      "prize": null,
       "currency": "USD",
       "organizer": "Mercado del Age",
       "format": "1v1, Round Robin & Single Elimination",
@@ -3670,22 +3670,7 @@
       "first": "CaboBV",
       "second": "LautaLk",
       "third": "",
-      "prizeByPlayer": {
-        "ddx": 37.27,
-        "LautaLk": 37.27,
-        "Tumber": 18.63,
-        "ElMiller": 18.63,
-        "CesarFight": 18.63,
-        "Kvothe": 18.63,
-        "Tobi": 18.63,
-        "Rodrigus": 18.63,
-        "Cachivache": 18.63,
-        "Black Monk": 18.63,
-        "El Ti Rex": 9.32,
-        "Feyern": 9.32,
-        "RivuxTV": 4.66,
-        "Sszafranko": 4.66
-      }
+      "prizeByPlayer": {}
     },
     {
       "id": "Carry Me Or Die",
@@ -12994,14 +12979,16 @@
       "currency": "USD",
       "organizer": "Nacho_AoE",
       "format": "1v1",
-      "formatType": "unknown",
+      "formatType": "1v1",
       "type": "Online",
       "region": "World",
       "players": 24,
-      "first": "",
-      "second": "",
+      "first": "Lewis",
+      "second": "Classicpro",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "Lewis": 10000
+      }
     },
     {
       "id": "Nations Cup Console",
@@ -17788,14 +17775,16 @@
       "currency": "USD",
       "organizer": "T90Official",
       "format": "1v1, Single Elimination",
-      "formatType": "unknown",
+      "formatType": "1v1",
       "type": "Online",
       "region": "World",
       "players": 80,
-      "first": "",
-      "second": "",
+      "first": "DanMT",
+      "second": "El Matador",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "DanMT": 2200
+      }
     },
     {
       "id": "T90 Titans League/6/Platinum League",
