@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:36:58.137835+00:00",
+  "generatedAt": "2026-12-04T15:11:40.416061+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3647,8 +3647,8 @@
       "type": "Online",
       "region": "Argentina",
       "players": 10,
-      "first": "Biry",
-      "second": "Carbo",
+      "first": "Rodrixs",
+      "second": "Biry",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -5799,7 +5799,7 @@
       "region": "Mexico",
       "players": 48,
       "first": "KingstoNe",
-      "second": "MrOsoVC8",
+      "second": "Mauricioae13",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -16790,7 +16790,7 @@
       "type": "Online",
       "region": "World",
       "players": 11,
-      "first": "Kingofn00b5",
+      "first": "HaraKiri",
       "second": "FStalker",
       "third": "",
       "prizeByPlayer": {}
@@ -17779,11 +17779,11 @@
       "type": "Online",
       "region": "World",
       "players": 80,
-      "first": "DanMT",
-      "second": "El Matador",
+      "first": "Mentalist",
+      "second": "Bubbagump",
       "third": "",
       "prizeByPlayer": {
-        "DanMT": 2200
+        "Mentalist": 2200
       }
     },
     {
@@ -20375,11 +20375,11 @@
       "type": "Online",
       "region": "World",
       "players": 16,
-      "first": "Daywalker",
-      "second": "L3af",
+      "first": "Frost 9",
+      "second": "Zayu",
       "third": "",
       "prizeByPlayer": {
-        "Daywalker": 200
+        "Frost 9": 200
       }
     },
     {
