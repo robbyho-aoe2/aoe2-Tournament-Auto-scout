@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:11:40.416061+00:00",
+  "generatedAt": "2026-12-05T15:59:15.044934+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3647,8 +3647,8 @@
       "type": "Online",
       "region": "Argentina",
       "players": 10,
-      "first": "Rodrixs",
-      "second": "Biry",
+      "first": "Monoz",
+      "second": "Carbo",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -3658,8 +3658,8 @@
       "url": "https://liquipedia.net/ageofempires/Campeonato_Argentino_AoE/1/Segunda_División",
       "tier": "C-Tier",
       "start": "2026-08-10",
-      "end": "2026-12-13",
-      "prize": null,
+      "end": "2026-12-05",
+      "prize": 370,
       "currency": "USD",
       "organizer": "Mercado del Age",
       "format": "1v1, Round Robin & Single Elimination",
@@ -3668,9 +3668,26 @@
       "region": "Argentina",
       "players": 10,
       "first": "CaboBV",
-      "second": "LautaLk",
+      "second": "Tatengue",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "CaboBV": 74.04,
+        "Tatengue": 46.28,
+        "ddx": 37.02,
+        "LautaLk": 37.02,
+        "Tumber": 18.51,
+        "ElMiller": 18.51,
+        "CesarFight": 18.51,
+        "Kvothe": 18.51,
+        "Tobi": 18.51,
+        "Rodrigus": 18.51,
+        "Cachivache": 18.51,
+        "Black Monk": 18.51,
+        "El Ti Rex": 9.26,
+        "Feyern": 9.26,
+        "RivuxTV": 4.63,
+        "Sszafranko": 4.63
+      }
     },
     {
       "id": "Carry Me Or Die",
@@ -12983,11 +13000,11 @@
       "type": "Online",
       "region": "World",
       "players": 24,
-      "first": "Lewis",
-      "second": "Classicpro",
+      "first": "Lucho",
+      "second": "StonePleaseAoE",
       "third": "",
       "prizeByPlayer": {
-        "Lewis": 10000
+        "Lucho": 10000
       }
     },
     {
