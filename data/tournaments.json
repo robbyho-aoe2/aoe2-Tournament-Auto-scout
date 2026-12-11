@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:04:39.210515+00:00",
+  "generatedAt": "2026-12-11T23:51:01.337663+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3639,7 +3639,7 @@
       "tier": "B-Tier",
       "start": "2026-11-20",
       "end": "2026-12-13",
-      "prize": 474,
+      "prize": null,
       "currency": "USD",
       "organizer": "Mercado del Age",
       "format": "1v1, Round Robin & Single Elimination",
@@ -3650,14 +3650,7 @@
       "first": "Lucho",
       "second": "Pela",
       "third": "",
-      "prizeByPlayer": {
-        "Capoch": 92.34,
-        "Pela": 92.34,
-        "Nahuel05": 80.03,
-        "Rodrixs": 80.03,
-        "Biry": 67.71,
-        "Twigg": 61.56
-      }
+      "prizeByPlayer": {}
     },
     {
       "id": "Campeonato Argentino AoE/1/Primera División/Relegation",
@@ -3665,7 +3658,7 @@
       "url": "https://liquipedia.net/ageofempires/Campeonato_Argentino_AoE/1/Primera_División/Relegation",
       "tier": "B-Tier",
       "start": "2026-12-08",
-      "end": "2026-12-12",
+      "end": "2026-12-17",
       "prize": null,
       "currency": "USD",
       "organizer": "Mercado del Age",
@@ -13087,11 +13080,11 @@
       "type": "Online",
       "region": "World",
       "players": 24,
-      "first": "Sora Kuma",
-      "second": "KingstoNe",
+      "first": "ACCM",
+      "second": "FreakinAndy",
       "third": "",
       "prizeByPlayer": {
-        "Sora Kuma": 10000
+        "ACCM": 10000
       }
     },
     {
@@ -20479,11 +20472,11 @@
       "type": "Online",
       "region": "World",
       "players": 16,
-      "first": "FreakinAndy",
-      "second": "FreakinChris",
+      "first": "FreakinChris",
+      "second": "Spaden",
       "third": "",
       "prizeByPlayer": {
-        "FreakinAndy": 200
+        "FreakinChris": 200
       }
     },
     {
