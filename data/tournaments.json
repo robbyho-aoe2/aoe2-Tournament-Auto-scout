@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:51:01.337663+00:00",
+  "generatedAt": "2026-12-12T22:34:14.851122+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -2857,8 +2857,8 @@
       "type": "Online",
       "region": "Belgium",
       "players": 25,
-      "first": "Antocalyptica",
-      "second": "Big Boy",
+      "first": "Big Bob",
+      "second": "Tuskyreaver",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -3639,7 +3639,7 @@
       "tier": "B-Tier",
       "start": "2026-11-20",
       "end": "2026-12-13",
-      "prize": null,
+      "prize": 331,
       "currency": "USD",
       "organizer": "Mercado del Age",
       "format": "1v1, Round Robin & Single Elimination",
@@ -3650,7 +3650,12 @@
       "first": "Lucho",
       "second": "Pela",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "Capoch": 91.82,
+        "Pela": 91.82,
+        "Biry": 79.58,
+        "Twigg": 67.34
+      }
     },
     {
       "id": "Campeonato Argentino AoE/1/Primera División/Relegation",
@@ -4385,7 +4390,7 @@
       "url": "https://liquipedia.net/ageofempires/China_Zhongsheng_Group_International_Invitational/2026/November",
       "tier": "B-Tier",
       "start": "2026-11-16",
-      "end": "2026-12-12",
+      "end": "2026-12-07",
       "prize": 300,
       "currency": "USD",
       "organizer": "CN ZhongSheng",
@@ -9088,9 +9093,9 @@
       }
     },
     {
-      "id": "House of Capricorn",
-      "name": "House of Capricorn",
-      "url": "https://liquipedia.net/ageofempires/House_of_Capricorn",
+      "id": "House of Capricorn 1",
+      "name": "House of Capricorn 1",
+      "url": "https://liquipedia.net/ageofempires/House_of_Capricorn_1",
       "tier": "C-Tier",
       "start": "2023-10-01",
       "end": "2023-12-02",
@@ -13080,11 +13085,11 @@
       "type": "Online",
       "region": "World",
       "players": 24,
-      "first": "ACCM",
-      "second": "FreakinAndy",
+      "first": "Yo",
+      "second": "Sora Kuma",
       "third": "",
       "prizeByPlayer": {
-        "ACCM": 10000
+        "Yo": 10000
       }
     },
     {
@@ -17876,11 +17881,11 @@
       "type": "Online",
       "region": "World",
       "players": 80,
-      "first": "Lamo",
-      "second": "Clearlove",
+      "first": "Benanji",
+      "second": "Tomate",
       "third": "",
       "prizeByPlayer": {
-        "Lamo": 2200
+        "Benanji": 2200
       }
     },
     {

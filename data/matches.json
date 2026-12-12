@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:51:01.337663+00:00",
+  "generatedAt": "2026-12-12T22:34:14.851122+00:00",
   "sinceDate": "2020-01-01",
   "games": [
     {
@@ -277577,6 +277577,57 @@
     {
       "tournament": "BELCup 2026",
       "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Big Bob",
+      "player2": "Tuskyreaver",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Chinese",
+      "civ2": "Lithuanians",
+      "map": "Beringen",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Big Bob",
+      "player2": "Tuskyreaver",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vikings",
+      "civ2": "Varangians",
+      "map": "Elisabetheiland",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Big Bob",
+      "player2": "Tuskyreaver",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Dravidians",
+      "civ2": "Georgians",
+      "map": "Verdronken Land",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
       "date": "December 8, 2026 - 19:15 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -277826,6 +277877,108 @@
       "civ1": "Danes",
       "civ2": "Malay",
       "map": "Elisabetheiland",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "The Barbarian",
+      "player2": "Kastaar",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Ethiopians",
+      "civ2": "Sicilians",
+      "map": "Doel",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "The Barbarian",
+      "player2": "Kastaar",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Byzantines",
+      "civ2": "Georgians",
+      "map": "Laken",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "The Barbarian",
+      "player2": "Kastaar",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Hindustanis",
+      "civ2": "Persians",
+      "map": "Waterloo",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Mr.Bunny",
+      "player2": "Pornstar Ernst",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Koreans",
+      "civ2": "Vikings",
+      "map": "Verdronken Land",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Mr.Bunny",
+      "player2": "Pornstar Ernst",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Tatars",
+      "civ2": "Ethiopians",
+      "map": "Waterloo",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Mr.Bunny",
+      "player2": "Pornstar Ernst",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Armenians",
+      "civ2": "Shu",
+      "map": "Doel",
       "mapTypes": [],
       "winner": "1"
     },
@@ -851724,7 +851877,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 10, 2023 - 1:00 {{abbr/GMT}}",
       "round": 1,
@@ -851741,7 +851894,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 10, 2023 - 1:00 {{abbr/GMT}}",
       "round": 1,
@@ -851758,7 +851911,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 12, 2023 - 21:30 {{abbr/GMT}}",
       "round": 1,
@@ -851775,7 +851928,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 12, 2023 - 21:30 {{abbr/GMT}}",
       "round": 1,
@@ -851792,7 +851945,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 07, 2023 - 2:00 {{abbr/GMT}}",
       "round": 1,
@@ -851809,7 +851962,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 07, 2023 - 2:00 {{abbr/GMT}}",
       "round": 1,
@@ -851826,7 +851979,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 10, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851843,7 +851996,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 10, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851860,7 +852013,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 10, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851877,7 +852030,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 07, 2023 - 21:00 {{abbr/GMT}}",
       "round": 1,
@@ -851894,7 +852047,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 07, 2023 - 21:00 {{abbr/GMT}}",
       "round": 1,
@@ -851911,7 +852064,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 17, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851928,7 +852081,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 17, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851945,7 +852098,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 11, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851962,7 +852115,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 11, 2023 - 0:00 {{abbr/GMT}}",
       "round": 1,
@@ -851979,7 +852132,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 26, 2023",
       "round": 2,
@@ -851996,7 +852149,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 26, 2023",
       "round": 2,
@@ -852013,7 +852166,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 16, 2023 - 1:00 {{abbr/GMT}}",
       "round": 2,
@@ -852030,7 +852183,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 16, 2023 - 1:00 {{abbr/GMT}}",
       "round": 2,
@@ -852047,7 +852200,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 20, 2023 - 19:45 {{abbr/GMT}}",
       "round": 2,
@@ -852064,7 +852217,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 20, 2023 - 19:45 {{abbr/GMT}}",
       "round": 2,
@@ -852081,7 +852234,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 18, 2023 - 1:00 {{abbr/GMT}}",
       "round": 2,
@@ -852098,7 +852251,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 18, 2023 - 1:00 {{abbr/GMT}}",
       "round": 2,
@@ -852115,7 +852268,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 18, 2023 - 1:00 {{abbr/GMT}}",
       "round": 2,
@@ -852132,7 +852285,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "November 19, 2023 - 23:00 {{abbr/GMT}}",
       "round": 3,
@@ -852149,7 +852302,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "November 19, 2023 - 23:00 {{abbr/GMT}}",
       "round": 3,
@@ -852166,7 +852319,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 21, 2023 - 21:00 {{abbr/GMT}}",
       "round": 3,
@@ -852183,7 +852336,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "October 21, 2023 - 21:00 {{abbr/GMT}}",
       "round": 3,
@@ -852200,7 +852353,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "December 2, 2023 - 2:15 {{abbr/GMT}}",
       "round": 4,
@@ -852217,7 +852370,7 @@
       "winner": "1"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "December 2, 2023 - 2:15 {{abbr/GMT}}",
       "round": 4,
@@ -852234,7 +852387,7 @@
       "winner": "2"
     },
     {
-      "tournament": "House of Capricorn",
+      "tournament": "House of Capricorn 1",
       "tier": "C-Tier",
       "date": "December 2, 2023 - 2:15 {{abbr/GMT}}",
       "round": 4,
@@ -1131118,6 +1131271,100 @@
       "map": "Fortress",
       "mapTypes": [
         "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Yo",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bulgarians",
+      "civ2": "Wei",
+      "map": "Hideout",
+      "mapTypes": [
+        "chaotic",
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Yo",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Poles",
+      "civ2": "Sax",
+      "map": "Fortress",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Yo",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Koreans",
+      "civ2": "Vietnamese",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Yo",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Georgians",
+      "map": "Arabian Desert",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Yo",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mongols",
+      "civ2": "Maya",
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
       ],
       "winner": null
     },
@@ -1702252,6 +1702499,98 @@
     {
       "tournament": "T90 Titans League 6: Bronze League",
       "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "DeaKer",
+      "player2": "The Illusionist",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Burgundians",
+      "civ2": "Hindustanis",
+      "map": "Dzimbabwe",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "DeaKer",
+      "player2": "The Illusionist",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Celts",
+      "civ2": "Dravidians",
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "DeaKer",
+      "player2": "The Illusionist",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Bypass",
+      "mapTypes": [
+        "semi-open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "DeaKer",
+      "player2": "The Illusionist",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Monocle",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "DeaKer",
+      "player2": "The Illusionist",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
       "date": "December 03, 2026 - 10:00 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -1703408,6 +1703747,95 @@
     {
       "tournament": "T90 Titans League 6: Bronze League",
       "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "Togawa Sakikoi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Var",
+      "civ2": "Khmer",
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "Togawa Sakikoi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Georgians",
+      "civ2": "Tupi",
+      "map": "Dzimbabwe",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "Togawa Sakikoi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bengalis",
+      "civ2": "Armenians",
+      "map": "Coast Arena",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "Togawa Sakikoi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Quarry",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "Togawa Sakikoi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "High Tides",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
       "date": "December 5, 2026 - 21:00 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -1703674,6 +1704102,96 @@
       "map": "Monocle",
       "mapTypes": [],
       "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Babaorum",
+      "player2": "Pela",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Armenians",
+      "civ2": "Georgians",
+      "map": "High Tides",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Babaorum",
+      "player2": "Pela",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Maya",
+      "civ2": "Muisca",
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Babaorum",
+      "player2": "Pela",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Khmer",
+      "civ2": "Wei",
+      "map": "Dzimbabwe",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Babaorum",
+      "player2": "Pela",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Dan",
+      "civ2": "Vikings",
+      "map": "Northern Crossings",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Babaorum",
+      "player2": "Pela",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Coast Arena",
+      "mapTypes": [],
+      "winner": null
     },
     {
       "tournament": "T90 Titans League 6: Bronze League",
@@ -1703948,6 +1704466,102 @@
       "map": "Seychelles",
       "mapTypes": [],
       "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "CC",
+      "player2": "Salsicciotto1999",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Maya",
+      "civ2": "Persians",
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "CC",
+      "player2": "Salsicciotto1999",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Chinese",
+      "civ2": "Khmer",
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "CC",
+      "player2": "Salsicciotto1999",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Spanish",
+      "civ2": "Turks",
+      "map": "Bypass",
+      "mapTypes": [
+        "semi-open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "CC",
+      "player2": "Salsicciotto1999",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Dravidians",
+      "map": "High Tides",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "CC",
+      "player2": "Salsicciotto1999",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Valley",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": null
     },
     {
       "tournament": "T90 Titans League 6: Bronze League",
@@ -1704675,6 +1705289,96 @@
     {
       "tournament": "T90 Titans League 6: Bronze League",
       "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Rodrixs",
+      "player2": "Manuel",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Armenians",
+      "civ2": "Romans",
+      "map": "Monocle",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Rodrixs",
+      "player2": "Manuel",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Wei",
+      "civ2": "Celts",
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Rodrixs",
+      "player2": "Manuel",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Georgians",
+      "civ2": "Tatars",
+      "map": "Reverse Acropolis",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Rodrixs",
+      "player2": "Manuel",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Seychelles",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 19:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Rodrixs",
+      "player2": "Manuel",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
       "date": "December 7, 2026 - 13:00 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -1704923,6 +1705627,100 @@
       "map": "Monocle",
       "mapTypes": [],
       "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:30 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "XuanLv",
+      "player2": "Dziamdziak",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Huns",
+      "civ2": "Dravidians",
+      "map": "Stranded",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:30 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "XuanLv",
+      "player2": "Dziamdziak",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bengalis",
+      "civ2": "Koreans",
+      "map": "Coast Arena",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:30 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "XuanLv",
+      "player2": "Dziamdziak",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Magyars",
+      "map": "High Tides",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:30 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "XuanLv",
+      "player2": "Dziamdziak",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:30 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "XuanLv",
+      "player2": "Dziamdziak",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Mudflow",
+      "mapTypes": [
+        "water"
+      ],
+      "winner": null
     },
     {
       "tournament": "T90 Titans League 6: Bronze League",
@@ -1705285,6 +1706083,93 @@
       "civ1": null,
       "civ2": null,
       "map": "Monocle",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Benanji",
+      "player2": "Tomate",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Koreans",
+      "civ2": "Bengalis",
+      "map": "Coast Arena",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Benanji",
+      "player2": "Tomate",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Tupi",
+      "civ2": "Romans",
+      "map": "Mudflow",
+      "mapTypes": [
+        "water"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Benanji",
+      "player2": "Tomate",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Dravidians",
+      "civ2": "Wu",
+      "map": "African River",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Benanji",
+      "player2": "Tomate",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Seychelles",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 12, 2026 - 10:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Benanji",
+      "player2": "Tomate",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Dzimbabwe",
       "mapTypes": [],
       "winner": null
     },
@@ -1718405,7 +1719290,7 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "December 12, 2026 - 13:00 {{abbr/GMT}}",
+      "date": "December 12, 2026 - 14:00 {{abbr/GMT}}",
       "round": 2,
       "format": "1v1",
       "player1": "Kevin10_7414",
@@ -1718413,18 +1719298,18 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Malay",
+      "civ2": "Japanese",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "December 12, 2026 - 13:00 {{abbr/GMT}}",
+      "date": "December 12, 2026 - 14:00 {{abbr/GMT}}",
       "round": 2,
       "format": "1v1",
       "player1": "Kevin10_7414",
@@ -1718432,18 +1719317,18 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Sax",
+      "civ2": "Cumans",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "December 12, 2026 - 13:00 {{abbr/GMT}}",
+      "date": "December 12, 2026 - 14:00 {{abbr/GMT}}",
       "round": 2,
       "format": "1v1",
       "player1": "Kevin10_7414",
@@ -1718470,13 +1719355,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Wei",
+      "civ2": "Burmese",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1718489,13 +1719374,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Shu",
+      "civ2": "Dan",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1718755,13 +1719640,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Mongols",
+      "civ2": "Koreans",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1718774,13 +1719659,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Shu",
+      "civ2": "Burgundians",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "2"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1718793,13 +1719678,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Khitans",
+      "civ2": "Teutons",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1718812,13 +1719697,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Wei",
+      "civ2": "Shu",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1718831,13 +1719716,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Tupi",
+      "civ2": "Mongols",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1719263,8 +1720148,179 @@
       "date": "2026-11-30",
       "round": 3,
       "format": "1v1",
-      "player1": "Rayz",
-      "player2": "CharlieLoki",
+      "player1": "Blve",
+      "player2": "Kevin10_7414",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Kevin10_7414",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Kevin10_7414",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Kevin10_7414",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Kevin10_7414",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "星空夜羽",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "星空夜羽",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "星空夜羽",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "星空夜羽",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "星空夜羽",
       "teammates": [],
       "team1": null,
       "team2": null,
@@ -1719356,6 +1720412,120 @@
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
       "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Rayz",
+      "player2": "CharlieLoki",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Tank20089",
+      "player2": "Kw",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Tank20089",
+      "player2": "Kw",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Tank20089",
+      "player2": "Kw",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Tank20089",
+      "player2": "Kw",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Tank20089",
+      "player2": "Kw",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 17, 2026 - 12:00 {{abbr/GMT}}",
       "round": 3,
       "format": "1v1",
       "player1": "Navvy",
@@ -1719374,7 +1720544,7 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "2026-11-30",
+      "date": "December 17, 2026 - 12:00 {{abbr/GMT}}",
       "round": 3,
       "format": "1v1",
       "player1": "Navvy",
@@ -1719393,7 +1720563,7 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "2026-11-30",
+      "date": "December 17, 2026 - 12:00 {{abbr/GMT}}",
       "round": 3,
       "format": "1v1",
       "player1": "Navvy",
@@ -1719412,7 +1720582,7 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "2026-11-30",
+      "date": "December 17, 2026 - 12:00 {{abbr/GMT}}",
       "round": 3,
       "format": "1v1",
       "player1": "Navvy",
@@ -1719431,7 +1720601,7 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "2026-11-30",
+      "date": "December 17, 2026 - 12:00 {{abbr/GMT}}",
       "round": 3,
       "format": "1v1",
       "player1": "Navvy",
@@ -1836874,798 +1838044,6 @@
     {
       "tournament": "The Great Clownage",
       "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Fost",
-      "player2": null,
-      "teammates": [
-        "Feisty",
-        "Yuki"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Bengalis",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Feisty",
-      "player2": null,
-      "teammates": [
-        "Fost",
-        "Yuki"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Wei",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Yuki",
-      "player2": null,
-      "teammates": [
-        "Fost",
-        "Feisty"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Hindustanis",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Antymon",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Gurjaras",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Klobaska",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Franks",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "v",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "Klobaska"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Mapuche",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Yuki",
-      "player2": null,
-      "teammates": [
-        "Feisty",
-        "Smokealot"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Lithuanians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Feisty",
-      "player2": null,
-      "teammates": [
-        "Yuki",
-        "Smokealot"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Muisca",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Smokealot",
-      "player2": null,
-      "teammates": [
-        "Yuki",
-        "Feisty"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Japanese",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Klobaska",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Bulgarians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Antymon",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Shu",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "v",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "Antymon"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Burmese",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Yuki",
-      "player2": null,
-      "teammates": [
-        "Smokealot",
-        "Feisty"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Var",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Smokealot",
-      "player2": null,
-      "teammates": [
-        "Yuki",
-        "Feisty"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Saracens",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Feisty",
-      "player2": null,
-      "teammates": [
-        "Yuki",
-        "Smokealot"
-      ],
-      "team1": "Team Loris",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Ethiopians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Klobaska",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Burgundians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Antymon",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Armenians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "December 7, 2026 - 21:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "v",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "Antymon"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "Team Loris",
-      "civ1": "Georgians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Klobaska",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Goths",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Antymon",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Tatars",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "v",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "Antymon"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Burmese",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "develement",
-      "player2": null,
-      "teammates": [
-        "calypso1119",
-        "Arcy"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Aztecs",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "calypso1119",
-      "player2": null,
-      "teammates": [
-        "develement",
-        "Arcy"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Burgundians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Arcy",
-      "player2": null,
-      "teammates": [
-        "develement",
-        "calypso1119"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Shu",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Klobaska",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Khmer",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Antymon",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Maya",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "v",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "Antymon"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Turks",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "develement",
-      "player2": null,
-      "teammates": [
-        "calypso1119",
-        "Arcy"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Slavs",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "calypso1119",
-      "player2": null,
-      "teammates": [
-        "develement",
-        "Arcy"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Teutons",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Arcy",
-      "player2": null,
-      "teammates": [
-        "develement",
-        "calypso1119"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Dravidians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Klobaska",
-      "player2": null,
-      "teammates": [
-        "Antymon",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Huns",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Antymon",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "v"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Bengalis",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "v",
-      "player2": null,
-      "teammates": [
-        "Klobaska",
-        "Antymon"
-      ],
-      "team1": "Šašek's Nightmare",
-      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "civ1": "Romans",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "1"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "develement",
-      "player2": null,
-      "teammates": [
-        "calypso1119",
-        "Arcy"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Jurchens",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "calypso1119",
-      "player2": null,
-      "teammates": [
-        "develement",
-        "Arcy"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Georgians",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
-      "date": "November 29, 2026 - 17:00 {{abbr/GMT}}",
-      "round": 0,
-      "format": "team",
-      "player1": "Arcy",
-      "player2": null,
-      "teammates": [
-        "develement",
-        "calypso1119"
-      ],
-      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "team2": "Šašek's Nightmare",
-      "civ1": "Byzantines",
-      "civ2": null,
-      "map": "Arena",
-      "mapTypes": [
-        "closed"
-      ],
-      "winner": "2"
-    },
-    {
-      "tournament": "The Great Clownage",
-      "tier": "C-Tier",
       "date": "November 22, 2026 - 18:00 {{abbr/GMT}}",
       "round": 0,
       "format": "team",
@@ -1838854,6 +1839232,402 @@
     {
       "tournament": "The Great Clownage",
       "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Antymon",
+      "player2": null,
+      "teammates": [
+        "Klobaska",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Tatars",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Klobaska",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Goths",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "v",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "Klobaska"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Burmese",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "calypso1119",
+      "player2": null,
+      "teammates": [
+        "develement",
+        "Arcy"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Burmese",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "calypso1119",
+        "Arcy"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Aztecs",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Arcy",
+      "player2": null,
+      "teammates": [
+        "calypso1119",
+        "develement"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Shu",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Antymon",
+      "player2": null,
+      "teammates": [
+        "Klobaska",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Maya",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Klobaska",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Khmer",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "v",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "Klobaska"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Turks",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "calypso1119",
+      "player2": null,
+      "teammates": [
+        "develement",
+        "Arcy"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Tatars",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "calypso1119",
+        "Arcy"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Slavs",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Arcy",
+      "player2": null,
+      "teammates": [
+        "calypso1119",
+        "develement"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Dravidians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Antymon",
+      "player2": null,
+      "teammates": [
+        "Klobaska",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Bengalis",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Klobaska",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Huns",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "v",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "Klobaska"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "civ1": "Romans",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "calypso1119",
+      "player2": null,
+      "teammates": [
+        "develement",
+        "Arcy"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Georgians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "develement",
+      "player2": null,
+      "teammates": [
+        "calypso1119",
+        "Arcy"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Jurchens",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "November 30, 2026 - 20:15 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Arcy",
+      "player2": null,
+      "teammates": [
+        "calypso1119",
+        "develement"
+      ],
+      "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Byzantines",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
       "date": "November 25, 2026 - 23:00 {{abbr/GMT}}",
       "round": 0,
       "format": "team",
@@ -1839240,6 +1840014,402 @@
       "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
       "team2": "Team FloDuFive",
       "civ1": "Burmese",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Fost",
+      "player2": null,
+      "teammates": [
+        "Yuki",
+        "Feisty"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Bengalis",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Yuki",
+      "player2": null,
+      "teammates": [
+        "Fost",
+        "Feisty"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Hindustanis",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Feisty",
+      "player2": null,
+      "teammates": [
+        "Fost",
+        "Yuki"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Wei",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Antymon",
+      "player2": null,
+      "teammates": [
+        "Klobaska",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Guj",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Klobaska",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Franks",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "v",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "Klobaska"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Mapuche",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Smokealot",
+      "player2": null,
+      "teammates": [
+        "Yuki",
+        "Feisty"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Japanese",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Yuki",
+      "player2": null,
+      "teammates": [
+        "Smokealot",
+        "Feisty"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Lithuanians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Feisty",
+      "player2": null,
+      "teammates": [
+        "Smokealot",
+        "Yuki"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Mapuche",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Antymon",
+      "player2": null,
+      "teammates": [
+        "Klobaska",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Shu",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Klobaska",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Bulgarians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "v",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "Klobaska"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Burmese",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Smokealot",
+      "player2": null,
+      "teammates": [
+        "Yuki",
+        "Feisty"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Saracens",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Yuki",
+      "player2": null,
+      "teammates": [
+        "Smokealot",
+        "Feisty"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Var",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Feisty",
+      "player2": null,
+      "teammates": [
+        "Smokealot",
+        "Yuki"
+      ],
+      "team1": "Team Loris",
+      "team2": "Šašek's Nightmare",
+      "civ1": "Ethiopians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Antymon",
+      "player2": null,
+      "teammates": [
+        "Klobaska",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Armenians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "Klobaska",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "v"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Burgundians",
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "The Great Clownage",
+      "tier": "C-Tier",
+      "date": "December 8, 2026 - 23:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "team",
+      "player1": "v",
+      "player2": null,
+      "teammates": [
+        "Antymon",
+        "Klobaska"
+      ],
+      "team1": "Šašek's Nightmare",
+      "team2": "Team Loris",
+      "civ1": "Georgians",
       "civ2": null,
       "map": "Arena",
       "mapTypes": [
@@ -1983921,6 +1985091,25 @@
       "civ2": null,
       "map": "Spiral",
       "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 12, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 4,
+      "format": "1v1",
+      "player1": "FreakinAndy",
+      "player2": "Ffavorite 1",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Celts",
+      "civ2": "Teutons",
+      "map": "Runestones",
+      "mapTypes": [
+        "open"
+      ],
       "winner": null
     },
     {
