@@ -1944,6 +1944,26 @@ function paPct(w, n) { return n ? (w / n * 100) : 0; }
 function paFmtPct(w, n) { return n ? paPct(w, n).toFixed(1) + '%' : '—'; }
 function paFmtLen(s) { return s == null ? '—' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
 function paMap(m) { return (m || 'Unknown').replace(/\s*\(Custom\)\s*$/, ''); }
+// Sortable column state for the By Map / By Civ tables. k = column key, d = 1 (asc) or -1 (desc).
+const paSort = { map: { k: 'n', d: -1 }, civLewis: { k: 'n', d: -1 }, civMbl: { k: 'n', d: -1 } };
+function paSortBy(table, k) {
+  const st = paSort[table];
+  if (st.k === k) st.d = -st.d;
+  else { st.k = k; st.d = k === 'key' ? 1 : -1; }   // text A-Z first, numbers high-first
+  renderInsights();
+}
+function paSorted(rows, table) {
+  const { k, d } = paSort[table];
+  return rows.slice().sort((a, b) => {
+    const x = a[k], y = b[k];
+    const c = typeof x === 'string' ? x.localeCompare(y) : x - y;
+    return c * d || b.n - a.n || String(a.key).localeCompare(String(b.key));
+  });
+}
+function paTh(table, k, label, cls) {
+  const st = paSort[table], on = st.k === k;
+  return `<th class="pv-sortable ${cls || ''}" onclick="paSortBy('${table}','${k}')" title="Sort by ${esc(label)}">${label}${on ? (st.d === 1 ? ' ▲' : ' ▼') : ''}</th>`;
+}
 function paWinBar(w, n) {
   // Lewis's share of decided games, on a bar split blue / orange.
   const p = paPct(w, n);
@@ -2161,20 +2181,22 @@ function renderInsights() {
   const chart = paLeadChart(decided);
 
   // ── By map ──
-  const mapRows = paGroup(decided, g => paMap(g.map)).sort((a, b) => b.n - a.n);
+  const mapRows = paSorted(paGroup(decided, g => paMap(g.map)).map(r => ({ ...r, pct: paPct(r.lw, r.n) })), 'map');
   const mapTable = `
     <div class="pv-table-wrap"><table class="pv-table">
-      <thead><tr><th>Map</th><th class="num">Games</th><th class="num ins-lewis">Lewis</th><th class="num ins-mbl">MbL</th><th class="num">Lewis win %</th></tr></thead>
+      <thead><tr>${paTh('map', 'key', 'Map')}${paTh('map', 'n', 'Games', 'num')}${paTh('map', 'lw', 'Lewis', 'num ins-lewis')}${paTh('map', 'mw', 'MbL', 'num ins-mbl')}${paTh('map', 'pct', 'Lewis win %', 'num')}</tr></thead>
       <tbody>${mapRows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.lw}</td><td class="num">${r.mw}</td><td class="num">${paFmtPct(r.lw, r.n)}${paWinBar(r.lw, r.n)}</td></tr>`).join('')}</tbody>
     </table></div>`;
 
   // ── By civ (each player's own picks) ──
   const civTable = (who) => {
-    const rows = paGroup(decided, g => (who === 'lewis' ? g.lewisCiv : g.mblCiv) || 'Unknown')
-      .map(r => ({ key: r.key, n: r.n, w: who === 'lewis' ? r.lw : r.mw }))
-      .sort((a, b) => b.n - a.n || b.w - a.w);
+    const tbl = who === 'lewis' ? 'civLewis' : 'civMbl';
+    const rows = paSorted(
+      paGroup(decided, g => (who === 'lewis' ? g.lewisCiv : g.mblCiv) || 'Unknown')
+        .map(r => { const w = who === 'lewis' ? r.lw : r.mw; return { key: r.key, n: r.n, w, pct: paPct(w, r.n) }; }),
+      tbl);
     return `<div class="pv-table-wrap"><table class="pv-table">
-      <thead><tr><th>${who === 'lewis' ? 'Lewis' : 'MbL'}'s civ</th><th class="num">Games</th><th class="num">Wins</th><th class="num">Win %</th></tr></thead>
+      <thead><tr>${paTh(tbl, 'key', (who === 'lewis' ? 'Lewis' : 'MbL') + "'s civ")}${paTh(tbl, 'n', 'Games', 'num')}${paTh(tbl, 'w', 'Wins', 'num')}${paTh(tbl, 'pct', 'Win %', 'num')}</tr></thead>
       <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.w}</td><td class="num">${paFmtPct(r.w, r.n)}</td></tr>`).join('')}</tbody>
     </table></div>`;
   };
