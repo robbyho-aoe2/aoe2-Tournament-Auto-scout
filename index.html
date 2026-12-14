@@ -1853,8 +1853,10 @@ function openPlayerFromUrl() {
 
 // ================================================================
 //  INSIGHTS TAB — MbL vs Lewis "Play All 1000"
-//  Source: data/pa1000.json (built nightly by scripts/fetch_pa1000.py), topped
-//  up in the browser with the newest games straight from aoe2companion.
+//  Source: data/pa1000.json, built nightly by scripts/fetch_pa1000.py. Results
+//  follow Liquipedia's game-by-game series log (verified against the stream's own
+//  score); aoe2companion adds map/length detail and covers games after
+//  Liquipedia's last logged day. The browser tops up with the newest games.
 // ================================================================
 const PA_LEWIS_ID = 8793414, PA_MBL_ID = 251265;
 const PA_API = 'https://data.aoe2companion.com/api/matches';
@@ -1873,7 +1875,7 @@ async function loadPA() {
     const res = await fetch('./data/pa1000.json', { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     PA = await res.json();
-    PA.games = (PA.games || []).slice().sort((a, b) => a.started.localeCompare(b.started));
+    PA.games = PA.games || [];   // file order is the series order; don't re-sort (some games have no start time)
   } catch (e) {
     paLoading = null;
     body.innerHTML = `<div class="empty">Couldn't load <code>data/pa1000.json</code> (${esc(e.message)}).<br>
@@ -1886,45 +1888,56 @@ async function loadPA() {
   renderInsights();   // always: also refreshes the "live-checked" label
 }
 
-// Same rules as scripts/fetch_pa1000.py: an Unranked 2-player match between
-// exactly Lewis and MbL, on or after the series start.
+// Same rules as scripts/fetch_pa1000.py: a 2-player match between exactly Lewis
+// and MbL that is Unranked, or ranked 1v1 from the day Liquipedia began logging
+// their ladder games.
 function paGameFromRaw(m) {
-  if (m.leaderboardName !== 'Unranked') return null;
+  const day = (m.started || '').slice(0, 10);
+  const lb = m.leaderboardName;
+  const ok = lb === 'Unranked' || (lb === '1v1 Random Map' && day >= (PA.rankedFrom || '2026-11-18'));
+  if (!ok || day < PA.seriesStart) return null;
   const ps = (m.teams || []).flatMap(t => t.players || []);
   if (ps.length !== 2) return null;
   const lewis = ps.find(p => p.profileId === PA_LEWIS_ID), mbl = ps.find(p => p.profileId === PA_MBL_ID);
-  if (!lewis || !mbl || (m.started || '').slice(0, 10) < PA.seriesStart) return null;
+  if (!lewis || !mbl) return null;
   const winner = lewis.won === true && mbl.won !== true ? 'lewis' : (mbl.won === true && lewis.won !== true ? 'mbl' : null);
   const dur = m.finished && m.started ? Math.max(0, Math.round((new Date(m.finished) - new Date(m.started)) / 1000)) : null;
-  return { id: m.matchId, started: m.started, dur, map: m.mapName, lewisCiv: lewis.civName, mblCiv: mbl.civName, winner };
+  return { id: m.matchId, day, started: m.started, dur, map: m.mapName, lewisCiv: lewis.civName, mblCiv: mbl.civName, winner, src: 'companion', ...(lb === 'Unranked' ? {} : { ranked: true }) };
 }
 
+// Liquipedia (hand-edited) lags the live series, so only games AFTER its last
+// logged day are topped up here; everything earlier is already settled in the file.
 async function paLiveTopUp() {
-  const byId = new Map(PA.games.map(g => [g.id, g]));
-  const newest = PA.games.length ? PA.games[PA.games.length - 1].started : PA.seriesStart;
-  const stopBefore = new Date(new Date(newest).getTime() - 86400000).toISOString();
+  const asOf = PA.liquipediaAsOf || PA.seriesStart;
+  const base = PA.games.filter(g => g.day <= asOf);
+  const after = new Map(PA.games.filter(g => g.day > asOf).map(g => [g.id, g]));
   let changed = false;
   const run = async () => {
-    for (let page = 1; page <= 6; page++) {
+    for (let page = 1; page <= 10; page++) {
       const res = await fetch(`${PA_API}?profile_ids=${PA_LEWIS_ID}&page=${page}&_=${Date.now()}`);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const raws = (await res.json()).matches || [];
       if (!raws.length) break;
       raws.forEach(m => {
         const g = paGameFromRaw(m);
-        if (!g) return;
-        const have = byId.get(g.id);
-        if (!have || have.winner !== g.winner) { byId.set(g.id, g); changed = true; }
+        if (!g || g.day <= asOf) return;
+        const have = after.get(g.id);
+        if (!have || have.winner !== g.winner) { after.set(g.id, g); changed = true; }
       });
-      if (raws[raws.length - 1].started < stopBefore) break;
+      if ((raws[raws.length - 1].started || '').slice(0, 10) <= asOf) break;
     }
   };
   try {
     await Promise.race([run(), new Promise((_, rej) => setTimeout(() => rej(new Error('timed out')), 10000))]);
     paLive = 'ok';
   } catch (e) { paLive = 'failed'; }
-  if (changed) PA.games = [...byId.values()].sort((a, b) => a.started.localeCompare(b.started));
+  if (changed) PA.games = base.concat([...after.values()].sort((a, b) => a.started.localeCompare(b.started)));
   return changed;
+}
+
+// Games carry a calendar `day` (YYYY-MM-DD); some have no start time at all.
+function paDate(day, withYear) {
+  return new Date(day + 'T12:00:00Z').toLocaleDateString(undefined, { month: 'short', day: 'numeric', ...(withYear ? { year: 'numeric' } : {}), timeZone: 'UTC' });
 }
 
 function paPct(w, n) { return n ? (w / n * 100) : 0; }
@@ -2005,7 +2018,7 @@ function paLeadChart(decided) {
   let prevM = '';
   pts.forEach((p, i) => {
     if (!p.game) return;
-    const m = p.game.started.slice(0, 7);
+    const m = p.game.day.slice(0, 7);
     if (m === prevM) return;
     prevM = m;
     marks.push({ xi: x(i - 1), label: new Date(m + '-15T00:00:00Z').toLocaleDateString(undefined, { month: 'short', timeZone: 'UTC' }) });
@@ -2077,7 +2090,7 @@ function paWireChart() {
       tip.innerHTML = `Start of series · ${lead}`;
     } else {
       const g = p.game, won = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : '<span class="ins-mbl">MbL</span>';
-      tip.innerHTML = `<b>Game ${i}</b> · ${new Date(g.started).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}<br>`
+      tip.innerHTML = `<b>Game ${i}</b> · ${paDate(g.day)}<br>`
         + `${esc(paMap(g.map))}<br>${esc(g.lewisCiv || '?')} vs ${esc(g.mblCiv || '?')} → ${won} won<br>Series: ${lead}`;
     }
     tip.style.display = 'block';
@@ -2105,7 +2118,7 @@ function renderInsights() {
   const diff = lw - mw;
   const lead = diff === 0 ? 'Series tied' : `${diff > 0 ? 'Lewis' : 'MbL'} leads by ${Math.abs(diff)}`;
   const toPlay = Math.max(0, target - all.length);
-  const days = Math.max(1, Math.ceil((Date.now() - new Date(all[0].started).getTime()) / 86400000));
+  const days = Math.max(1, Math.ceil((Date.now() - new Date(all[0].day + 'T00:00:00Z').getTime()) / 86400000));
   const perDay = all.length / days;
   const eta = perDay > 0 && toPlay > 0 ? new Date(Date.now() + (toPlay / perDay) * 86400000) : null;
   const st = paStreaks(decided);
@@ -2138,10 +2151,10 @@ function renderInsights() {
   const cur = st.current;
   const tiles = `
     <div class="d-grid">
-      <div class="d-stat"><div class="d-stat-lbl">Games Played</div><div class="d-stat-val">${all.length}</div><div class="d-stat-note">since ${new Date(all[0].started).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}</div></div>
+      <div class="d-stat"><div class="d-stat-lbl">Games Played</div><div class="d-stat-val">${all.length}</div><div class="d-stat-note">since ${paDate(all[0].day, true)}</div></div>
       <div class="d-stat"><div class="d-stat-lbl">Current Streak</div><div class="d-stat-val ${cur.who === 'lewis' ? 'ins-lewis' : 'ins-mbl'}">${cur.n ? `${cur.who === 'lewis' ? 'Lewis' : 'MbL'} · ${cur.n}` : '—'}</div></div>
       <div class="d-stat"><div class="d-stat-lbl">Longest Streaks</div><div class="d-stat-val sm"><span class="ins-lewis">Lewis ${st.best.lewis}</span> · <span class="ins-mbl">MbL ${st.best.mbl}</span></div></div>
-      <div class="d-stat"><div class="d-stat-lbl">Avg Game Length</div><div class="d-stat-val">${paFmtLen(avgLen)}</div></div>
+      <div class="d-stat"><div class="d-stat-lbl">Avg Game Length</div><div class="d-stat-val">${paFmtLen(avgLen)}</div><div class="d-stat-note">${durs.length} games with timing data</div></div>
     </div>`;
 
   // ── Lead over time ──
@@ -2175,7 +2188,7 @@ function renderInsights() {
     </table></div>`;
 
   // ── By month ──
-  const monthRows = paGroup(decided, g => g.started.slice(0, 7)).sort((a, b) => a.key.localeCompare(b.key));
+  const monthRows = paGroup(decided, g => g.day.slice(0, 7)).sort((a, b) => a.key.localeCompare(b.key));
   const monthTable = `
     <div class="pv-table-wrap"><table class="pv-table">
       <thead><tr><th>Month</th><th class="num">Games</th><th class="num ins-lewis">Lewis</th><th class="num ins-mbl">MbL</th><th class="num">Lewis win %</th></tr></thead>
@@ -2186,7 +2199,7 @@ function renderInsights() {
   const recent = all.slice(-20).reverse().map((g, i) => {
     const num = all.length - i;
     const w = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : g.winner === 'mbl' ? '<span class="ins-mbl">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
-    return `<tr><td class="num">${num}</td><td>${new Date(g.started).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}</td><td>${esc(paMap(g.map))}</td><td>${esc(g.lewisCiv || '—')}</td><td>${esc(g.mblCiv || '—')}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td></tr>`;
+    return `<tr><td class="num">${num}</td><td>${paDate(g.day)}</td><td>${esc(paMap(g.map))}</td><td>${esc(g.lewisCiv || '—')}</td><td>${esc(g.mblCiv || '—')}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td></tr>`;
   }).join('');
   const recentTable = `
     <div class="pv-table-wrap"><table class="pv-table">
@@ -2209,7 +2222,7 @@ function renderInsights() {
     ${monthTable}
     <div class="pv-section-hdr">Recent Games</div>
     ${recentTable}
-    <div class="ins-note">Counts every Unranked 2-player game between Lewis and MbL since ${new Date(PA.seriesStart + 'T00:00:00Z').toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}; their ranked ladder games are not part of the series. Age-up timings and build orders would need the game recordings and aren't tracked yet.</div>`;
+    <div class="ins-note">Results follow Liquipedia's game-by-game log of the series (<a href="https://liquipedia.net/ageofempires/Lewis_vs_MbL" target="_blank" rel="noopener">Lewis vs MbL</a>), which matches the score shown on stream. Each game is matched to aoe2companion for the real map and length; ${(PA.meta && PA.meta.liquipediaOnly) || 0} games were never recorded there, so they show Liquipedia's map name and no length. Games after Liquipedia's last logged day (${paDate(PA.liquipediaAsOf || PA.seriesStart)}) come straight from aoe2companion. Ranked ladder games between the two are counted from ${paDate(PA.rankedFrom || '2026-11-18')}, as Liquipedia does. Age-up timings and build orders would need the game recordings and aren't tracked yet.</div>`;
 
   paWireChart();
 
