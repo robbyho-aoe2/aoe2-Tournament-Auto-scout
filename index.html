@@ -276,6 +276,11 @@ a.d-player:hover{border-color:rgba(200,146,42,.5);color:var(--amberL);}
 .ins-prog-note{font-size:12px;color:var(--text3);margin-bottom:15px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;}
 .ins-chart{width:100%;height:auto;display:block;background:var(--surf2);border:1px solid var(--border);border-radius:var(--radius);}
 .ins-chart text{fill:var(--text3);font-size:11px;font-family:inherit;}
+.ins-chart-wrap{position:relative;}
+.ins-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text3);margin-bottom:8px;}
+.ins-tip{position:absolute;display:none;pointer-events:none;z-index:3;background:var(--surf);border:1px solid var(--border2);border-radius:8px;padding:7px 10px;font-size:12px;line-height:1.5;color:var(--text2);white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.45);}
+.ins-tip b{color:var(--text);}
+.ins-tip b.ins-lewis{color:var(--blue);} .ins-tip b.ins-mbl{color:var(--orange);}
 .ins-pair{display:grid;grid-template-columns:1fr;gap:0 18px;}
 @media(min-width:900px){.ins-pair{grid-template-columns:1fr 1fr;}}
 .ins-winbar{display:inline-block;width:70px;height:7px;background:var(--surf);border:1px solid var(--border);border-radius:4px;overflow:hidden;vertical-align:middle;margin-left:8px;}
@@ -1956,38 +1961,134 @@ function paGroup(decided, keyFn) {
   return [...m.values()];
 }
 
+let paChartData = null;   // geometry + points for the hover handler
+
+function paNiceStep(range, ticks) {
+  const raw = Math.max(range, 1) / ticks;
+  const mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const norm = raw / mag;
+  return Math.max(1, (norm <= 1 ? 1 : norm <= 2 ? 2 : norm <= 5 ? 5 : 10) * mag);
+}
+
 function paLeadChart(decided) {
-  if (decided.length < 2) return '';
-  const W = 800, H = 230, L = 42, R = 12, T = 16, B = 28;
+  if (decided.length < 2) { paChartData = null; return ''; }
+  const W = 800, H = 300, L = 44, R = 18, T = 14, B = 46;
   let cum = 0;
-  const vals = [0, ...decided.map(g => (cum += g.winner === 'lewis' ? 1 : -1))];
-  const n = vals.length - 1;
-  let hi = Math.max(0, ...vals), lo = Math.min(0, ...vals);
-  const pad = Math.max(2, Math.round((hi - lo) * 0.08)); hi += pad; lo -= pad;
+  const pts = [{ lead: 0, game: null }, ...decided.map(g => ({ lead: (cum += g.winner === 'lewis' ? 1 : -1), game: g }))];
+  const n = pts.length - 1;
+  let hi = Math.max(0, ...pts.map(p => p.lead)), lo = Math.min(0, ...pts.map(p => p.lead));
+  const step = paNiceStep(hi - lo, 5);
+  hi = Math.ceil(hi / step) * step; lo = Math.floor(lo / step) * step;
+  if (hi === lo) hi += step;
   const x = i => L + (i / n) * (W - L - R);
   const y = v => T + ((hi - v) / (hi - lo)) * (H - T - B);
-  const line = vals.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
-  const y0 = y(0);
-  const area = `${line}L${x(n).toFixed(1)},${y0.toFixed(1)}L${x(0).toFixed(1)},${y0.toFixed(1)}Z`;
-  const tick = v => `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' + v : v}</text>`;
-  const finalV = vals[n];
+  const y0 = y(0), plotB = H - B;
+  const f = v => v.toFixed(1);
+  const line = pts.map((p, i) => `${i ? 'L' : 'M'}${f(x(i))},${f(y(p.lead))}`).join('');
+  const area = `${line}L${f(x(n))},${f(y0)}L${f(x(0))},${f(y0)}Z`;
+
+  // Horizontal gridlines at round lead values; the zero line is the "even" line.
+  let grid = '';
+  for (let v = lo; v <= hi; v += step) {
+    grid += `<line x1="${L}" x2="${W - R}" y1="${f(y(v))}" y2="${f(y(v))}" stroke="${v === 0 ? 'var(--border2)' : 'var(--border)'}" ${v === 0 ? '' : 'stroke-dasharray="2 4"'}/>`
+          + `<text x="${L - 7}" y="${f(y(v) + 4)}" text-anchor="end"${v === 0 ? ' style="fill:var(--text2)"' : ''}>${v > 0 ? '+' + v : v}</text>`;
+  }
+
+  // Bottom axis: game-number ticks, then a month row marking where each month starts.
+  const gstep = paNiceStep(n, 6);
+  let xAxis = '';
+  for (let g = 0; g <= n; g += gstep) {
+    xAxis += `<line x1="${f(x(g))}" x2="${f(x(g))}" y1="${plotB}" y2="${plotB + 4}" stroke="var(--border2)"/>`
+           + `<text x="${f(x(g))}" y="${plotB + 16}" text-anchor="middle">${g || 1}</text>`;
+  }
+  const marks = [];
+  let prevM = '';
+  pts.forEach((p, i) => {
+    if (!p.game) return;
+    const m = p.game.started.slice(0, 7);
+    if (m === prevM) return;
+    prevM = m;
+    marks.push({ xi: x(i - 1), label: new Date(m + '-15T00:00:00Z').toLocaleDateString(undefined, { month: 'short', timeZone: 'UTC' }) });
+  });
+  // Skip a month's label when the next month starts right behind it (a stub
+  // month with a handful of games), so labels never collide.
+  const months = marks.map((mk, k) => {
+    const next = marks[k + 1];
+    const room = !next || next.xi - mk.xi >= 34;
+    return `<line x1="${f(mk.xi)}" x2="${f(mk.xi)}" y1="${T}" y2="${plotB}" stroke="var(--border)" stroke-dasharray="1 5"/>`
+         + (room ? `<text x="${f(mk.xi + 4)}" y="${H - 8}" style="fill:var(--text2)">${mk.label}</text>` : '');
+  }).join('');
+  const monthRow = `<text x="${L - 7}" y="${plotB + 16}" text-anchor="end">game</text>`;
+
+  // End-point marker + label.
+  const fin = pts[n].lead;
+  const finColor = fin > 0 ? 'var(--blue)' : fin < 0 ? 'var(--orange)' : 'var(--text2)';
+  const finText = fin > 0 ? `Lewis +${fin}` : fin < 0 ? `MbL +${-fin}` : 'Even';
+  const ly = fin >= 0 ? y(fin) - 10 : Math.min(y(fin) + 20, plotB - 4);
+
+  paChartData = { W, H, L, R, T, B, n, pts, x, y, plotB };
   return `
-    <svg class="ins-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Series lead after each game">
-      <defs>
-        <clipPath id="ins-clip-up"><rect x="${L}" y="${T}" width="${W - L - R}" height="${Math.max(0, y0 - T)}"/></clipPath>
-        <clipPath id="ins-clip-dn"><rect x="${L}" y="${y0}" width="${W - L - R}" height="${Math.max(0, H - B - y0)}"/></clipPath>
-      </defs>
-      <path d="${area}" fill="var(--blue)" fill-opacity=".22" clip-path="url(#ins-clip-up)"/>
-      <path d="${area}" fill="var(--orange)" fill-opacity=".22" clip-path="url(#ins-clip-dn)"/>
-      <line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="var(--border2)" stroke-dasharray="4 4"/>
-      <path d="${line}" fill="none" stroke="var(--text2)" stroke-width="1.6" stroke-linejoin="round"/>
-      ${tick(hi - pad)}${tick(0)}${tick(lo + pad)}
-      <text x="${L + 6}" y="${T + 11}" style="fill:var(--blue)">▲ Lewis ahead</text>
-      <text x="${L + 6}" y="${H - B - 6}" style="fill:var(--orange)">▼ MbL ahead</text>
-      <text x="${L}" y="${H - 8}">Game 1</text>
-      <text x="${x(n / 2)}" y="${H - 8}" text-anchor="middle">${Math.round(n / 2)}</text>
-      <text x="${W - R}" y="${H - 8}" text-anchor="end">Game ${n} · ${finalV > 0 ? 'Lewis +' + finalV : finalV < 0 ? 'MbL +' + (-finalV) : 'tied'}</text>
-    </svg>`;
+    <div class="ins-legend">
+      <span class="ins-lewis">● Above the line: Lewis ahead</span>
+      <span class="ins-mbl">● Below the line: MbL ahead</span>
+      <span>Hover or drag across the chart for game details</span>
+    </div>
+    <div class="ins-chart-wrap" id="ins-chart-wrap">
+      <svg class="ins-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Series lead after each game" style="touch-action:pan-y;">
+        <defs>
+          <clipPath id="ins-clip-up"><rect x="${L}" y="${T}" width="${W - L - R}" height="${Math.max(0, y0 - T)}"/></clipPath>
+          <clipPath id="ins-clip-dn"><rect x="${L}" y="${f(y0)}" width="${W - L - R}" height="${Math.max(0, plotB - y0)}"/></clipPath>
+        </defs>
+        ${grid}${months}${xAxis}${monthRow}
+        <path d="${area}" fill="var(--blue)" fill-opacity=".10" clip-path="url(#ins-clip-up)"/>
+        <path d="${area}" fill="var(--orange)" fill-opacity=".10" clip-path="url(#ins-clip-dn)"/>
+        <path d="${line}" fill="none" stroke="var(--blue)" stroke-width="2.2" stroke-linejoin="round" clip-path="url(#ins-clip-up)"/>
+        <path d="${line}" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linejoin="round" clip-path="url(#ins-clip-dn)"/>
+        <circle cx="${f(x(n))}" cy="${f(y(fin))}" r="4.5" fill="${finColor}" stroke="var(--bg)" stroke-width="2"/>
+        <text x="${f(x(n) - 9)}" y="${f(ly)}" text-anchor="end" style="fill:${finColor};font-weight:700;font-size:13px;">${finText}</text>
+        <line id="ins-guide" y1="${T}" y2="${plotB}" stroke="var(--text2)" stroke-dasharray="3 3" visibility="hidden"/>
+        <circle id="ins-dot" r="4.5" stroke="var(--bg)" stroke-width="2" visibility="hidden"/>
+        <rect id="ins-hit" x="${L}" y="${T}" width="${W - L - R}" height="${plotB - T}" fill="transparent"/>
+      </svg>
+      <div class="ins-tip" id="ins-tip"></div>
+    </div>`;
+}
+
+// Hover / drag scrubber for the lead chart. Called after each render, since
+// renderInsights() rebuilds the SVG.
+function paWireChart() {
+  const wrap = document.getElementById('ins-chart-wrap');
+  const d = paChartData;
+  if (!wrap || !d) return;
+  const svg = wrap.querySelector('svg'), tip = document.getElementById('ins-tip');
+  const guide = document.getElementById('ins-guide'), dot = document.getElementById('ins-dot');
+  const hide = () => { tip.style.display = 'none'; guide.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); };
+  const show = e => {
+    const r = svg.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width * d.W;
+    const i = Math.max(0, Math.min(d.n, Math.round((px - d.L) / (d.W - d.L - d.R) * d.n)));
+    const p = d.pts[i], gx = d.x(i);
+    guide.setAttribute('x1', gx); guide.setAttribute('x2', gx); guide.setAttribute('visibility', 'visible');
+    dot.setAttribute('cx', gx); dot.setAttribute('cy', d.y(p.lead));
+    dot.setAttribute('fill', p.lead > 0 ? 'var(--blue)' : p.lead < 0 ? 'var(--orange)' : 'var(--text2)');
+    dot.setAttribute('visibility', 'visible');
+    const lead = p.lead > 0 ? `<b class="ins-lewis">Lewis +${p.lead}</b>` : p.lead < 0 ? `<b class="ins-mbl">MbL +${-p.lead}</b>` : '<b>Even</b>';
+    if (!p.game) {
+      tip.innerHTML = `Start of series · ${lead}`;
+    } else {
+      const g = p.game, won = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : '<span class="ins-mbl">MbL</span>';
+      tip.innerHTML = `<b>Game ${i}</b> · ${new Date(g.started).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}<br>`
+        + `${esc(paMap(g.map))}<br>${esc(g.lewisCiv || '?')} vs ${esc(g.mblCiv || '?')} → ${won} won<br>Series: ${lead}`;
+    }
+    tip.style.display = 'block';
+    const leftPx = gx / d.W * r.width, tw = tip.offsetWidth;
+    tip.style.left = (leftPx + tw + 16 > r.width ? Math.max(4, leftPx - tw - 12) : leftPx + 12) + 'px';
+    tip.style.top = '10px';
+  };
+  const hit = document.getElementById('ins-hit');
+  hit.addEventListener('pointermove', show);
+  hit.addEventListener('pointerdown', show);
+  hit.addEventListener('pointerleave', hide);
 }
 
 function renderInsights() {
@@ -2109,6 +2210,8 @@ function renderInsights() {
     <div class="pv-section-hdr">Recent Games</div>
     ${recentTable}
     <div class="ins-note">Counts every Unranked 2-player game between Lewis and MbL since ${new Date(PA.seriesStart + 'T00:00:00Z').toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}; their ranked ladder games are not part of the series. Age-up timings and build orders would need the game recordings and aren't tracked yet.</div>`;
+
+  paWireChart();
 
   const upd = PA.generatedAt ? new Date(PA.generatedAt).toLocaleString() : null;
   document.getElementById('ins-updated').textContent =
