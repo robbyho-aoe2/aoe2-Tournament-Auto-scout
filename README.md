@@ -2,7 +2,7 @@
 
 A tournament tracker + player scouting tool for Age of Empires II pro tournaments, built on data pulled from Liquipedia. Same visual design system as [Auto Scout](https://github.com/robbyho-aoe2/player-data).
 
-Live at: https://robbyho-aoe2.github.io/aoe2-Tournament-Auto-scout/
+Live at: https://tournaments.aoe2autoscout.com/
 
 ## How the data pipeline works
 
