@@ -327,6 +327,9 @@ td.num.ins-lewis,td.num.ins-mbl{font-weight:800;}
 .mix-seg.op-arc{background:rgba(251,191,36,.22);} .mix-seg.op-fc{background:rgba(167,139,250,.24);} .mix-seg.op-oth{background:var(--surf2);}
 .mix-legend{display:flex;gap:8px;flex-wrap:wrap;padding-left:64px;}
 .fast{color:var(--green);font-weight:800;}
+.pv-table a.rec-link{color:var(--text2);border:1px solid var(--border2);border-radius:6px;padding:1px 8px;font-size:11.5px;font-weight:600;white-space:nowrap;}
+.pv-table a.rec-link:hover{color:var(--amberL);border-color:rgba(200,146,42,.55);}
+.pv-table a.rec-link.old{opacity:.4;}
 .ages{font-size:11.5px;color:var(--text3);margin-top:4px;font-variant-numeric:tabular-nums;white-space:nowrap;}
 tr.dim td{opacity:.55;}
 @media(max-width:600px){.mix-row{grid-template-columns:44px 1fr;} .mix-legend{padding-left:0;}}
@@ -2255,6 +2258,15 @@ function paFlowCell(op, fu) {
 function paWinChip(w) {
   return w === 'lewis' ? '<span class="win-chip l">Lewis</span>' : w === 'mbl' ? '<span class="win-chip m">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
 }
+// Link to a game's recording through the same aoe.ms replay link the Auto Scout site uses. Microsoft only keeps
+// recordings for about three weeks, so older games are shown dimmed rather than as if the link still works.
+const PA_REC_DAYS = 23;
+function paRecLink(g) {
+  if (!g.id) return '<span style="color:var(--text3)" title="Not recorded by aoe2companion, so there is no match id to link to">—</span>';
+  const old = (Date.now() - new Date(g.day + 'T12:00:00Z').getTime()) / 86400000 > PA_REC_DAYS;
+  const tip = (old ? 'Microsoft only keeps recordings for about 3 weeks, so this one has probably expired. ' : '') + 'Download the game recording (a zipped .aoe2record file).';
+  return `<a class="rec-link${old ? ' old' : ''}" href="https://aoe.ms/replay/?gameId=${encodeURIComponent(g.id)}&profileId=${PA_LEWIS_ID}" target="_blank" rel="noopener" title="${tip}">⬇ rec</a>`;
+}
 // Win % in green / amber / red with a small bar. Needs a couple of games before it colours.
 function paWpCell(w, n) {
   if (!n) return '<span class="wp-cell none"><b>—</b></span>';
@@ -2371,7 +2383,7 @@ function paBuildsSection() {
   const ages = (me, other) => ['feudal', 'castle', 'imp'].map(k =>
     `<span class="${me[k] != null && other[k] != null && me[k] < other[k] ? 'fast' : ''}">${paMmss(me[k])}</span>`).join(' · ');
   const list = bg.slice().reverse().slice(0, 30).map(({ g, b }) =>
-    `<tr><td>${paDate(g.day)}</td><td>${paCiv(g.lewisCiv)}</td><td>${paCiv(g.mblCiv)}</td><td>${paFlowCell(b.lewis.opening, b.lewis.followUp)}<div class="ages">${ages(b.lewis, b.mbl)}</div></td><td>${paFlowCell(b.mbl.opening, b.mbl.followUp)}<div class="ages">${ages(b.mbl, b.lewis)}</div></td><td>${paWinChip(g.winner)}</td></tr>`).join('');
+    `<tr><td>${paDate(g.day)}</td><td>${paCiv(g.lewisCiv)}</td><td>${paCiv(g.mblCiv)}</td><td>${paFlowCell(b.lewis.opening, b.lewis.followUp)}<div class="ages">${ages(b.lewis, b.mbl)}</div></td><td>${paFlowCell(b.mbl.opening, b.mbl.followUp)}<div class="ages">${ages(b.mbl, b.lewis)}</div></td><td>${paWinChip(g.winner)}</td><td class="num">${paRecLink(g)}</td></tr>`).join('');
   const lo = paBuildOutcomes(bg, 'lewis', r => r.opening, 'openLewis', PA_OPENINGS);
   const mo = paBuildOutcomes(bg, 'mbl', r => r.opening, 'openMbl', PA_OPENINGS);
   const lf = paBuildOutcomes(bg, 'lewis', paFlowLabel, 'flowLewis');
@@ -2393,7 +2405,7 @@ function paBuildsSection() {
     ${paAgeTable(bg)}
     <div class="pv-section-hdr">${paIcon('monk', 'hdr')}Recorded Games</div>
     <div class="pv-table-wrap"><table class="pv-table">
-      <thead><tr><th>Date</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th><span class="ins-lewis">Lewis</span> build</th><th><span class="ins-mbl">MbL</span> build</th><th>Winner</th></tr></thead>
+      <thead><tr><th>Date</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th><span class="ins-lewis">Lewis</span> build</th><th><span class="ins-mbl">MbL</span> build</th><th>Winner</th><th class="num">Recording</th></tr></thead>
       <tbody>${list}</tbody>
     </table></div>
     <div class="ins-note" style="margin-top:6px">Under each build: Feudal · Castle · Imperial click times (— = not reached, or not within the game); <span class="fast">green</span> = clicked that age first.</div>`;
@@ -2496,11 +2508,11 @@ function renderInsights() {
   const recent = all.slice(-20).reverse().map((g, i) => {
     const num = all.length - i;
     const w = paWinChip(g.winner);
-    return `<tr><td class="num">${num}</td><td>${paDate(g.day)}</td><td>${esc(paMap(g.map))}</td><td>${paCiv(g.lewisCiv)}</td><td>${paCiv(g.mblCiv)}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td></tr>`;
+    return `<tr><td class="num">${num}</td><td>${paDate(g.day)}</td><td>${esc(paMap(g.map))}</td><td>${paCiv(g.lewisCiv)}</td><td>${paCiv(g.mblCiv)}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td><td class="num">${paRecLink(g)}</td></tr>`;
   }).join('');
   const recentTable = `
     <div class="pv-table-wrap"><table class="pv-table">
-      <thead><tr><th class="num">#</th><th>Date</th><th>Map</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th>Winner</th><th class="num">Length</th></tr></thead>
+      <thead><tr><th class="num">#</th><th>Date</th><th>Map</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th>Winner</th><th class="num">Length</th><th class="num">Recording</th></tr></thead>
       <tbody>${recent}</tbody>
     </table></div>`;
 
