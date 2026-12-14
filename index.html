@@ -525,6 +525,7 @@ async function loadData() {
       : `${GAMES.length} games across ${tournaments.length} tournaments`;
 
     renderGrid();
+    applyRoute();
     openPlayerFromUrl();
   } catch (e) {
     const badge = document.getElementById('src-badge');
@@ -536,6 +537,7 @@ async function loadData() {
         Couldn't load <code>data/tournaments.json</code> / <code>data/matches.json</code> (${e.message}).<br>
         <span style="font-size:13px;">If this is a fresh setup, run the "Update tournament data" GitHub Action once (Actions tab → Run workflow) to generate them.</span>
       </div>`;
+    applyRoute();   // Insights needs no tournament data, so /insights should still open
   }
 }
 
@@ -609,7 +611,7 @@ function esc(s) { return (s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&
 // ================================================================
 //  MODE SWITCH
 // ================================================================
-function setMode(m) {
+function setMode(m, opts) {
   mode = m;
   document.getElementById('mode-btn-tournaments').classList.toggle('active', m === 'tournaments');
   document.getElementById('mode-btn-players').classList.toggle('active', m === 'players');
@@ -619,10 +621,43 @@ function setMode(m) {
   document.getElementById('stats-view').style.display = m === 'stats' ? '' : 'none';
   document.getElementById('mode-btn-insights').classList.toggle('active', m === 'insights');
   document.getElementById('insights-view').style.display = m === 'insights' ? '' : 'none';
+  if (!(opts && opts.silent)) pushModeUrl(m);
   if (m === 'players') renderPlayerBrowse();
   if (m === 'stats') renderStatsView();
   if (m === 'insights') openInsights();
 }
+
+// ── URL routing ──────────────────────────────────────────────────
+// Clean paths like /insights. GitHub Pages is static, so those paths are tiny stub pages
+// (insights/index.html ... and 404.html as the catch-all) that bounce to "/?r=/insights";
+// applyRoute() then swaps the address bar back to the clean path with replaceState.
+const MODE_PATHS = { tournaments: '/tournaments', players: '/players', stats: '/stats', insights: '/insights' };
+function modeFromPath(p) {
+  const seg = (p || '').replace(/\/+/g, '/').replace(/\/$/, '').toLowerCase();
+  return Object.keys(MODE_PATHS).find(k => MODE_PATHS[k] === seg) || null;
+}
+function pushModeUrl(m, replace) {
+  let url = MODE_PATHS[m];
+  // keep a ?player= deep link while on the Players tab so a reload reopens that player
+  if (m === 'players' && /(^|[?&])player=/.test(location.search)) url += location.search;
+  if (location.pathname + location.search === url) return;
+  history[replace ? 'replaceState' : 'pushState']({ mode: m }, '', url);
+}
+function applyRoute() {
+  const q = new URLSearchParams(location.search);
+  const r = q.get('r');
+  const m = (r ? modeFromPath(r) : null) || modeFromPath(location.pathname);
+  if (r !== null) {   // arrived through a stub: restore the clean URL, keeping any other params
+    q.delete('r');
+    const rest = q.toString();
+    history.replaceState({ mode: m || mode }, '', (m ? MODE_PATHS[m] : '/') + (rest ? '?' + rest : '') + location.hash);
+  }
+  if (m && m !== mode) setMode(m, { silent: true });
+}
+window.addEventListener('popstate', () => {
+  const m = modeFromPath(location.pathname) || 'tournaments';
+  if (m !== mode) setMode(m, { silent: true });
+});
 
 function goToPlayer(name) {
   setMode('players');

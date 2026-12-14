@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AoE2 Tournament Auto Scout</title>
+<!-- GitHub Pages serves this for any path it has no file for (e.g. //insights, /Insights,
+     /insights/ typos). Normalise the path and hand it to the app, which opens the matching
+     tab, or just the home page if the path isn't one it knows. -->
+<script>
+  var p = location.pathname.replace(/\/{2,}/g, '/').replace(/\/$/, '');
+  location.replace('/?r=' + encodeURIComponent(p || '/') + (location.search ? '&' + location.search.slice(1) : '') + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/"></noscript>
+</head>
+<body style="background:#0f0d0b;color:#a8967e;font-family:system-ui,sans-serif;padding:24px">Loading AoE2 Tournament Auto Scout&hellip;</body>
+</html>
