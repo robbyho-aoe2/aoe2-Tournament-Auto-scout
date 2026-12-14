@@ -30,6 +30,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Runs first and is allowed to fail on its own: it only needs a couple of
+      # minutes, and a hiccup in the aoe2companion API shouldn't block (or be
+      # blocked by) the much longer Liquipedia fetch below.
+      - name: Fetch PA1000 series data
+        continue-on-error: true
+        run: python scripts/fetch_pa1000.py
+
       - name: Fetch Liquipedia data
         run: python scripts/fetch_liquipedia_data.py
 
@@ -37,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json
+          git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json data/pa1000.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
@@ -51,7 +58,7 @@ jobs:
             git fetch origin main
             git reset --soft origin/main
             python scripts/merge_and_regenerate.py
-            git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json
+            git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json data/pa1000.json
             git commit -m "Update tournament data"
             sleep $((i * 5))
           done

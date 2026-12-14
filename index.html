@@ -261,6 +261,27 @@ a.d-player:hover{border-color:rgba(200,146,42,.5);color:var(--amberL);}
 .pv-table td.wins-list a.tier-A:hover,
 .pv-table td.wins-list a.tier-B:hover,
 .pv-table td.wins-list a.tier-C:hover{color:var(--amberL);}
+
+/* ── Insights tab (MbL vs Lewis PA1000) ── */
+.ins-lewis{color:var(--blue);} .ins-mbl{color:var(--orange);}
+.ins-board{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;background:var(--surf2);border:1px solid var(--border);border-radius:var(--radius);padding:17px 20px;margin-bottom:13px;}
+.ins-side{min-width:0;} .ins-side.right{text-align:right;}
+.ins-name{font-size:15px;font-weight:700;}
+.ins-score{font-size:44px;font-weight:800;line-height:1;margin:5px 0 3px;font-variant-numeric:tabular-nums;}
+.ins-sub{font-size:12px;color:var(--text3);}
+.ins-mid{text-align:center;font-size:12px;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;}
+.ins-mid b{display:block;font-size:13px;color:var(--text2);text-transform:none;letter-spacing:normal;margin-top:3px;}
+.ins-bar{height:9px;background:var(--surf);border:1px solid var(--border);border-radius:6px;overflow:hidden;display:flex;margin-bottom:6px;}
+.ins-bar > div{height:100%;}
+.ins-prog-note{font-size:12px;color:var(--text3);margin-bottom:15px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;}
+.ins-chart{width:100%;height:auto;display:block;background:var(--surf2);border:1px solid var(--border);border-radius:var(--radius);}
+.ins-chart text{fill:var(--text3);font-size:11px;font-family:inherit;}
+.ins-pair{display:grid;grid-template-columns:1fr;gap:0 18px;}
+@media(min-width:900px){.ins-pair{grid-template-columns:1fr 1fr;}}
+.ins-winbar{display:inline-block;width:70px;height:7px;background:var(--surf);border:1px solid var(--border);border-radius:4px;overflow:hidden;vertical-align:middle;margin-left:8px;}
+.ins-winbar > i{display:block;height:100%;}
+.ins-note{font-size:12px;color:var(--text3);margin:18px 0 4px;line-height:1.5;}
+@media(max-width:600px){.ins-board{grid-template-columns:1fr 1fr;} .ins-mid{grid-column:1/-1;order:3;} .ins-score{font-size:34px;}}
 .pv-bar-wrap{display:inline-block;width:62px;height:6px;background:var(--border);border-radius:3px;overflow:hidden;vertical-align:middle;margin-right:8px;}
 .pv-bar-fill{height:100%;background:var(--amber);}
 </style>
@@ -286,6 +307,7 @@ a.d-player:hover{border-color:rgba(200,146,42,.5);color:var(--amberL);}
     <button class="mode-btn active" id="mode-btn-tournaments" onclick="setMode('tournaments')">🏆 Tournaments</button>
     <button class="mode-btn" id="mode-btn-players" onclick="setMode('players')">🔎 Players</button>
     <button class="mode-btn" id="mode-btn-stats" onclick="setMode('stats')">📊 Stats</button>
+    <button class="mode-btn" id="mode-btn-insights" onclick="setMode('insights')">💡 Insights</button>
   </div>
   <div id="data-note"></div>
 </div>
@@ -431,6 +453,15 @@ a.d-player:hover{border-color:rgba(200,146,42,.5);color:var(--amberL);}
   </div>
   <div class="pv-table-wrap"><table class="pv-table" id="stats-wins-table"></table></div>
 
+</div>
+
+<!-- ══════════════════════ INSIGHTS VIEW ══════════════════════ -->
+<div id="insights-view" style="display:none;">
+  <div class="pv-section-hdr" style="margin-top:0;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+    <span>MbL vs Lewis · Play All 1000</span>
+    <span id="ins-updated" style="text-transform:none;letter-spacing:normal;font-weight:400;color:var(--text3);font-size:12px;"></span>
+  </div>
+  <div id="ins-body"><div class="empty">Loading series data…</div></div>
 </div>
 
 </div><!-- #app -->
@@ -581,8 +612,11 @@ function setMode(m) {
   document.getElementById('tournaments-view').style.display = m === 'tournaments' ? '' : 'none';
   document.getElementById('players-view').style.display = m === 'players' ? '' : 'none';
   document.getElementById('stats-view').style.display = m === 'stats' ? '' : 'none';
+  document.getElementById('mode-btn-insights').classList.toggle('active', m === 'insights');
+  document.getElementById('insights-view').style.display = m === 'insights' ? '' : 'none';
   if (m === 'players') renderPlayerBrowse();
   if (m === 'stats') renderStatsView();
+  if (m === 'insights') openInsights();
 }
 
 function goToPlayer(name) {
@@ -1810,6 +1844,275 @@ function openPlayerFromUrl() {
   const want = q.trim().toLowerCase();
   const match = uniquePlayerNames().find(n => n.toLowerCase() === want);
   if (match) goToPlayer(match);
+}
+
+// ================================================================
+//  INSIGHTS TAB — MbL vs Lewis "Play All 1000"
+//  Source: data/pa1000.json (built nightly by scripts/fetch_pa1000.py), topped
+//  up in the browser with the newest games straight from aoe2companion.
+// ================================================================
+const PA_LEWIS_ID = 8793414, PA_MBL_ID = 251265;
+const PA_API = 'https://data.aoe2companion.com/api/matches';
+let PA = null;          // { seriesStart, target, generatedAt, games[] }
+let paLoading = null;   // in-flight load, so repeated tab clicks don't refetch
+let paLive = 'idle';    // 'idle' | 'ok' | 'failed'
+
+function openInsights() {
+  if (PA) { renderInsights(); return; }
+  if (!paLoading) paLoading = loadPA();
+}
+
+async function loadPA() {
+  const body = document.getElementById('ins-body');
+  try {
+    const res = await fetch('./data/pa1000.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    PA = await res.json();
+    PA.games = (PA.games || []).slice().sort((a, b) => a.started.localeCompare(b.started));
+  } catch (e) {
+    paLoading = null;
+    body.innerHTML = `<div class="empty">Couldn't load <code>data/pa1000.json</code> (${esc(e.message)}).<br>
+      <span style="font-size:13px;">It's produced by the nightly "Update tournament data" Action.</span></div>`;
+    return;
+  }
+  renderInsights();
+  // Live top-up runs after the first paint so the tab never waits on the API.
+  await paLiveTopUp();
+  renderInsights();   // always: also refreshes the "live-checked" label
+}
+
+// Same rules as scripts/fetch_pa1000.py: an Unranked 2-player match between
+// exactly Lewis and MbL, on or after the series start.
+function paGameFromRaw(m) {
+  if (m.leaderboardName !== 'Unranked') return null;
+  const ps = (m.teams || []).flatMap(t => t.players || []);
+  if (ps.length !== 2) return null;
+  const lewis = ps.find(p => p.profileId === PA_LEWIS_ID), mbl = ps.find(p => p.profileId === PA_MBL_ID);
+  if (!lewis || !mbl || (m.started || '').slice(0, 10) < PA.seriesStart) return null;
+  const winner = lewis.won === true && mbl.won !== true ? 'lewis' : (mbl.won === true && lewis.won !== true ? 'mbl' : null);
+  const dur = m.finished && m.started ? Math.max(0, Math.round((new Date(m.finished) - new Date(m.started)) / 1000)) : null;
+  return { id: m.matchId, started: m.started, dur, map: m.mapName, lewisCiv: lewis.civName, mblCiv: mbl.civName, winner };
+}
+
+async function paLiveTopUp() {
+  const byId = new Map(PA.games.map(g => [g.id, g]));
+  const newest = PA.games.length ? PA.games[PA.games.length - 1].started : PA.seriesStart;
+  const stopBefore = new Date(new Date(newest).getTime() - 86400000).toISOString();
+  let changed = false;
+  const run = async () => {
+    for (let page = 1; page <= 6; page++) {
+      const res = await fetch(`${PA_API}?profile_ids=${PA_LEWIS_ID}&page=${page}&_=${Date.now()}`);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const raws = (await res.json()).matches || [];
+      if (!raws.length) break;
+      raws.forEach(m => {
+        const g = paGameFromRaw(m);
+        if (!g) return;
+        const have = byId.get(g.id);
+        if (!have || have.winner !== g.winner) { byId.set(g.id, g); changed = true; }
+      });
+      if (raws[raws.length - 1].started < stopBefore) break;
+    }
+  };
+  try {
+    await Promise.race([run(), new Promise((_, rej) => setTimeout(() => rej(new Error('timed out')), 10000))]);
+    paLive = 'ok';
+  } catch (e) { paLive = 'failed'; }
+  if (changed) PA.games = [...byId.values()].sort((a, b) => a.started.localeCompare(b.started));
+  return changed;
+}
+
+function paPct(w, n) { return n ? (w / n * 100) : 0; }
+function paFmtPct(w, n) { return n ? paPct(w, n).toFixed(1) + '%' : '—'; }
+function paFmtLen(s) { return s == null ? '—' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
+function paMap(m) { return (m || 'Unknown').replace(/\s*\(Custom\)\s*$/, ''); }
+function paWinBar(w, n) {
+  // Lewis's share of decided games, on a bar split blue / orange.
+  const p = paPct(w, n);
+  return `<span class="ins-winbar"><i class="ins-lewis" style="width:${p}%;background:var(--blue);float:left;"></i><i style="width:${n ? 100 - p : 0}%;background:var(--orange);float:left;"></i></span>`;
+}
+
+// Longest and current win streaks, over games that have a recorded result.
+function paStreaks(decided) {
+  const best = { lewis: 0, mbl: 0 };
+  let run = 0, who = null;
+  decided.forEach(g => {
+    run = g.winner === who ? run + 1 : 1;
+    who = g.winner;
+    if (run > best[who]) best[who] = run;
+  });
+  return { best, current: { who, n: decided.length ? run : 0 } };
+}
+
+// Group decided games by a key and count each player's wins.
+function paGroup(decided, keyFn) {
+  const m = new Map();
+  decided.forEach(g => {
+    const k = keyFn(g);
+    const r = m.get(k) || { key: k, n: 0, lw: 0, mw: 0 };
+    r.n++; if (g.winner === 'lewis') r.lw++; else r.mw++;
+    m.set(k, r);
+  });
+  return [...m.values()];
+}
+
+function paLeadChart(decided) {
+  if (decided.length < 2) return '';
+  const W = 800, H = 230, L = 42, R = 12, T = 16, B = 28;
+  let cum = 0;
+  const vals = [0, ...decided.map(g => (cum += g.winner === 'lewis' ? 1 : -1))];
+  const n = vals.length - 1;
+  let hi = Math.max(0, ...vals), lo = Math.min(0, ...vals);
+  const pad = Math.max(2, Math.round((hi - lo) * 0.08)); hi += pad; lo -= pad;
+  const x = i => L + (i / n) * (W - L - R);
+  const y = v => T + ((hi - v) / (hi - lo)) * (H - T - B);
+  const line = vals.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
+  const y0 = y(0);
+  const area = `${line}L${x(n).toFixed(1)},${y0.toFixed(1)}L${x(0).toFixed(1)},${y0.toFixed(1)}Z`;
+  const tick = v => `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' + v : v}</text>`;
+  const finalV = vals[n];
+  return `
+    <svg class="ins-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Series lead after each game">
+      <defs>
+        <clipPath id="ins-clip-up"><rect x="${L}" y="${T}" width="${W - L - R}" height="${Math.max(0, y0 - T)}"/></clipPath>
+        <clipPath id="ins-clip-dn"><rect x="${L}" y="${y0}" width="${W - L - R}" height="${Math.max(0, H - B - y0)}"/></clipPath>
+      </defs>
+      <path d="${area}" fill="var(--blue)" fill-opacity=".22" clip-path="url(#ins-clip-up)"/>
+      <path d="${area}" fill="var(--orange)" fill-opacity=".22" clip-path="url(#ins-clip-dn)"/>
+      <line x1="${L}" x2="${W - R}" y1="${y0}" y2="${y0}" stroke="var(--border2)" stroke-dasharray="4 4"/>
+      <path d="${line}" fill="none" stroke="var(--text2)" stroke-width="1.6" stroke-linejoin="round"/>
+      ${tick(hi - pad)}${tick(0)}${tick(lo + pad)}
+      <text x="${L + 6}" y="${T + 11}" style="fill:var(--blue)">▲ Lewis ahead</text>
+      <text x="${L + 6}" y="${H - B - 6}" style="fill:var(--orange)">▼ MbL ahead</text>
+      <text x="${L}" y="${H - 8}">Game 1</text>
+      <text x="${x(n / 2)}" y="${H - 8}" text-anchor="middle">${Math.round(n / 2)}</text>
+      <text x="${W - R}" y="${H - 8}" text-anchor="end">Game ${n} · ${finalV > 0 ? 'Lewis +' + finalV : finalV < 0 ? 'MbL +' + (-finalV) : 'tied'}</text>
+    </svg>`;
+}
+
+function renderInsights() {
+  const body = document.getElementById('ins-body');
+  const target = PA.target || 1000;
+  const all = PA.games;
+  const decided = all.filter(g => g.winner);
+  const lw = decided.filter(g => g.winner === 'lewis').length, mw = decided.length - lw;
+  const unrecorded = all.length - decided.length;
+
+  if (!all.length) { body.innerHTML = '<div class="empty">No series games found yet.</div>'; return; }
+
+  // ── Scoreboard ──
+  const diff = lw - mw;
+  const lead = diff === 0 ? 'Series tied' : `${diff > 0 ? 'Lewis' : 'MbL'} leads by ${Math.abs(diff)}`;
+  const toPlay = Math.max(0, target - all.length);
+  const days = Math.max(1, Math.ceil((Date.now() - new Date(all[0].started).getTime()) / 86400000));
+  const perDay = all.length / days;
+  const eta = perDay > 0 && toPlay > 0 ? new Date(Date.now() + (toPlay / perDay) * 86400000) : null;
+  const st = paStreaks(decided);
+  const durs = all.map(g => g.dur).filter(d => d != null && d > 0);
+  const avgLen = durs.length ? Math.round(durs.reduce((s, d) => s + d, 0) / durs.length) : null;
+
+  const board = `
+    <div class="ins-board">
+      <div class="ins-side">
+        <div class="ins-name ins-lewis">Lewis</div>
+        <div class="ins-score ins-lewis">${lw}</div>
+        <div class="ins-sub">${paFmtPct(lw, decided.length)} win rate</div>
+      </div>
+      <div class="ins-mid">Series<b>${lead}</b></div>
+      <div class="ins-side right">
+        <div class="ins-name ins-mbl">MbL</div>
+        <div class="ins-score ins-mbl">${mw}</div>
+        <div class="ins-sub">${paFmtPct(mw, decided.length)} win rate</div>
+      </div>
+    </div>
+    <div class="ins-bar" title="${decided.length} of ${target} games decided">
+      <div style="width:${lw / target * 100}%;background:var(--blue);"></div>
+      <div style="width:${mw / target * 100}%;background:var(--orange);"></div>
+    </div>
+    <div class="ins-prog-note">
+      <span>${decided.length} of ${target} games decided (${(decided.length / target * 100).toFixed(1)}%)${unrecorded ? ` · ${unrecorded} played with no recorded result` : ''}</span>
+      <span>${toPlay} to go${eta ? ` · at ${perDay.toFixed(1)} games/day (average since the start), finish ≈ ${eta.toLocaleDateString(undefined, { month: 'short', year: 'numeric' })}` : ''}</span>
+    </div>`;
+
+  const cur = st.current;
+  const tiles = `
+    <div class="d-grid">
+      <div class="d-stat"><div class="d-stat-lbl">Games Played</div><div class="d-stat-val">${all.length}</div><div class="d-stat-note">since ${new Date(all[0].started).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' })}</div></div>
+      <div class="d-stat"><div class="d-stat-lbl">Current Streak</div><div class="d-stat-val ${cur.who === 'lewis' ? 'ins-lewis' : 'ins-mbl'}">${cur.n ? `${cur.who === 'lewis' ? 'Lewis' : 'MbL'} · ${cur.n}` : '—'}</div></div>
+      <div class="d-stat"><div class="d-stat-lbl">Longest Streaks</div><div class="d-stat-val sm"><span class="ins-lewis">Lewis ${st.best.lewis}</span> · <span class="ins-mbl">MbL ${st.best.mbl}</span></div></div>
+      <div class="d-stat"><div class="d-stat-lbl">Avg Game Length</div><div class="d-stat-val">${paFmtLen(avgLen)}</div></div>
+    </div>`;
+
+  // ── Lead over time ──
+  const chart = paLeadChart(decided);
+
+  // ── By map ──
+  const mapRows = paGroup(decided, g => paMap(g.map)).sort((a, b) => b.n - a.n);
+  const mapTable = `
+    <div class="pv-table-wrap"><table class="pv-table">
+      <thead><tr><th>Map</th><th class="num">Games</th><th class="num ins-lewis">Lewis</th><th class="num ins-mbl">MbL</th><th class="num">Lewis win %</th></tr></thead>
+      <tbody>${mapRows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.lw}</td><td class="num">${r.mw}</td><td class="num">${paFmtPct(r.lw, r.n)}${paWinBar(r.lw, r.n)}</td></tr>`).join('')}</tbody>
+    </table></div>`;
+
+  // ── By civ (each player's own picks) ──
+  const civTable = (who) => {
+    const rows = paGroup(decided, g => (who === 'lewis' ? g.lewisCiv : g.mblCiv) || 'Unknown')
+      .map(r => ({ key: r.key, n: r.n, w: who === 'lewis' ? r.lw : r.mw }))
+      .sort((a, b) => b.n - a.n || b.w - a.w);
+    return `<div class="pv-table-wrap"><table class="pv-table">
+      <thead><tr><th>${who === 'lewis' ? 'Lewis' : 'MbL'}'s civ</th><th class="num">Games</th><th class="num">Wins</th><th class="num">Win %</th></tr></thead>
+      <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.w}</td><td class="num">${paFmtPct(r.w, r.n)}</td></tr>`).join('')}</tbody>
+    </table></div>`;
+  };
+
+  // ── Civ matchups ──
+  const mu = paGroup(decided, g => `${g.lewisCiv || '?'}\u0000${g.mblCiv || '?'}`).sort((a, b) => b.n - a.n).slice(0, 15);
+  const muTable = `
+    <div class="pv-table-wrap"><table class="pv-table">
+      <thead><tr><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th class="num">Games</th><th class="num ins-lewis">Lewis</th><th class="num ins-mbl">MbL</th></tr></thead>
+      <tbody>${mu.map(r => { const [a, b] = r.key.split('\u0000'); return `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="num">${r.n}</td><td class="num">${r.lw}</td><td class="num">${r.mw}</td></tr>`; }).join('')}</tbody>
+    </table></div>`;
+
+  // ── By month ──
+  const monthRows = paGroup(decided, g => g.started.slice(0, 7)).sort((a, b) => a.key.localeCompare(b.key));
+  const monthTable = `
+    <div class="pv-table-wrap"><table class="pv-table">
+      <thead><tr><th>Month</th><th class="num">Games</th><th class="num ins-lewis">Lewis</th><th class="num ins-mbl">MbL</th><th class="num">Lewis win %</th></tr></thead>
+      <tbody>${monthRows.map(r => `<tr><td>${new Date(r.key + '-15T00:00:00Z').toLocaleDateString(undefined, { month: 'long', year: 'numeric', timeZone: 'UTC' })}</td><td class="num">${r.n}</td><td class="num">${r.lw}</td><td class="num">${r.mw}</td><td class="num">${paFmtPct(r.lw, r.n)}${paWinBar(r.lw, r.n)}</td></tr>`).join('')}</tbody>
+    </table></div>`;
+
+  // ── Recent games ──
+  const recent = all.slice(-20).reverse().map((g, i) => {
+    const num = all.length - i;
+    const w = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : g.winner === 'mbl' ? '<span class="ins-mbl">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
+    return `<tr><td class="num">${num}</td><td>${new Date(g.started).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}</td><td>${esc(paMap(g.map))}</td><td>${esc(g.lewisCiv || '—')}</td><td>${esc(g.mblCiv || '—')}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td></tr>`;
+  }).join('');
+  const recentTable = `
+    <div class="pv-table-wrap"><table class="pv-table">
+      <thead><tr><th class="num">#</th><th>Date</th><th>Map</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th>Winner</th><th class="num">Length</th></tr></thead>
+      <tbody>${recent}</tbody>
+    </table></div>`;
+
+  body.innerHTML = `
+    ${board}
+    ${tiles}
+    <div class="pv-section-hdr">Series Lead After Each Game</div>
+    ${chart}
+    <div class="pv-section-hdr">By Map</div>
+    ${mapTable}
+    <div class="pv-section-hdr">By Civ</div>
+    <div class="ins-pair">${civTable('lewis')}${civTable('mbl')}</div>
+    <div class="pv-section-hdr">Most Common Civ Matchups</div>
+    ${muTable}
+    <div class="pv-section-hdr">By Month</div>
+    ${monthTable}
+    <div class="pv-section-hdr">Recent Games</div>
+    ${recentTable}
+    <div class="ins-note">Counts every Unranked 2-player game between Lewis and MbL since ${new Date(PA.seriesStart + 'T00:00:00Z').toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}; their ranked ladder games are not part of the series. Age-up timings and build orders would need the game recordings and aren't tracked yet.</div>`;
+
+  const upd = PA.generatedAt ? new Date(PA.generatedAt).toLocaleString() : null;
+  document.getElementById('ins-updated').textContent =
+    (upd ? `Data from ${upd}` : '') + (paLive === 'ok' ? ' · live-checked just now' : paLive === 'failed' ? ' · live check unavailable' : '');
 }
 
 // ================================================================
