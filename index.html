@@ -1898,6 +1898,7 @@ const PA_API = 'https://data.aoe2companion.com/api/matches';
 let PA = null;          // { seriesStart, target, generatedAt, games[] }
 let paLoading = null;   // in-flight load, so repeated tab clicks don't refetch
 let paLive = 'idle';    // 'idle' | 'ok' | 'failed'
+let PA_BUILDS = null;   // data/pa1000_builds.json: openings / units read from game recordings (optional)
 
 function openInsights() {
   if (PA) { renderInsights(); return; }
@@ -1911,6 +1912,10 @@ async function loadPA() {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     PA = await res.json();
     PA.games = PA.games || [];   // file order is the series order; don't re-sort (some games have no start time)
+    try {   // optional: absent until the nightly Action has decoded any recordings
+      const br = await fetch('./data/pa1000_builds.json', { cache: 'no-store' });
+      PA_BUILDS = br.ok ? await br.json() : null;
+    } catch (e2) { PA_BUILDS = null; }
   } catch (e) {
     paLoading = null;
     body.innerHTML = `<div class="empty">Couldn't load <code>data/pa1000.json</code> (${esc(e.message)}).<br>
@@ -1980,7 +1985,9 @@ function paFmtPct(w, n) { return n ? paPct(w, n).toFixed(1) + '%' : '—'; }
 function paFmtLen(s) { return s == null ? '—' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
 function paMap(m) { return (m || 'Unknown').replace(/\s*\(Custom\)\s*$/, ''); }
 // Sortable column state for the By Map / By Civ tables. k = column key, d = 1 (asc) or -1 (desc).
-const paSort = { map: { k: 'n', d: -1 }, civLewis: { k: 'n', d: -1 }, civMbl: { k: 'n', d: -1 } };
+const paSort = { map: { k: 'n', d: -1 }, civLewis: { k: 'n', d: -1 }, civMbl: { k: 'n', d: -1 },
+  openLewis: { k: 'n', d: -1 }, openMbl: { k: 'n', d: -1 }, flowLewis: { k: 'n', d: -1 }, flowMbl: { k: 'n', d: -1 },
+  lateLewis: { k: 'tot', d: -1 }, lateMbl: { k: 'tot', d: -1 } };
 function paSortBy(table, k) {
   const st = paSort[table];
   if (st.k === k) st.d = -st.d;
@@ -2159,6 +2166,123 @@ function paWireChart() {
   hit.addEventListener('pointerleave', hide);
 }
 
+// ── Openings & builds, read from game recordings (data/pa1000_builds.json) ──
+const PA_OPENINGS = ['Fast Castle', 'Men-at-arms', 'Scouts', 'Archers'];   // always listed, even at 0 games ("Other" only if it occurs)
+const PA_UNIT_LABEL = {
+  'Archer': 'Archers', 'Skirmisher': 'Skirmishers', 'Scout Cavalry': 'Scouts / Hussars', 'Knight': 'Knights / Paladins',
+  'Cavalry Archer': 'Cavalry Archers', 'Spearman': 'Pikes', 'Militia': 'Infantry (men-at-arms line)', 'Monk': 'Monks',
+  'Battering Ram': 'Rams', 'Mounted Crossbowman': 'Mounted Crossbowmen', 'Hand Cannoneer': 'Hand Cannoneers',
+  'Eagle Scout': 'Eagles', 'Bombard Cannon': 'Bombard Cannons', 'Battle Elephant': 'Battle Elephants',
+};
+function paUnit(u) { return PA_UNIT_LABEL[u] || (/s$/.test(u) ? u : u + 's'); }
+function paMmss(ms) { return ms == null ? '—' : `${Math.floor(ms / 60000)}:${String(Math.floor(ms % 60000 / 1000)).padStart(2, '0')}`; }
+
+// Build records joined to the series games (for the winner, civs, date), oldest first.
+function paBuildGames() {
+  if (!PA_BUILDS || !PA_BUILDS.games) return [];
+  const byId = new Map(PA.games.filter(g => g.id).map(g => [String(g.id), g]));
+  return Object.entries(PA_BUILDS.games)
+    .map(([id, b]) => ({ g: byId.get(id), b }))
+    .filter(x => x.g && x.b.lewis && x.b.mbl)
+    .sort((a, b) => (a.g.started || a.g.day).localeCompare(b.g.started || b.g.day));
+}
+
+// Games / wins per label (opening, or opening -> follow-up) for one player, over games with a result.
+function paBuildOutcomes(bg, who, labelFn, tbl, always) {
+  const m = new Map();
+  (always || []).forEach(k => m.set(k, { key: k, n: 0, w: 0 }));
+  bg.filter(x => x.g.winner).forEach(({ g, b }) => {
+    const k = labelFn(b[who]);
+    const r = m.get(k) || { key: k, n: 0, w: 0 };
+    r.n++; if (g.winner === who) r.w++;
+    m.set(k, r);
+  });
+  return paSorted([...m.values()].map(r => ({ ...r, pct: paPct(r.w, r.n) })), tbl);
+}
+function paOutcomeTable(tbl, head, rows) {
+  return `<div class="pv-table-wrap"><table class="pv-table">
+    <thead><tr>${paTh(tbl, 'key', head)}${paTh(tbl, 'n', 'Games', 'num')}${paTh(tbl, 'w', 'Wins', 'num')}${paTh(tbl, 'pct', 'Win %', 'num')}</tr></thead>
+    <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.w}</td><td class="num">${paFmtPct(r.w, r.n)}</td></tr>`).join('')}</tbody>
+  </table></div>`;
+}
+const paFlowLabel = r => r.followUp ? `${r.opening} → ${paUnit(r.followUp)}` : `${r.opening} → no clear follow-up`;
+
+// What each player queues in late Castle and Imperial, summed over the recorded games.
+function paLateTable(bg, who, tbl) {
+  const m = new Map();
+  bg.forEach(({ b }) => {
+    const seen = new Set();
+    [['lateCastle', 'lc'], ['imp', 'imp']].forEach(([ph, f]) => {
+      Object.entries(((b[who].phases || {})[ph] || {}).top || {}).forEach(([u, n]) => {
+        const k = paUnit(u);
+        const r = m.get(k) || { key: k, n: 0, lc: 0, imp: 0, tot: 0 };
+        r[f] += n; r.tot += n;
+        if (!seen.has(k)) { r.n++; seen.add(k); }
+        m.set(k, r);
+      });
+    });
+  });
+  const rows = paSorted([...m.values()].sort((a, b) => b.tot - a.tot).slice(0, 14), tbl);
+  const name = who === 'lewis' ? 'Lewis' : 'MbL';
+  return `<div class="pv-table-wrap"><table class="pv-table">
+    <thead><tr>${paTh(tbl, 'key', name + "'s late-game units")}${paTh(tbl, 'n', 'Games', 'num')}${paTh(tbl, 'lc', 'Late Castle', 'num')}${paTh(tbl, 'imp', 'Imperial', 'num')}</tr></thead>
+    <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.lc || '—'}</td><td class="num">${r.imp || '—'}</td></tr>`).join('')}</tbody>
+  </table></div>`;
+}
+
+// Who clicked each age first, and did that player win?
+function paAgeTable(bg) {
+  const avg = a => a.length ? a.reduce((s, x) => s + x, 0) / a.length : null;
+  const rows = [['feudal', 'Feudal'], ['castle', 'Castle'], ['imp', 'Imperial']].map(([k, name]) => {
+    const t = { lewis: [], mbl: [] };
+    let cmp = 0, fastWon = 0;
+    bg.forEach(({ g, b }) => {
+      ['lewis', 'mbl'].forEach(w => { if (b[w][k] != null) t[w].push(b[w][k]); });
+      const a = b.lewis[k], c = b.mbl[k];
+      if (g.winner && a != null && c != null && a !== c) { cmp++; if ((a < c ? 'lewis' : 'mbl') === g.winner) fastWon++; }
+    });
+    return `<tr><td>${name} Age</td><td class="num">${paMmss(avg(t.lewis))} <span style="color:var(--text3)">(${t.lewis.length})</span></td><td class="num">${paMmss(avg(t.mbl))} <span style="color:var(--text3)">(${t.mbl.length})</span></td><td class="num">${cmp}</td><td class="num">${cmp ? `${fastWon} (${paFmtPct(fastWon, cmp)})` : '—'}</td></tr>`;
+  }).join('');
+  return `<div class="pv-table-wrap"><table class="pv-table">
+    <thead><tr><th>Age click</th><th class="num ins-lewis">Lewis avg (games)</th><th class="num ins-mbl">MbL avg (games)</th><th class="num">Games compared</th><th class="num">Faster player won</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table></div>`;
+}
+
+function paBuildsSection() {
+  const bg = paBuildGames();
+  if (!bg.length) return '';
+  const buildCell = r => esc(paFlowLabel(r));
+  const ages = r => `${paMmss(r.feudal)} · ${paMmss(r.castle)} · ${paMmss(r.imp)}`;
+  const list = bg.slice().reverse().slice(0, 30).map(({ g, b }) => {
+    const w = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : g.winner === 'mbl' ? '<span class="ins-mbl">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
+    return `<tr><td>${paDate(g.day)}</td><td>${esc(g.lewisCiv || '—')}</td><td>${esc(g.mblCiv || '—')}</td><td>${buildCell(b.lewis)}</td><td>${buildCell(b.mbl)}</td><td>${w}</td><td class="num">${ages(b.lewis)}</td><td class="num">${ages(b.mbl)}</td></tr>`;
+  }).join('');
+  const openAlways = PA_OPENINGS.slice();
+  const lo = paBuildOutcomes(bg, 'lewis', r => r.opening, 'openLewis', openAlways);
+  const mo = paBuildOutcomes(bg, 'mbl', r => r.opening, 'openMbl', openAlways);
+  const lf = paBuildOutcomes(bg, 'lewis', paFlowLabel, 'flowLewis');
+  const mf = paBuildOutcomes(bg, 'mbl', paFlowLabel, 'flowMbl');
+  const first = bg[0].g.day, last = bg[bg.length - 1].g.day;
+  return `
+    <div class="pv-section-hdr">Openings &amp; Builds</div>
+    <div class="ins-note" style="margin-top:0">Read from the game recordings. Microsoft only keeps recordings for about three weeks, so this covers <b>${bg.length} of ${PA.games.length}</b> games (${paDate(first)} – ${paDate(last, true)}) and grows as new games are played. The <b>opening</b> is what a player queues first (their first 10 army units: men-at-arms, scouts or archers, or Fast Castle when they reach Castle Age early with almost no army). The <b>follow-up</b> is the unit line that dominates the next stretch of production, in early Castle. Counts are units <i>queued</i>, not units that survived.</div>
+    <div class="pv-section-hdr">Openings</div>
+    <div class="ins-pair">${paOutcomeTable('openLewis', "Lewis's opening", lo)}${paOutcomeTable('openMbl', "MbL's opening", mo)}</div>
+    <div class="pv-section-hdr">Opening → Follow-up</div>
+    <div class="ins-pair">${paOutcomeTable('flowLewis', "Lewis's build", lf)}${paOutcomeTable('flowMbl', "MbL's build", mf)}</div>
+    <div class="pv-section-hdr">Late-Game Units</div>
+    <div class="ins-pair">${paLateTable(bg, 'lewis', 'lateLewis')}${paLateTable(bg, 'mbl', 'lateMbl')}</div>
+    <div class="ins-note" style="margin-top:6px">Unit lines are grouped under their base unit: Scouts includes Hussars, Knights includes Paladins, Archers includes Crossbowmen and Arbalesters, Pikes includes Halberdiers. Each game keeps its top 8 unit lines per phase; "Games" is how many games a unit appeared in.</div>
+    <div class="pv-section-hdr">Age-Up Race</div>
+    ${paAgeTable(bg)}
+    <div class="pv-section-hdr">Recorded Games</div>
+    <div class="pv-table-wrap"><table class="pv-table">
+      <thead><tr><th>Date</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th><span class="ins-lewis">Lewis</span> build</th><th><span class="ins-mbl">MbL</span> build</th><th>Winner</th><th class="num"><span class="ins-lewis">Lewis</span> Feudal · Castle · Imp</th><th class="num"><span class="ins-mbl">MbL</span> Feudal · Castle · Imp</th></tr></thead>
+      <tbody>${list}</tbody>
+    </table></div>`;
+}
+
 function renderInsights() {
   const body = document.getElementById('ins-body');
   const target = PA.target || 1000;
@@ -2279,7 +2403,8 @@ function renderInsights() {
     ${monthTable}
     <div class="pv-section-hdr">Recent Games</div>
     ${recentTable}
-    <div class="ins-note">Results follow Liquipedia's game-by-game log of the series (<a href="https://liquipedia.net/ageofempires/Lewis_vs_MbL" target="_blank" rel="noopener">Lewis vs MbL</a>), which matches the score shown on stream. Each game is matched to aoe2companion for the real map and length; ${(PA.meta && PA.meta.liquipediaOnly) || 0} games were never recorded there, so they show Liquipedia's map name and no length. Games after Liquipedia's last logged day (${paDate(PA.liquipediaAsOf || PA.seriesStart)}) come straight from aoe2companion. Ranked ladder games between the two are counted from ${paDate(PA.rankedFrom || '2026-11-18')}, as Liquipedia does. Age-up timings and build orders would need the game recordings and aren't tracked yet.</div>`;
+    ${paBuildsSection()}
+    <div class="ins-note">Results follow Liquipedia's game-by-game log of the series (<a href="https://liquipedia.net/ageofempires/Lewis_vs_MbL" target="_blank" rel="noopener">Lewis vs MbL</a>), which matches the score shown on stream. Each game is matched to aoe2companion for the real map and length; ${(PA.meta && PA.meta.liquipediaOnly) || 0} games were never recorded there, so they show Liquipedia's map name and no length. Games after Liquipedia's last logged day (${paDate(PA.liquipediaAsOf || PA.seriesStart)}) come straight from aoe2companion. Ranked ladder games between the two are counted from ${paDate(PA.rankedFrom || '2026-11-18')}, as Liquipedia does.</div>`;
 
   paWireChart();
 

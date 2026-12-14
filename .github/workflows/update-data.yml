@@ -37,6 +37,15 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_pa1000.py
 
+      # Reads opening/follow-up/late-game units out of the series' game recordings
+      # (Microsoft only keeps them for ~3 weeks, so this has to run regularly).
+      # Also allowed to fail on its own, for the same reason as above.
+      - name: Fetch PA1000 openings from recordings
+        continue-on-error: true
+        run: |
+          pip install --quiet mgz numpy
+          python scripts/fetch_pa1000_builds.py
+
       - name: Fetch Liquipedia data
         run: python scripts/fetch_liquipedia_data.py
 
@@ -44,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json data/pa1000.json
+          git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json data/pa1000.json data/pa1000_builds.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
@@ -58,7 +67,7 @@ jobs:
             git fetch origin main
             git reset --soft origin/main
             python scripts/merge_and_regenerate.py
-            git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json data/pa1000.json
+            git add data/tournaments.json data/matches.json data/_page_cache.json data/_name_cache.json data/pa1000.json data/pa1000_builds.json
             git commit -m "Update tournament data"
             sleep $((i * 5))
           done
