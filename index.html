@@ -287,6 +287,49 @@ a.d-player:hover{border-color:rgba(200,146,42,.5);color:var(--amberL);}
 .ins-winbar > i{display:block;height:100%;}
 .ins-note{font-size:12px;color:var(--text3);margin:18px 0 4px;line-height:1.5;}
 @media(max-width:600px){.ins-board{grid-template-columns:1fr 1fr;} .ins-mid{grid-column:1/-1;order:3;} .ins-score{font-size:34px;}}
+/* ── Insights: icons, chips, bars ── */
+#insights-view .pv-section-hdr{color:var(--amberL);border-bottom:1px solid var(--border);padding-bottom:7px;display:flex;align-items:center;font-size:12.5px;}
+#insights-view .pv-table td:first-child{color:var(--text);font-weight:600;}
+.ic{width:20px;height:20px;object-fit:contain;vertical-align:-5px;margin-right:7px;flex:none;}
+.ic.civ{width:22px;height:22px;border-radius:5px;}
+.ic.hdr{width:24px;height:24px;margin-right:9px;}
+.civ-cell,.unit{display:inline-flex;align-items:center;white-space:nowrap;}
+.civ-cell{color:var(--text);font-weight:600;}
+.unit{color:var(--text);font-weight:700;}
+.op-chip{display:inline-flex;align-items:center;gap:6px;padding:2px 11px 2px 5px;border-radius:999px;border:1px solid;font-weight:700;font-size:12.5px;white-space:nowrap;line-height:1.5;}
+.op-chip img{width:19px;height:19px;object-fit:contain;}
+.op-chip.no-icon{padding-left:11px;}
+.op-mas{color:#fb7185;background:rgba(251,113,133,.1);border-color:rgba(251,113,133,.38);}
+.op-sco{color:var(--teal);background:rgba(52,211,153,.1);border-color:rgba(52,211,153,.38);}
+.op-arc{color:var(--yellow);background:rgba(251,191,36,.1);border-color:rgba(251,191,36,.38);}
+.op-fc{color:var(--purple);background:var(--purpleBg);border-color:rgba(167,139,250,.4);}
+.op-oth{color:var(--text2);background:var(--surf2);border-color:var(--border2);}
+.flow{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;}
+.flow .arrow{color:var(--text3);font-weight:800;}
+.num-b{font-weight:800;color:var(--text);}
+td.num.ins-lewis,td.num.ins-mbl{font-weight:800;}
+.wp-cell{display:inline-flex;align-items:center;justify-content:flex-end;gap:0;}
+.wp-cell b{font-weight:800;min-width:38px;text-align:right;}
+.wp-cell.hi{color:var(--green);} .wp-cell.lo{color:var(--red);} .wp-cell.mid{color:var(--yellow);} .wp-cell.none{color:var(--text3);}
+.pbar{display:inline-block;width:50px;height:7px;background:var(--surf);border:1px solid var(--border);border-radius:4px;overflow:hidden;vertical-align:middle;margin-left:8px;}
+.pbar > i{display:block;height:100%;}
+.win-chip{display:inline-block;padding:1px 10px;border-radius:999px;font-weight:800;font-size:12px;border:1px solid;}
+.win-chip.l{color:var(--blue);background:var(--blueBg);border-color:rgba(96,165,250,.42);}
+.win-chip.m{color:var(--orange);background:rgba(251,146,60,.1);border-color:rgba(251,146,60,.42);}
+.mix{margin:4px 0 16px;display:grid;gap:9px;}
+.mix-row{display:grid;grid-template-columns:54px 1fr;gap:10px;align-items:center;}
+.mix-name{font-weight:800;font-size:14px;}
+.mix-bar{display:flex;height:36px;border-radius:10px;overflow:hidden;border:1px solid var(--border2);background:var(--surf);}
+.mix-seg{display:flex;align-items:center;justify-content:center;gap:6px;font-weight:800;font-size:14px;min-width:0;overflow:hidden;border-right:1px solid rgba(0,0,0,.4);}
+.mix-seg:last-child{border-right:none;}
+.mix-seg img{width:22px;height:22px;object-fit:contain;}
+.mix-seg.op-mas{background:rgba(251,113,133,.22);} .mix-seg.op-sco{background:rgba(52,211,153,.22);}
+.mix-seg.op-arc{background:rgba(251,191,36,.22);} .mix-seg.op-fc{background:rgba(167,139,250,.24);} .mix-seg.op-oth{background:var(--surf2);}
+.mix-legend{display:flex;gap:8px;flex-wrap:wrap;padding-left:64px;}
+.fast{color:var(--green);font-weight:800;}
+.ages{font-size:11.5px;color:var(--text3);margin-top:4px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+tr.dim td{opacity:.55;}
+@media(max-width:600px){.mix-row{grid-template-columns:44px 1fr;} .mix-legend{padding-left:0;}}
 .pv-bar-wrap{display:inline-block;width:62px;height:6px;background:var(--border);border-radius:3px;overflow:hidden;vertical-align:middle;margin-right:8px;}
 .pv-bar-fill{height:100%;background:var(--amber);}
 </style>
@@ -2168,14 +2211,56 @@ function paWireChart() {
 
 // ── Openings & builds, read from game recordings (data/pa1000_builds.json) ──
 const PA_OPENINGS = ['Fast Castle', 'Men-at-arms', 'Scouts', 'Archers'];   // always listed, even at 0 games ("Other" only if it occurs)
+const PA_OPEN_META = {
+  'Fast Castle': { cls: 'op-fc', icon: 'defensive' }, 'Men-at-arms': { cls: 'op-mas', icon: 'infantry' },
+  'Scouts': { cls: 'op-sco', icon: 'cavalry' }, 'Archers': { cls: 'op-arc', icon: 'archer' }, 'Other': { cls: 'op-oth', icon: null },
+};
 const PA_UNIT_LABEL = {
   'Archer': 'Archers', 'Skirmisher': 'Skirmishers', 'Scout Cavalry': 'Scouts / Hussars', 'Knight': 'Knights / Paladins',
   'Cavalry Archer': 'Cavalry Archers', 'Spearman': 'Pikes', 'Militia': 'Infantry (men-at-arms line)', 'Monk': 'Monks',
   'Battering Ram': 'Rams', 'Mounted Crossbowman': 'Mounted Crossbowmen', 'Hand Cannoneer': 'Hand Cannoneers',
   'Eagle Scout': 'Eagles', 'Bombard Cannon': 'Bombard Cannons', 'Battle Elephant': 'Battle Elephants',
 };
+// Unit -> icon (class icons from the Auto Scout site). Only units whose class is certain are listed.
+const PA_UNIT_ICON = {
+  'Archer': 'archer', 'Skirmisher': 'archer', 'Composite Bowman': 'archer', 'Blackwood Archer': 'archer',
+  'Cavalry Archer': 'cavalry_archer', 'Mounted Crossbowman': 'cavalry_archer', 'Elephant Archer': 'elephant',
+  'Scout Cavalry': 'cavalry', 'Champi Scout': 'cavalry', 'Knight': 'cavalry', 'Boyar': 'cavalry', 'Magyar Huszar': 'cavalry',
+  'Leitis': 'cavalry', 'Keshik': 'cavalry', 'Ratha': 'cavalry',
+  'Camel Scout': 'camel', 'Mameluke': 'camel', 'Armored Elephant': 'elephant', 'Battle Elephant': 'elephant',
+  'Militia': 'infantry', 'Spearman': 'infantry', 'Serjeant': 'infantry', 'Jarl': 'infantry', 'Woad Raider': 'infantry',
+  'Berserk': 'infantry', 'Kamayuk': 'infantry', 'Varangian Guard': 'infantry', 'Obuch': 'infantry', 'Throwing Axeman': 'infantry',
+  'Ibirapema Warrior': 'infantry', 'Eagle Scout': 'infantry',
+  'Monk': 'monk', 'Mangonel': 'siege', 'Trebuchet': 'siege', 'Battering Ram': 'siege', 'Scorpion': 'siege', 'Bombard Cannon': 'siege', 'Petard': 'siege',
+  'Hand Cannoneer': 'gunpowder',
+};
 function paUnit(u) { return PA_UNIT_LABEL[u] || (/s$/.test(u) ? u : u + 's'); }
 function paMmss(ms) { return ms == null ? '—' : `${Math.floor(ms / 60000)}:${String(Math.floor(ms % 60000 / 1000)).padStart(2, '0')}`; }
+
+function paIcon(name, cls) { return name ? `<img class="ic ${cls || ''}" src="./img/icons/${name}.png" alt="" loading="lazy" onerror="this.remove()">` : ''; }
+const PA_CIV_FILE = { inca: 'incas' };
+function paCiv(c) {
+  if (!c) return '<span style="color:var(--text3)">—</span>';
+  const slug = c.toLowerCase().replace(/[^a-z]/g, '');
+  return `<span class="civ-cell"><img class="ic civ" src="./img/civs/${PA_CIV_FILE[slug] || slug}.png" alt="" loading="lazy" onerror="this.remove()">${esc(c)}</span>`;
+}
+function paUnitCell(u) { return `<span class="unit">${paIcon(PA_UNIT_ICON[u])}${esc(paUnit(u))}</span>`; }
+function paOpenChip(op, big) {
+  const m = PA_OPEN_META[op] || PA_OPEN_META.Other;
+  return `<span class="op-chip ${m.cls}${m.icon ? '' : ' no-icon'}">${m.icon ? `<img src="./img/icons/${m.icon}.png" alt="" onerror="this.remove()">` : ''}${esc(op)}</span>`;
+}
+function paFlowCell(op, fu) {
+  return `<span class="flow">${paOpenChip(op)}<span class="arrow">→</span>${fu ? paUnitCell(fu) : '<span style="color:var(--text3)">no clear follow-up</span>'}</span>`;
+}
+function paWinChip(w) {
+  return w === 'lewis' ? '<span class="win-chip l">Lewis</span>' : w === 'mbl' ? '<span class="win-chip m">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
+}
+// Win % in green / amber / red with a small bar. Needs a couple of games before it colours.
+function paWpCell(w, n) {
+  if (!n) return '<span class="wp-cell none"><b>—</b></span>';
+  const pct = paPct(w, n), cls = n < 2 ? 'mid' : pct >= 60 ? 'hi' : pct <= 40 ? 'lo' : 'mid';
+  return `<span class="wp-cell ${cls}"><b>${pct.toFixed(0)}%</b><span class="pbar"><i style="width:${pct}%;background:currentColor"></i></span></span>`;
+}
 
 // Build records joined to the series games (for the winner, civs, date), oldest first.
 function paBuildGames() {
@@ -2190,22 +2275,40 @@ function paBuildGames() {
 // Games / wins per label (opening, or opening -> follow-up) for one player, over games with a result.
 function paBuildOutcomes(bg, who, labelFn, tbl, always) {
   const m = new Map();
-  (always || []).forEach(k => m.set(k, { key: k, n: 0, w: 0 }));
+  (always || []).forEach(k => m.set(k, { key: k, n: 0, w: 0, op: k, fu: null }));
   bg.filter(x => x.g.winner).forEach(({ g, b }) => {
-    const k = labelFn(b[who]);
-    const r = m.get(k) || { key: k, n: 0, w: 0 };
+    const rec = b[who], k = labelFn(rec);
+    const r = m.get(k) || { key: k, n: 0, w: 0, op: rec.opening, fu: rec.followUp };
     r.n++; if (g.winner === who) r.w++;
     m.set(k, r);
   });
   return paSorted([...m.values()].map(r => ({ ...r, pct: paPct(r.w, r.n) })), tbl);
 }
-function paOutcomeTable(tbl, head, rows) {
+function paOutcomeTable(tbl, head, rows, cellFn) {
   return `<div class="pv-table-wrap"><table class="pv-table">
     <thead><tr>${paTh(tbl, 'key', head)}${paTh(tbl, 'n', 'Games', 'num')}${paTh(tbl, 'w', 'Wins', 'num')}${paTh(tbl, 'pct', 'Win %', 'num')}</tr></thead>
-    <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.w}</td><td class="num">${paFmtPct(r.w, r.n)}</td></tr>`).join('')}</tbody>
+    <tbody>${rows.map(r => `<tr${r.n ? '' : ' class="dim"'}><td>${cellFn(r)}</td><td class="num num-b">${r.n}</td><td class="num num-b">${r.w}</td><td class="num">${paWpCell(r.w, r.n)}</td></tr>`).join('')}</tbody>
   </table></div>`;
 }
 const paFlowLabel = r => r.followUp ? `${r.opening} → ${paUnit(r.followUp)}` : `${r.opening} → no clear follow-up`;
+
+// One bar per player: how their openings split across the recorded games.
+function paOpenMix(bg) {
+  const order = [...PA_OPENINGS, 'Other'];
+  const used = new Set();
+  const row = (who, name, cls) => {
+    const cnt = {};
+    bg.forEach(({ b }) => { const o = b[who].opening; cnt[o] = (cnt[o] || 0) + 1; used.add(o); });
+    const segs = order.filter(o => cnt[o]).map(o => {
+      const m = PA_OPEN_META[o];
+      return `<div class="mix-seg ${m.cls}" style="flex:${cnt[o]}" title="${esc(o)}: ${cnt[o]} of ${bg.length} games">${m.icon ? `<img src="./img/icons/${m.icon}.png" alt="" onerror="this.remove()">` : ''}${cnt[o]}</div>`;
+    }).join('');
+    return `<div class="mix-row"><div class="mix-name ${cls}">${name}</div><div class="mix-bar">${segs}</div></div>`;
+  };
+  const lewis = row('lewis', 'Lewis', 'ins-lewis'), mbl = row('mbl', 'MbL', 'ins-mbl');
+  const legend = order.filter(o => PA_OPENINGS.includes(o) || used.has(o)).map(o => paOpenChip(o)).join('');
+  return `<div class="mix">${lewis}${mbl}<div class="mix-legend">${legend}</div></div>`;
+}
 
 // What each player queues in late Castle and Imperial, summed over the recorded games.
 function paLateTable(bg, who, tbl) {
@@ -2214,19 +2317,21 @@ function paLateTable(bg, who, tbl) {
     const seen = new Set();
     [['lateCastle', 'lc'], ['imp', 'imp']].forEach(([ph, f]) => {
       Object.entries(((b[who].phases || {})[ph] || {}).top || {}).forEach(([u, n]) => {
-        const k = paUnit(u);
-        const r = m.get(k) || { key: k, n: 0, lc: 0, imp: 0, tot: 0 };
+        const r = m.get(u) || { key: paUnit(u), unit: u, n: 0, lc: 0, imp: 0, tot: 0 };
         r[f] += n; r.tot += n;
-        if (!seen.has(k)) { r.n++; seen.add(k); }
-        m.set(k, r);
+        if (!seen.has(u)) { r.n++; seen.add(u); }
+        m.set(u, r);
       });
     });
   });
   const rows = paSorted([...m.values()].sort((a, b) => b.tot - a.tot).slice(0, 14), tbl);
   const name = who === 'lewis' ? 'Lewis' : 'MbL';
+  const rgb = who === 'lewis' ? '96,165,250' : '251,146,60';
+  const maxLc = Math.max(1, ...rows.map(r => r.lc)), maxImp = Math.max(1, ...rows.map(r => r.imp));
+  const bar = (v, max) => v ? `class="num num-b" style="background:linear-gradient(90deg,rgba(${rgb},.30) ${(v / max * 100).toFixed(0)}%,transparent ${(v / max * 100).toFixed(0)}%)"` : 'class="num" style="color:var(--text3)"';
   return `<div class="pv-table-wrap"><table class="pv-table">
     <thead><tr>${paTh(tbl, 'key', name + "'s late-game units")}${paTh(tbl, 'n', 'Games', 'num')}${paTh(tbl, 'lc', 'Late Castle', 'num')}${paTh(tbl, 'imp', 'Imperial', 'num')}</tr></thead>
-    <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.lc || '—'}</td><td class="num">${r.imp || '—'}</td></tr>`).join('')}</tbody>
+    <tbody>${rows.map(r => `<tr><td>${paUnitCell(r.unit)}</td><td class="num num-b">${r.n}</td><td ${bar(r.lc, maxLc)}>${r.lc || '—'}</td><td ${bar(r.imp, maxImp)}>${r.imp || '—'}</td></tr>`).join('')}</tbody>
   </table></div>`;
 }
 
@@ -2235,16 +2340,26 @@ function paAgeTable(bg) {
   const avg = a => a.length ? a.reduce((s, x) => s + x, 0) / a.length : null;
   const rows = [['feudal', 'Feudal'], ['castle', 'Castle'], ['imp', 'Imperial']].map(([k, name]) => {
     const t = { lewis: [], mbl: [] };
-    let cmp = 0, fastWon = 0;
+    let lf = 0, mf = 0, fastWon = 0;
     bg.forEach(({ g, b }) => {
       ['lewis', 'mbl'].forEach(w => { if (b[w][k] != null) t[w].push(b[w][k]); });
       const a = b.lewis[k], c = b.mbl[k];
-      if (g.winner && a != null && c != null && a !== c) { cmp++; if ((a < c ? 'lewis' : 'mbl') === g.winner) fastWon++; }
+      if (g.winner && a != null && c != null && a !== c) {
+        const first = a < c ? 'lewis' : 'mbl';
+        if (first === 'lewis') lf++; else mf++;
+        if (first === g.winner) fastWon++;
+      }
     });
-    return `<tr><td>${name} Age</td><td class="num">${paMmss(avg(t.lewis))} <span style="color:var(--text3)">(${t.lewis.length})</span></td><td class="num">${paMmss(avg(t.mbl))} <span style="color:var(--text3)">(${t.mbl.length})</span></td><td class="num">${cmp}</td><td class="num">${cmp ? `${fastWon} (${paFmtPct(fastWon, cmp)})` : '—'}</td></tr>`;
+    const cmp = lf + mf, la = avg(t.lewis), ma = avg(t.mbl);
+    const lead = la != null && ma != null ? (la < ma ? 'lewis' : 'mbl') : null;
+    return `<tr><td>${name} Age</td>
+      <td class="num ins-lewis ${lead === 'lewis' ? 'num-b' : ''}">${paMmss(la)} <span style="color:var(--text3);font-weight:400">(${t.lewis.length})</span></td>
+      <td class="num ins-mbl ${lead === 'mbl' ? 'num-b' : ''}">${paMmss(ma)} <span style="color:var(--text3);font-weight:400">(${t.mbl.length})</span></td>
+      <td class="num">${cmp ? `<span class="ins-lewis num-b">${lf}</span> · <span class="ins-mbl num-b">${mf}</span><span class="pbar" style="width:90px"><i style="width:${lf / cmp * 100}%;background:var(--blue);float:left"></i><i style="width:${mf / cmp * 100}%;background:var(--orange);float:left"></i></span>` : '—'}</td>
+      <td class="num">${cmp ? `<span class="num-b">${fastWon} of ${cmp}</span>&nbsp; ${paWpCell(fastWon, cmp)}` : '—'}</td></tr>`;
   }).join('');
   return `<div class="pv-table-wrap"><table class="pv-table">
-    <thead><tr><th>Age click</th><th class="num ins-lewis">Lewis avg (games)</th><th class="num ins-mbl">MbL avg (games)</th><th class="num">Games compared</th><th class="num">Faster player won</th></tr></thead>
+    <thead><tr><th>Age click</th><th class="num ins-lewis">Lewis avg (games)</th><th class="num ins-mbl">MbL avg (games)</th><th class="num">Clicked first: <span class="ins-lewis">Lewis</span> · <span class="ins-mbl">MbL</span></th><th class="num">Faster player won</th></tr></thead>
     <tbody>${rows}</tbody>
   </table></div>`;
 }
@@ -2252,35 +2367,36 @@ function paAgeTable(bg) {
 function paBuildsSection() {
   const bg = paBuildGames();
   if (!bg.length) return '';
-  const buildCell = r => esc(paFlowLabel(r));
-  const ages = r => `${paMmss(r.feudal)} · ${paMmss(r.castle)} · ${paMmss(r.imp)}`;
-  const list = bg.slice().reverse().slice(0, 30).map(({ g, b }) => {
-    const w = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : g.winner === 'mbl' ? '<span class="ins-mbl">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
-    return `<tr><td>${paDate(g.day)}</td><td>${esc(g.lewisCiv || '—')}</td><td>${esc(g.mblCiv || '—')}</td><td>${buildCell(b.lewis)}</td><td>${buildCell(b.mbl)}</td><td>${w}</td><td class="num">${ages(b.lewis)}</td><td class="num">${ages(b.mbl)}</td></tr>`;
-  }).join('');
-  const openAlways = PA_OPENINGS.slice();
-  const lo = paBuildOutcomes(bg, 'lewis', r => r.opening, 'openLewis', openAlways);
-  const mo = paBuildOutcomes(bg, 'mbl', r => r.opening, 'openMbl', openAlways);
+  // Feudal · Castle · Imp for one player; the earlier click of each age is green.
+  const ages = (me, other) => ['feudal', 'castle', 'imp'].map(k =>
+    `<span class="${me[k] != null && other[k] != null && me[k] < other[k] ? 'fast' : ''}">${paMmss(me[k])}</span>`).join(' · ');
+  const list = bg.slice().reverse().slice(0, 30).map(({ g, b }) =>
+    `<tr><td>${paDate(g.day)}</td><td>${paCiv(g.lewisCiv)}</td><td>${paCiv(g.mblCiv)}</td><td>${paFlowCell(b.lewis.opening, b.lewis.followUp)}<div class="ages">${ages(b.lewis, b.mbl)}</div></td><td>${paFlowCell(b.mbl.opening, b.mbl.followUp)}<div class="ages">${ages(b.mbl, b.lewis)}</div></td><td>${paWinChip(g.winner)}</td></tr>`).join('');
+  const lo = paBuildOutcomes(bg, 'lewis', r => r.opening, 'openLewis', PA_OPENINGS);
+  const mo = paBuildOutcomes(bg, 'mbl', r => r.opening, 'openMbl', PA_OPENINGS);
   const lf = paBuildOutcomes(bg, 'lewis', paFlowLabel, 'flowLewis');
   const mf = paBuildOutcomes(bg, 'mbl', paFlowLabel, 'flowMbl');
+  const openCell = r => paOpenChip(r.key), flowCell = r => paFlowCell(r.op, r.fu);
   const first = bg[0].g.day, last = bg[bg.length - 1].g.day;
   return `
-    <div class="pv-section-hdr">Openings &amp; Builds</div>
+    <div class="pv-section-hdr">${paIcon('infantry', 'hdr')}Openings &amp; Builds</div>
     <div class="ins-note" style="margin-top:0">Read from the game recordings. Microsoft only keeps recordings for about three weeks, so this covers <b>${bg.length} of ${PA.games.length}</b> games (${paDate(first)} – ${paDate(last, true)}) and grows as new games are played. The <b>opening</b> is what a player queues first (their first 10 army units: men-at-arms, scouts or archers, or Fast Castle when they reach Castle Age early with almost no army). The <b>follow-up</b> is the unit line that dominates the next stretch of production, in early Castle. Counts are units <i>queued</i>, not units that survived.</div>
-    <div class="pv-section-hdr">Openings</div>
-    <div class="ins-pair">${paOutcomeTable('openLewis', "Lewis's opening", lo)}${paOutcomeTable('openMbl', "MbL's opening", mo)}</div>
-    <div class="pv-section-hdr">Opening → Follow-up</div>
-    <div class="ins-pair">${paOutcomeTable('flowLewis', "Lewis's build", lf)}${paOutcomeTable('flowMbl', "MbL's build", mf)}</div>
-    <div class="pv-section-hdr">Late-Game Units</div>
+    <div class="pv-section-hdr">${paIcon('archer', 'hdr')}Openings</div>
+    ${paOpenMix(bg)}
+    <div class="ins-pair">${paOutcomeTable('openLewis', "Lewis's opening", lo, openCell)}${paOutcomeTable('openMbl', "MbL's opening", mo, openCell)}</div>
+    <div class="pv-section-hdr">${paIcon('cavalry', 'hdr')}Opening → Follow-up</div>
+    <div class="ins-pair">${paOutcomeTable('flowLewis', "Lewis's build", lf, flowCell)}${paOutcomeTable('flowMbl', "MbL's build", mf, flowCell)}</div>
+    <div class="pv-section-hdr">${paIcon('siege', 'hdr')}Late-Game Units</div>
     <div class="ins-pair">${paLateTable(bg, 'lewis', 'lateLewis')}${paLateTable(bg, 'mbl', 'lateMbl')}</div>
     <div class="ins-note" style="margin-top:6px">Unit lines are grouped under their base unit: Scouts includes Hussars, Knights includes Paladins, Archers includes Crossbowmen and Arbalesters, Pikes includes Halberdiers. Each game keeps its top 8 unit lines per phase; "Games" is how many games a unit appeared in.</div>
-    <div class="pv-section-hdr">Age-Up Race</div>
+    <div class="pv-section-hdr">${paIcon('defensive', 'hdr')}Age-Up Race</div>
     ${paAgeTable(bg)}
-    <div class="pv-section-hdr">Recorded Games</div>
+    <div class="pv-section-hdr">${paIcon('monk', 'hdr')}Recorded Games</div>
     <div class="pv-table-wrap"><table class="pv-table">
-      <thead><tr><th>Date</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th><span class="ins-lewis">Lewis</span> build</th><th><span class="ins-mbl">MbL</span> build</th><th>Winner</th><th class="num"><span class="ins-lewis">Lewis</span> Feudal · Castle · Imp</th><th class="num"><span class="ins-mbl">MbL</span> Feudal · Castle · Imp</th></tr></thead>
+      <thead><tr><th>Date</th><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th><span class="ins-lewis">Lewis</span> build</th><th><span class="ins-mbl">MbL</span> build</th><th>Winner</th></tr></thead>
       <tbody>${list}</tbody>
-    </table></div>`;
+    </table></div>
+    <div class="ins-note" style="margin-top:6px">Under each build: Feudal · Castle · Imperial click times (— = not reached, or not within the game); <span class="fast">green</span> = clicked that age first.</div>`;
 }
 
 function renderInsights() {
@@ -2344,7 +2460,7 @@ function renderInsights() {
   const mapTable = `
     <div class="pv-table-wrap"><table class="pv-table">
       <thead><tr>${paTh('map', 'key', 'Map')}${paTh('map', 'n', 'Games', 'num')}${paTh('map', 'lw', 'Lewis', 'num ins-lewis')}${paTh('map', 'mw', 'MbL', 'num ins-mbl')}${paTh('map', 'pct', 'Lewis win %', 'num')}</tr></thead>
-      <tbody>${mapRows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.lw}</td><td class="num">${r.mw}</td><td class="num">${paFmtPct(r.lw, r.n)}${paWinBar(r.lw, r.n)}</td></tr>`).join('')}</tbody>
+      <tbody>${mapRows.map(r => `<tr><td>${esc(r.key)}</td><td class="num num-b">${r.n}</td><td class="num ins-lewis">${r.lw}</td><td class="num ins-mbl">${r.mw}</td><td class="num">${paFmtPct(r.lw, r.n)}${paWinBar(r.lw, r.n)}</td></tr>`).join('')}</tbody>
     </table></div>`;
 
   // ── By civ (each player's own picks) ──
@@ -2356,7 +2472,7 @@ function renderInsights() {
       tbl);
     return `<div class="pv-table-wrap"><table class="pv-table">
       <thead><tr>${paTh(tbl, 'key', (who === 'lewis' ? 'Lewis' : 'MbL') + "'s civ")}${paTh(tbl, 'n', 'Games', 'num')}${paTh(tbl, 'w', 'Wins', 'num')}${paTh(tbl, 'pct', 'Win %', 'num')}</tr></thead>
-      <tbody>${rows.map(r => `<tr><td>${esc(r.key)}</td><td class="num">${r.n}</td><td class="num">${r.w}</td><td class="num">${paFmtPct(r.w, r.n)}</td></tr>`).join('')}</tbody>
+      <tbody>${rows.map(r => `<tr><td>${paCiv(r.key)}</td><td class="num num-b">${r.n}</td><td class="num num-b">${r.w}</td><td class="num">${paWpCell(r.w, r.n)}</td></tr>`).join('')}</tbody>
     </table></div>`;
   };
 
@@ -2365,7 +2481,7 @@ function renderInsights() {
   const muTable = `
     <div class="pv-table-wrap"><table class="pv-table">
       <thead><tr><th><span class="ins-lewis">Lewis</span> civ</th><th><span class="ins-mbl">MbL</span> civ</th><th class="num">Games</th><th class="num ins-lewis">Lewis</th><th class="num ins-mbl">MbL</th></tr></thead>
-      <tbody>${mu.map(r => { const [a, b] = r.key.split('\u0000'); return `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="num">${r.n}</td><td class="num">${r.lw}</td><td class="num">${r.mw}</td></tr>`; }).join('')}</tbody>
+      <tbody>${mu.map(r => { const [a, b] = r.key.split('\u0000'); return `<tr><td>${paCiv(a)}</td><td>${paCiv(b)}</td><td class="num num-b">${r.n}</td><td class="num ins-lewis">${r.lw}</td><td class="num ins-mbl">${r.mw}</td></tr>`; }).join('')}</tbody>
     </table></div>`;
 
   // ── By month ──
@@ -2379,8 +2495,8 @@ function renderInsights() {
   // ── Recent games ──
   const recent = all.slice(-20).reverse().map((g, i) => {
     const num = all.length - i;
-    const w = g.winner === 'lewis' ? '<span class="ins-lewis">Lewis</span>' : g.winner === 'mbl' ? '<span class="ins-mbl">MbL</span>' : '<span style="color:var(--text3)">no result</span>';
-    return `<tr><td class="num">${num}</td><td>${paDate(g.day)}</td><td>${esc(paMap(g.map))}</td><td>${esc(g.lewisCiv || '—')}</td><td>${esc(g.mblCiv || '—')}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td></tr>`;
+    const w = paWinChip(g.winner);
+    return `<tr><td class="num">${num}</td><td>${paDate(g.day)}</td><td>${esc(paMap(g.map))}</td><td>${paCiv(g.lewisCiv)}</td><td>${paCiv(g.mblCiv)}</td><td>${w}</td><td class="num">${paFmtLen(g.dur)}</td></tr>`;
   }).join('');
   const recentTable = `
     <div class="pv-table-wrap"><table class="pv-table">
