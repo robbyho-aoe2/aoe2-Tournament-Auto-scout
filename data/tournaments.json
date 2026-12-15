@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:10:39.138921+00:00",
+  "generatedAt": "2026-12-15T02:01:48.050046+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -867,66 +867,6 @@
       }
     },
     {
-      "id": "Alchemy League/11/Sprint/1",
-      "name": "Alchemy League Season 11 Sprint 1",
-      "url": "https://liquipedia.net/ageofempires/Alchemy_League/11/Sprint/1",
-      "tier": "C-Tier",
-      "start": "2026-08-26",
-      "end": "2026-09-15",
-      "prize": null,
-      "currency": "USD",
-      "organizer": "Alchemy AOE Community",
-      "format": "1v1",
-      "formatType": "unknown",
-      "type": "Online",
-      "region": "World",
-      "players": 36,
-      "first": "",
-      "second": "",
-      "third": "",
-      "prizeByPlayer": {}
-    },
-    {
-      "id": "Alchemy League/11/Sprint/2",
-      "name": "Alchemy League Season 11 Sprint 2",
-      "url": "https://liquipedia.net/ageofempires/Alchemy_League/11/Sprint/2",
-      "tier": "C-Tier",
-      "start": "2026-09-23",
-      "end": "2026-10-27",
-      "prize": null,
-      "currency": "USD",
-      "organizer": "Alchemy AOE Community",
-      "format": "1v1",
-      "formatType": "unknown",
-      "type": "Online",
-      "region": "World",
-      "players": 36,
-      "first": "",
-      "second": "",
-      "third": "",
-      "prizeByPlayer": {}
-    },
-    {
-      "id": "Alchemy League/11/Sprint/3",
-      "name": "Alchemy League Season 11 Sprint 3",
-      "url": "https://liquipedia.net/ageofempires/Alchemy_League/11/Sprint/3",
-      "tier": "C-Tier",
-      "start": "2026-11-04",
-      "end": "2026-12-08",
-      "prize": null,
-      "currency": "USD",
-      "organizer": "Alchemy AOE Community",
-      "format": "1v1",
-      "formatType": "unknown",
-      "type": "Online",
-      "region": "World",
-      "players": 36,
-      "first": "",
-      "second": "",
-      "third": "",
-      "prizeByPlayer": {}
-    },
-    {
       "id": "Alchemy League/2/Sprint/1",
       "name": "Alchemy League Season 2 Sprint 1",
       "url": "https://liquipedia.net/ageofempires/Alchemy_League/2/Sprint/1",
@@ -1033,26 +973,6 @@
         "OLADUSHEK": 15.57,
         "Hydur": 12.1
       }
-    },
-    {
-      "id": "Alchemy League/4",
-      "name": "Alchemy League Season 4",
-      "url": "https://liquipedia.net/ageofempires/Alchemy_League/4",
-      "tier": "C-Tier",
-      "start": "2024-09-25",
-      "end": "2024-12-17",
-      "prize": 240,
-      "currency": "USD",
-      "organizer": "Alchemy AOE Community",
-      "format": "1v1",
-      "formatType": "unknown",
-      "type": "Online",
-      "region": "World",
-      "players": null,
-      "first": "",
-      "second": "",
-      "third": "",
-      "prizeByPlayer": {}
     },
     {
       "id": "Alchemy League/4/Sprint/1",
@@ -1688,32 +1608,6 @@
         "Ganji": 108.91,
         "El Matador": 108.91,
         "Mihai06": 108.91
-      }
-    },
-    {
-      "id": "AoE2 Bogotá DC",
-      "name": "AoE2 Bogotá DC 2025",
-      "url": "https://liquipedia.net/ageofempires/AoE2_Bogotá_DC",
-      "tier": "B-Tier",
-      "start": "2025-08-15",
-      "end": "2025-08-31",
-      "prize": 254,
-      "currency": "USD",
-      "organizer": "Joldix",
-      "format": "1v1, Single Elimination",
-      "formatType": "1v1",
-      "type": "Online/Offline",
-      "region": "Colombia",
-      "players": 21,
-      "first": "Ozone",
-      "second": "AngelR",
-      "third": "",
-      "prizeByPlayer": {
-        "Ozone": 77.09,
-        "AngelR": 69.63,
-        "Snapy": 52.22,
-        "JOLIAT": 27.35,
-        "OliverAtom": 27.35
       }
     },
     {
@@ -2578,26 +2472,6 @@
         "Darkillermon": 0.0,
         "Tuf": 0.0
       }
-    },
-    {
-      "id": "AusDraft",
-      "name": "AusDraft",
-      "url": "https://liquipedia.net/ageofempires/AusDraft",
-      "tier": "B-Tier",
-      "start": "2022-07-11",
-      "end": "2022-09-04",
-      "prize": null,
-      "currency": "USD",
-      "organizer": "tulendeena",
-      "format": "4v4, Double Elimination",
-      "formatType": "team",
-      "type": "Online",
-      "region": "Oceania",
-      "players": null,
-      "first": "Team Tulendeena",
-      "second": "Team Dragonstar",
-      "third": "",
-      "prizeByPlayer": {}
     },
     {
       "id": "AusDraft/1",
@@ -3617,8 +3491,8 @@
       "url": "https://liquipedia.net/ageofempires/CZ/SK_AoE_Liga/3v3",
       "tier": "C-Tier",
       "start": "2026-09-15",
-      "end": "2026-12-13",
-      "prize": null,
+      "end": "2026-12-20",
+      "prize": 88,
       "currency": "USD",
       "organizer": "SponQbob",
       "format": "3v3, Round Robin",
@@ -3629,7 +3503,9 @@
       "first": "",
       "second": "",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "8.B Školka": 88.13
+      }
     },
     {
       "id": "Cake Cup/1",
@@ -3765,7 +3641,7 @@
       "tier": "B-Tier",
       "start": "2026-11-20",
       "end": "2026-12-13",
-      "prize": 331,
+      "prize": 759,
       "currency": "USD",
       "organizer": "Mercado del Age",
       "format": "1v1, Round Robin & Single Elimination",
@@ -3774,9 +3650,11 @@
       "region": "Argentina",
       "players": 10,
       "first": "Lucho",
-      "second": "Pela",
+      "second": "Monoz",
       "third": "",
       "prizeByPlayer": {
+        "Lucho": 275.47,
+        "Monoz": 153.04,
         "Capoch": 91.82,
         "Pela": 91.82,
         "Biry": 79.58,
@@ -4912,72 +4790,6 @@
       }
     },
     {
-      "id": "Coma Cup",
-      "name": "Coma Cup",
-      "url": "https://liquipedia.net/ageofempires/Coma_Cup",
-      "tier": "B-Tier",
-      "start": "2023-10-28",
-      "end": "2023-12-20",
-      "prize": null,
-      "currency": "USD",
-      "organizer": "Mununez",
-      "format": "4v4, Round Robin & Single Elimination",
-      "formatType": "team",
-      "type": "Online",
-      "region": "World",
-      "players": null,
-      "first": "Team IamZak",
-      "second": "Team Mo_Tastic",
-      "third": "",
-      "prizeByPlayer": {
-        "Jerry": 0.0,
-        "megap1xeL": 0.0,
-        "ShahMoney": 0.0,
-        "Rogue Wave": 0.0,
-        "avion": 0.0,
-        "coolcat23": 0.0,
-        "Sensar": 0.0,
-        "Firebeer": 0.0,
-        "Kazi": 0.0,
-        "hro_ros": 0.0,
-        "Grinchy Noob": 0.0,
-        "Saps": 0.0,
-        "capramontana": 0.0,
-        "TheVuki": 0.0,
-        "Granny Pumpkinz": 0.0,
-        "Rooster": 0.0,
-        "Roggy": 0.0,
-        "Nach": 0.0,
-        "Fresh To Death": 0.0,
-        "silverstar": 0.0,
-        "salva.dope": 0.0,
-        "DarkDiamonds": 0.0,
-        "Memeluksen": 0.0,
-        "KnightLifeAoC": 0.0,
-        "Gurke": 0.0,
-        "BuLLeT": 0.0,
-        "Ondrej94": 0.0,
-        "Kondor": 0.0,
-        "Tulendeena": 0.0,
-        "Johan": 0.0,
-        "boosthatejohn": 0.0,
-        "Mununez": 0.0,
-        "odemeister": 0.0,
-        "Lewis": 0.0,
-        "Big Tuna": 0.0,
-        "King Marv": 0.0,
-        "RageOfEmpires": 0.0,
-        "Sir Explosive Hopper": 0.0,
-        "Socartes": 0.0,
-        "Rgeadn": 0.0,
-        "Iceland": 0.0,
-        "danger_noodle42": 0.0,
-        "GGOut": 0.0,
-        "Edgar Davids": 0.0,
-        "Brohio": 0.0
-      }
-    },
-    {
       "id": "Coma Cup/1",
       "name": "Coma Cup",
       "url": "https://liquipedia.net/ageofempires/Coma_Cup/1",
@@ -5180,8 +4992,8 @@
       "url": "https://liquipedia.net/ageofempires/Continental_Cup:_The_Nomads",
       "tier": "B-Tier",
       "start": "2026-10-26",
-      "end": "2026-12-13",
-      "prize": 450,
+      "end": "2026-12-03",
+      "prize": null,
       "currency": "USD",
       "organizer": "ScORpIoN",
       "format": "3v3 & 4v4, Double Elimination",
@@ -5192,9 +5004,7 @@
       "first": "Ctrl Alt Defeat",
       "second": "Tacos, Asado and Encebollado",
       "third": "",
-      "prizeByPlayer": {
-        "Ctrl Alt Defeat": 450
-      }
+      "prizeByPlayer": {}
     },
     {
       "id": "Controller Champions",
@@ -6043,7 +5853,7 @@
       "url": "https://liquipedia.net/ageofempires/Códices_del_Templo_México_2026",
       "tier": "B-Tier",
       "start": "2026-10-26",
-      "end": "2026-12-13",
+      "end": "2026-12-20",
       "prize": null,
       "currency": "USD",
       "organizer": "Maztek Clan",
@@ -7196,7 +7006,7 @@
       "region": "CIS",
       "players": 12,
       "first": "Wide",
-      "second": "Lamo",
+      "second": "IAnTaGoNiStI",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -9282,29 +9092,6 @@
         "Biry": 34.03,
         "Lucho": 22.69,
         "Tatengue": 11.34
-      }
-    },
-    {
-      "id": "House of Capricorn",
-      "name": "House of Capricorn",
-      "url": "https://liquipedia.net/ageofempires/House_of_Capricorn",
-      "tier": "C-Tier",
-      "start": "2023-10-01",
-      "end": "2023-12-02",
-      "prize": 55,
-      "currency": "USD",
-      "organizer": "El_Ti_Rex",
-      "format": "1v1, Single Elimination",
-      "formatType": "1v1",
-      "type": "Online",
-      "region": "South America",
-      "players": 16,
-      "first": "Biry",
-      "second": "Lucho",
-      "third": "",
-      "prizeByPlayer": {
-        "Biry": 44.18,
-        "Lucho": 11.04
       }
     },
     {
@@ -13286,26 +13073,6 @@
       }
     },
     {
-      "id": "Nacho Fast Speed",
-      "name": "Nacho Fast Speed",
-      "url": "https://liquipedia.net/ageofempires/Nacho_Fast_Speed",
-      "tier": "A-Tier",
-      "start": "2026-11-30",
-      "end": "2026-12-20",
-      "prize": 10000,
-      "currency": "USD",
-      "organizer": "Nacho_AoE",
-      "format": "1v1",
-      "formatType": "unknown",
-      "type": "Online",
-      "region": "World",
-      "players": 24,
-      "first": "",
-      "second": "",
-      "third": "",
-      "prizeByPlayer": {}
-    },
-    {
       "id": "Nacho's Fast Speed",
       "name": "Nacho's Fast Speed",
       "url": "https://liquipedia.net/ageofempires/Nacho's_Fast_Speed",
@@ -13320,11 +13087,11 @@
       "type": "Online",
       "region": "World",
       "players": 24,
-      "first": "Yo",
-      "second": "Sora Kuma",
+      "first": "Sora Kuma",
+      "second": "Yo",
       "third": "",
       "prizeByPlayer": {
-        "Yo": 10000
+        "Sora Kuma": 10000
       }
     },
     {
@@ -17133,28 +16900,6 @@
       "prizeByPlayer": {}
     },
     {
-      "id": "Sudden Dessaster",
-      "name": "Sudden Dessaster",
-      "url": "https://liquipedia.net/ageofempires/Sudden_Dessaster",
-      "tier": "A-Tier",
-      "start": "2024-03-10",
-      "end": "2024-04-07",
-      "prize": 2500,
-      "currency": "USD",
-      "organizer": "JonSlow",
-      "format": "1v1, Single Elimination, Sudden Death",
-      "formatType": "1v1",
-      "type": "Online",
-      "region": "World",
-      "players": 64,
-      "first": "Yo",
-      "second": "Vinchester",
-      "third": "",
-      "prizeByPlayer": {
-        "Yo": 2500
-      }
-    },
-    {
       "id": "Sudden Dessaster/1",
       "name": "Sudden Dessaster",
       "url": "https://liquipedia.net/ageofempires/Sudden_Dessaster/1",
@@ -18138,11 +17883,11 @@
       "type": "Online",
       "region": "World",
       "players": 80,
-      "first": "Benanji",
-      "second": "Tomate",
+      "first": "Thành Cổ Quảng Trị",
+      "second": "Mentalist",
       "third": "",
       "prizeByPlayer": {
-        "Benanji": 2200
+        "Thành Cổ Quảng Trị": 2200
       }
     },
     {
@@ -18394,7 +18139,7 @@
       "tier": "B-Tier",
       "start": "2026-11-30",
       "end": "2027-01-03",
-      "prize": null,
+      "prize": 30,
       "currency": "USD",
       "organizer": "aeiouswallow",
       "format": "1v1, Single & Double Elimination",
@@ -18402,10 +18147,12 @@
       "type": "Online",
       "region": "Taiwan",
       "players": 41,
-      "first": "游樂比",
-      "second": "被煎的波卡",
+      "first": "Blve",
+      "second": "Kevin10_7414",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "Kevin10_7414": 30.26
+      }
     },
     {
       "id": "Taiwan Open",
@@ -18836,11 +18583,11 @@
       "type": "Online/Offline",
       "region": "Germany",
       "players": 9,
-      "first": "Benanji",
-      "second": "TheViper",
+      "first": "JorDan AoE",
+      "second": "Wean Dinchester",
       "third": "",
       "prizeByPlayer": {
-        "Benanji": 500
+        "JorDan AoE": 500
       }
     },
     {
@@ -19451,11 +19198,11 @@
       "type": "Online",
       "region": "World",
       "players": null,
-      "first": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-      "second": "Team Loris",
+      "first": "WeGoInfantryAndRamAndWin!!!!!",
+      "second": "Feudal Dropouts(TeamLobo)",
       "third": "",
       "prizeByPlayer": {
-        "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)": 200
+        "WeGoInfantryAndRamAndWin!!!!!": 200
       }
     },
     {
@@ -20725,7 +20472,7 @@
       "url": "https://liquipedia.net/ageofempires/Unveiled_Deathmatch",
       "tier": "B-Tier",
       "start": "2026-11-16",
-      "end": "2026-12-13",
+      "end": "2026-12-27",
       "prize": 200,
       "currency": "USD",
       "organizer": "Xardas_AoE",
@@ -20734,11 +20481,11 @@
       "type": "Online",
       "region": "World",
       "players": 16,
-      "first": "FreakinChris",
-      "second": "Spaden",
+      "first": "FreakinAndy",
+      "second": "Ffavorite 1",
       "third": "",
       "prizeByPlayer": {
-        "FreakinChris": 200
+        "FreakinAndy": 200
       }
     },
     {
