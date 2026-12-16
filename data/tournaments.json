@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:41:50.624205+00:00",
+  "generatedAt": "2026-12-16T17:35:57.197284+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -2857,8 +2857,8 @@
       "type": "Online",
       "region": "Belgium",
       "players": 25,
-      "first": "Big Bob",
-      "second": "Tuskyreaver",
+      "first": "V3sk",
+      "second": "Antocalyptica",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -18139,7 +18139,7 @@
       "tier": "B-Tier",
       "start": "2026-11-30",
       "end": "2027-01-03",
-      "prize": 30,
+      "prize": 61,
       "currency": "USD",
       "organizer": "aeiouswallow",
       "format": "1v1, Single & Double Elimination",
@@ -18147,11 +18147,12 @@
       "type": "Online",
       "region": "Taiwan",
       "players": 41,
-      "first": "Blve",
-      "second": "Kevin10_7414",
+      "first": "liang0312",
+      "second": "wakuku",
       "third": "",
       "prizeByPlayer": {
-        "Kevin10_7414": 30.26
+        "Kevin10_7414": 30.26,
+        "wakuku": 30.26
       }
     },
     {
