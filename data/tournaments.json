@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:01:48.050046+00:00",
+  "generatedAt": "2026-12-16T02:41:50.624205+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -17883,11 +17883,11 @@
       "type": "Online",
       "region": "World",
       "players": 80,
-      "first": "Thành Cổ Quảng Trị",
-      "second": "Mentalist",
+      "first": "Mauricioae13",
+      "second": "ThunderboltX",
       "third": "",
       "prizeByPlayer": {
-        "Thành Cổ Quảng Trị": 2200
+        "Mauricioae13": 2200
       }
     },
     {
@@ -20277,19 +20277,19 @@
       "id": "Turkiye Challenge League/3",
       "name": "Turkiye Challenge League 3",
       "url": "https://liquipedia.net/ageofempires/Turkiye_Challenge_League/3",
-      "tier": "C-Tier",
-      "start": "2026-12-14",
+      "tier": "B-Tier",
+      "start": "2026-12-12",
       "end": "2027-01-17",
       "prize": null,
       "currency": "USD",
       "organizer": "YuYa_AoE",
       "format": "League + Single-elimination playoffs",
-      "formatType": "unknown",
+      "formatType": "1v1",
       "type": "Online",
       "region": "Turkey",
       "players": 16,
-      "first": "",
-      "second": "",
+      "first": "alican43",
+      "second": "PIKACHU",
       "third": "",
       "prizeByPlayer": {}
     },
