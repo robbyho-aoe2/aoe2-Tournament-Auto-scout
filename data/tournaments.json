@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:34:01.705318+00:00",
+  "generatedAt": "2026-12-21T15:35:57.667836+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -2642,10 +2642,10 @@
       "second": "Team Pancho",
       "third": "",
       "prizeByPlayer": {
-        "Fudge": 46.968,
-        "BOT Marley": 46.968,
         "Robo": 46.968,
         "Bog Sauce": 46.968,
+        "BOT Marley": 46.968,
+        "Fudge": 46.968,
         "PiG": 46.968
       }
     },
@@ -2863,8 +2863,8 @@
       "type": "Online",
       "region": "Belgium",
       "players": 25,
-      "first": "V3sk",
-      "second": "Antocalyptica",
+      "first": "LiyCoh",
+      "second": "Big Bob",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -5860,7 +5860,7 @@
       "tier": "B-Tier",
       "start": "2026-10-26",
       "end": "2026-12-20",
-      "prize": null,
+      "prize": 504,
       "currency": "USD",
       "organizer": "Maztek Clan",
       "format": "1v1, Round Robin & Single Elimination",
@@ -5868,10 +5868,14 @@
       "type": "Online",
       "region": "Mexico",
       "players": 48,
-      "first": "KingstoNe",
-      "second": "Mauricioae13",
+      "first": "Combito",
+      "second": "KingstoNe",
       "third": "",
-      "prizeByPlayer": {}
+      "prizeByPlayer": {
+        "Combito": 302.54,
+        "KingstoNe": 151.27,
+        "Mauricioae13": 50.42
+      }
     },
     {
       "id": "Cổng VNS/2022",
@@ -13094,7 +13098,7 @@
       "region": "World",
       "players": 24,
       "first": "Liereyy",
-      "second": "Sora Kuma",
+      "second": "Hera",
       "third": "",
       "prizeByPlayer": {
         "Liereyy": 10000
@@ -18145,7 +18149,7 @@
       "tier": "B-Tier",
       "start": "2026-11-30",
       "end": "2027-01-03",
-      "prize": 182,
+      "prize": 242,
       "currency": "USD",
       "organizer": "aeiouswallow",
       "format": "1v1, Single & Double Elimination",
@@ -18158,7 +18162,9 @@
       "third": "",
       "prizeByPlayer": {
         "Kevin10_7414": 30.26,
+        "星空夜羽": 30.26,
         "CharlieLoki": 30.26,
+        "Ning": 30.26,
         "Kw": 30.26,
         "Navvy": 30.26,
         "wakuku": 30.26,
@@ -20299,8 +20305,8 @@
       "type": "Online",
       "region": "Turkey",
       "players": 16,
-      "first": "zankoku",
-      "second": "koteshii",
+      "first": "Dr.Kozmonot",
+      "second": "ABUZER KELLE PAÇACI",
       "third": "",
       "prizeByPlayer": {}
     },

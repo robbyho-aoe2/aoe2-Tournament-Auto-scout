@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:34:01.705318+00:00",
+  "generatedAt": "2026-12-21T15:35:57.667836+00:00",
   "sinceDate": "2020-01-01",
   "games": [
     {
@@ -278527,6 +278527,74 @@
     {
       "tournament": "BELCup 2026",
       "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 6,
+      "format": "1v1",
+      "player1": "LiyCoh",
+      "player2": "Big Bob",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Shu",
+      "map": "Waterloo",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 6,
+      "format": "1v1",
+      "player1": "LiyCoh",
+      "player2": "Big Bob",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Persians",
+      "map": "Verdronken Land",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 6,
+      "format": "1v1",
+      "player1": "LiyCoh",
+      "player2": "Big Bob",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Maya",
+      "civ2": "Mapuche",
+      "map": "Doel",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 6,
+      "format": "1v1",
+      "player1": "LiyCoh",
+      "player2": "Big Bob",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Jurchens",
+      "civ2": "Chinese",
+      "map": "Beringen",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
       "date": "December 8, 2026 - 19:15 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -278785,6 +278853,74 @@
       "date": "2026-11-03",
       "round": 2,
       "format": "1v1",
+      "player1": "Nonkel Pipetios",
+      "player2": "Mighty.Plumber",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Varangians",
+      "map": "Doel",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Nonkel Pipetios",
+      "player2": "Mighty.Plumber",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Koreans",
+      "map": "Elisabetheiland",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Nonkel Pipetios",
+      "player2": "Mighty.Plumber",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Khmer",
+      "civ2": "Saracens",
+      "map": "Parkabdij",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Nonkel Pipetios",
+      "player2": "Mighty.Plumber",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mongols",
+      "civ2": "Tatars",
+      "map": "Waterloo",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 2,
+      "format": "1v1",
       "player1": "The Barbarian",
       "player2": "Kastaar",
       "teammates": [],
@@ -278965,6 +279101,57 @@
       "map": "Parkabdij",
       "mapTypes": [],
       "winner": "2"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jolatis",
+      "player2": "Kastaar",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Poles",
+      "civ2": "Japanese",
+      "map": "Beringen",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jolatis",
+      "player2": "Kastaar",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Berbers",
+      "civ2": "Magyars",
+      "map": "Waterloo",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "BELCup 2026",
+      "tier": "C-Tier",
+      "date": "2026-11-03",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Jolatis",
+      "player2": "Kastaar",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Sicilians",
+      "civ2": "Tupi",
+      "map": "Doel",
+      "mapTypes": [],
+      "winner": "1"
     },
     {
       "tournament": "Baby Cup 2021: Paladins",
@@ -350751,6 +350938,40 @@
       "mapTypes": [
         "open"
       ],
+      "winner": null
+    },
+    {
+      "tournament": "Campeonato Argentino AoE 2026: Promoción 1ra-2da División",
+      "tier": "B-Tier",
+      "date": "2026-12-08",
+      "round": 1,
+      "format": "1v1",
+      "player1": "VarVarus",
+      "player2": "ddx",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Persians",
+      "map": "Immersion",
+      "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "Campeonato Argentino AoE 2026: Promoción 1ra-2da División",
+      "tier": "B-Tier",
+      "date": "2026-12-08",
+      "round": 1,
+      "format": "1v1",
+      "player1": "VarVarus",
+      "player2": "ddx",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bulgarians",
+      "civ2": "Tupi",
+      "map": "Skukuza",
+      "mapTypes": [],
       "winner": null
     },
     {
@@ -550463,6 +550684,143 @@
         "closed"
       ],
       "winner": "2"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Sicilians",
+      "civ2": "Khmer",
+      "map": "Hideout",
+      "mapTypes": [
+        "chaotic",
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Inca",
+      "civ2": "Jurchens",
+      "map": "Steppe",
+      "mapTypes": [
+        "nomad",
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Wei",
+      "civ2": "Malay",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bohemians",
+      "civ2": "Turks",
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Dravidians",
+      "civ2": "Bengalis",
+      "map": "Gold Rush",
+      "mapTypes": [
+        "open",
+        "semi-open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Mapuche",
+      "map": "Atacama",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Códices del Templo México 2026",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 22:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Combito",
+      "player2": "KingstoNe",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Nomad",
+      "mapTypes": [
+        "hybrid",
+        "nomad"
+      ],
+      "winner": null
     },
     {
       "tournament": "Cổng VNS 2022",
@@ -1134311,6 +1134669,266 @@
       "winner": "1"
     },
     {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Italians",
+      "civ2": "Wei",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Aztecs",
+      "civ2": "Inca",
+      "map": "Gold Rush",
+      "mapTypes": [
+        "open",
+        "semi-open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Var",
+      "civ2": "Persians",
+      "map": "Enclosed",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vikings",
+      "civ2": "Koreans",
+      "map": "Migration",
+      "mapTypes": [
+        "hybrid",
+        "water"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Maya",
+      "civ2": "Huns",
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Tupi",
+      "civ2": "Mongols",
+      "map": "Rampart",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mapuche",
+      "civ2": "Portuguese",
+      "map": "Arabian Desert",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Black Forest",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 17:00 {{abbr/GMT}}",
+      "round": 5,
+      "format": "1v1",
+      "player1": "Hera",
+      "player2": "Liereyy",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Fortress",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Lewis",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Turks",
+      "map": "Rampart",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Lewis",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Sicilians",
+      "civ2": "Vietnamese",
+      "map": "Arabian Desert",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Lewis",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Wu",
+      "civ2": "Maya",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Lewis",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Nacho's Fast Speed",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Lewis",
+      "player2": "Sora Kuma",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
       "tournament": "Nations Cup Console",
       "tier": "C-Tier",
       "date": "October 13, 2026",
@@ -1705643,6 +1706261,25 @@
     {
       "tournament": "T90 Titans League 6: Bronze League",
       "tier": "A-Tier",
+      "date": "December 21, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "DeaKer",
+      "player2": "Yukgit",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Bypass",
+      "mapTypes": [
+        "semi-open"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
       "date": "December 03, 2026 - 10:00 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -1706621,6 +1707258,95 @@
     {
       "tournament": "T90 Titans League 6: Bronze League",
       "tier": "A-Tier",
+      "date": "December 21, 2026 - 00:05 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Youpudding",
+      "player2": "Thofou05",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vikings",
+      "civ2": "Georgians",
+      "map": "African River",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 21, 2026 - 00:05 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Youpudding",
+      "player2": "Thofou05",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Romans",
+      "civ2": "Vietnamese",
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 21, 2026 - 00:05 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Youpudding",
+      "player2": "Thofou05",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Koreans",
+      "civ2": "Wu",
+      "map": "Seychelles",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 21, 2026 - 00:05 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Youpudding",
+      "player2": "Thofou05",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Khmer",
+      "civ2": "Inca",
+      "map": "Valley",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 21, 2026 - 00:05 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Youpudding",
+      "player2": "Thofou05",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Italians",
+      "civ2": "Armenians",
+      "map": "Northern Crossings",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
       "date": "December 6, 2026 - 13:00 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
@@ -1707518,6 +1708244,97 @@
       "civ2": null,
       "map": "Reverse Acropolis",
       "mapTypes": [],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 22:30 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "DongHaiDi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Inca",
+      "civ2": "Muisca",
+      "map": "Valley",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 22:30 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "DongHaiDi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bulgarians",
+      "civ2": "Tupi",
+      "map": "Monocle",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 22:30 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "DongHaiDi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Hindustanis",
+      "civ2": "Mapuche",
+      "map": "Reverse Acropolis",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 22:30 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "DongHaiDi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Mudflow",
+      "mapTypes": [
+        "water"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 22:30 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "M0re",
+      "player2": "DongHaiDi",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
       "winner": null
     },
     {
@@ -1709065,6 +1709882,99 @@
       "mapTypes": [
         "open"
       ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Lamo",
+      "player2": "IBUYPOWER",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Ethiopians",
+      "civ2": "Georgians",
+      "map": "Valley",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Lamo",
+      "player2": "IBUYPOWER",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Wu",
+      "civ2": "Magyars",
+      "map": "High Tides",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Lamo",
+      "player2": "IBUYPOWER",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Italians",
+      "map": "Slopes",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Lamo",
+      "player2": "IBUYPOWER",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Mudflow",
+      "mapTypes": [
+        "water"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "T90 Titans League 6: Bronze League",
+      "tier": "A-Tier",
+      "date": "December 20, 2026 - 14:00 {{abbr/GMT}}",
+      "round": 3,
+      "format": "1v1",
+      "player1": "Lamo",
+      "player2": "IBUYPOWER",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Quarry",
+      "mapTypes": [],
       "winner": null
     },
     {
@@ -1724848,13 +1725758,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Jurchens",
+      "civ2": "Spanish",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1724867,13 +1725777,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Wei",
+      "civ2": "Berbers",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1724886,13 +1725796,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Malay",
+      "civ2": "Khmer",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725038,13 +1725948,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Wu",
+      "civ2": "Mongols",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725057,13 +1725967,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Turks",
+      "civ2": "Persians",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725076,13 +1725986,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Poles",
+      "civ2": "Teutons",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725513,13 +1726423,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Magyars",
+      "civ2": "Koreans",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725532,13 +1726442,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Bengalis",
+      "civ2": "Jurchens",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725551,13 +1726461,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Sax",
+      "civ2": "Shu",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725608,13 +1726518,51 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Jurchens",
+      "civ2": "Teutons",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 21, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Rayz",
+      "player2": "LeeChia",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Portuguese",
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 21, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Rayz",
+      "player2": "LeeChia",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bohemians",
+      "civ2": "Sax",
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1725657,10 +1726605,295 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "December 21, 2026 - 12:00 {{abbr/GMT}}",
+      "date": "December 23, 2026 - 12:00 {{abbr/GMT}}",
       "round": 1,
       "format": "1v1",
-      "player1": "Rayz",
+      "player1": "Jian Hei",
+      "player2": "liang0312",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "liang0312",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "liang0312",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "liang0312",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 12:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Jian Hei",
+      "player2": "liang0312",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Taeyoon",
+      "player2": "Tank20089",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Taeyoon",
+      "player2": "Tank20089",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Taeyoon",
+      "player2": "Tank20089",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Taeyoon",
+      "player2": "Tank20089",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "December 23, 2026 - 15:00 {{abbr/GMT}}",
+      "round": 1,
+      "format": "1v1",
+      "player1": "Taeyoon",
+      "player2": "Tank20089",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Rayz",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Rayz",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Rayz",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Rayz",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Blve",
+      "player2": "Rayz",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
       "player2": "LeeChia",
       "teammates": [],
       "team1": null,
@@ -1725676,10 +1726909,67 @@
     {
       "tournament": "Taiwan Arena Clown Cup 6",
       "tier": "B-Tier",
-      "date": "December 21, 2026 - 12:00 {{abbr/GMT}}",
+      "date": "2026-11-30",
       "round": 1,
       "format": "1v1",
-      "player1": "Rayz",
+      "player1": "游樂比",
+      "player2": "LeeChia",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
+      "player2": "LeeChia",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
+      "player2": "LeeChia",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": null,
+      "civ2": null,
+      "map": "Arena",
+      "mapTypes": [
+        "closed"
+      ],
+      "winner": null
+    },
+    {
+      "tournament": "Taiwan Arena Clown Cup 6",
+      "tier": "B-Tier",
+      "date": "2026-11-30",
+      "round": 1,
+      "format": "1v1",
+      "player1": "游樂比",
       "player2": "LeeChia",
       "teammates": [],
       "team1": null,
@@ -1974339,6 +1975629,63 @@
     {
       "tournament": "Turkiye Challenge League 3",
       "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "xdiezingx",
+      "player2": "Fukoti",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Chinese",
+      "civ2": "Huns",
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "xdiezingx",
+      "player2": "Fukoti",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Portuguese",
+      "civ2": "Ethiopians",
+      "map": "Chaos Pit",
+      "mapTypes": [
+        "chaotic"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "xdiezingx",
+      "player2": "Fukoti",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Spanish",
+      "civ2": "Byzantines",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
       "date": "December 18, 2026 - 20:45 {{Abbr/TRT}}",
       "round": 0,
       "format": "1v1",
@@ -1974441,6 +1975788,59 @@
         "open"
       ],
       "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 17:00 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "koteshii",
+      "player2": "FNUL",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Koreans",
+      "civ2": "Bulgarians",
+      "map": "Skukuza",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 17:00 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "koteshii",
+      "player2": "FNUL",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Var",
+      "civ2": "Japanese",
+      "map": "Evasum",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 17:00 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "koteshii",
+      "player2": "FNUL",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Maya",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
     },
     {
       "tournament": "Turkiye Challenge League 3",
@@ -1974557,6 +1975957,63 @@
     {
       "tournament": "Turkiye Challenge League 3",
       "tier": "B-Tier",
+      "date": "December 20, 2026 - 16:15 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "ZinedineZidane",
+      "player2": "xdiezingx",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Sax",
+      "civ2": "Maya",
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 16:15 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "ZinedineZidane",
+      "player2": "xdiezingx",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Wu",
+      "map": "Chaos Pit",
+      "mapTypes": [
+        "chaotic"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 16:15 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "ZinedineZidane",
+      "player2": "xdiezingx",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Ethiopians",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
       "date": "December 19, 2026 - 21:45 {{Abbr/TRT}}",
       "round": 0,
       "format": "1v1",
@@ -1974607,6 +1976064,61 @@
       "civ2": "Lithuanians",
       "map": "African Reed Beds",
       "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 16:15 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Theos",
+      "player2": "Kean",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Armenians",
+      "map": "Skukuza",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 16:15 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Theos",
+      "player2": "Kean",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Persians",
+      "civ2": "Byzantines",
+      "map": "Copenhagen",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 16:15 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Theos",
+      "player2": "Kean",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Inca",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
       "winner": "1"
     },
     {
@@ -1974663,6 +1976175,63 @@
         "open"
       ],
       "winner": "1"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 20:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "ABUZER KELLE PAÇACI",
+      "player2": "Dr.Kozmonot",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Wei",
+      "civ2": "Maya",
+      "map": "Valley",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 20:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "ABUZER KELLE PAÇACI",
+      "player2": "Dr.Kozmonot",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Chinese",
+      "civ2": "Jurchens",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 20:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "ABUZER KELLE PAÇACI",
+      "player2": "Dr.Kozmonot",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Burgundians",
+      "civ2": "Spanish",
+      "map": "Chaos Pit",
+      "mapTypes": [
+        "chaotic"
+      ],
+      "winner": "2"
     },
     {
       "tournament": "Two Pools 2",
@@ -1993166,6 +1994735,129 @@
         "open"
       ],
       "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Chinese",
+      "civ2": "Berbers",
+      "map": "Frisia",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Magyars",
+      "civ2": "Tatars",
+      "map": "Fez",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bengalis",
+      "civ2": "Koreans",
+      "map": "Tidepool",
+      "mapTypes": [],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mongols",
+      "civ2": "Teutons",
+      "map": "Hengehold",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Gurjaras",
+      "civ2": "Malay",
+      "map": "Golden Swamp",
+      "mapTypes": [
+        "hybrid",
+        "open",
+        "semi-open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Celts",
+      "civ2": "Japanese",
+      "map": "Terrace",
+      "mapTypes": [],
+      "winner": "1"
+    },
+    {
+      "tournament": "Unveiled Deathmatch",
+      "tier": "B-Tier",
+      "date": "December 20, 2026 - 18:00 {{abbr/GMT}}",
+      "round": 2,
+      "format": "1v1",
+      "player1": "Zayu",
+      "player2": "True",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Bohemians",
+      "civ2": "Persians",
+      "map": "Acaray",
+      "mapTypes": [],
+      "winner": "2"
     },
     {
       "tournament": "Unveiled Deathmatch",
