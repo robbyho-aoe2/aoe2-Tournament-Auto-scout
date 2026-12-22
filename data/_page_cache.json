@@ -1516209,14 +1516209,14 @@
         "tier": "S-Tier",
         "start": "2027-04-15",
         "end": "2027-04-18",
-        "prize": 50000,
+        "prize": 46000,
         "currency": "USD",
         "organizer": "Fusion Esports League",
         "format": "1v1",
         "formatType": "unknown",
         "type": "Offline",
         "region": "Poland",
-        "players": null,
+        "players": 8,
         "first": "",
         "second": "",
         "third": "",
@@ -2183282,12 +2183282,82 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Wei",
+          "civ2": "Burgundians",
           "map": "Bypass",
           "mapTypes": [
             "semi-open"
           ],
+          "winner": "2"
+        },
+        {
+          "tournament": "T90 Titans League 6: Bronze League",
+          "tier": "A-Tier",
+          "date": "December 21, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "DeaKer",
+          "player2": "Yukgit",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Celts",
+          "civ2": "Muisca",
+          "map": "High Tides",
+          "mapTypes": [
+            "hybrid"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "T90 Titans League 6: Bronze League",
+          "tier": "A-Tier",
+          "date": "December 21, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "DeaKer",
+          "player2": "Yukgit",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Sicilians",
+          "civ2": "Malay",
+          "map": "Monocle",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "T90 Titans League 6: Bronze League",
+          "tier": "A-Tier",
+          "date": "December 21, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "DeaKer",
+          "player2": "Yukgit",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Armenians",
+          "civ2": "Georgians",
+          "map": "Seychelles",
+          "mapTypes": [],
+          "winner": "2"
+        },
+        {
+          "tournament": "T90 Titans League 6: Bronze League",
+          "tier": "A-Tier",
+          "date": "December 21, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "DeaKer",
+          "player2": "Yukgit",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Reverse Acropolis",
+          "mapTypes": [],
           "winner": null
         },
         {
@@ -2248480,10 +2248550,10 @@
         "third": "",
         "prizeByPlayer": {
           "Robo": 46.968,
+          "PiG": 46.968,
           "Bog Sauce": 46.968,
-          "BOT Marley": 46.968,
           "Fudge": 46.968,
-          "PiG": 46.968
+          "BOT Marley": 46.968
         }
       },
       "games": [
@@ -2257729,7 +2257799,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 26, 2026 - 12:00 {{abbr/GMT}}",
           "round": 2,
           "format": "1v1",
           "player1": "Blve",
@@ -2257748,7 +2257818,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 26, 2026 - 12:00 {{abbr/GMT}}",
           "round": 2,
           "format": "1v1",
           "player1": "Blve",
@@ -2257767,7 +2257837,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 26, 2026 - 12:00 {{abbr/GMT}}",
           "round": 2,
           "format": "1v1",
           "player1": "Blve",
@@ -2257786,7 +2257856,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 26, 2026 - 12:00 {{abbr/GMT}}",
           "round": 2,
           "format": "1v1",
           "player1": "Blve",
@@ -2257805,7 +2257875,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 26, 2026 - 12:00 {{abbr/GMT}}",
           "round": 2,
           "format": "1v1",
           "player1": "Blve",
@@ -2257824,7 +2257894,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 25, 2026 - 13:00 {{abbr/GMT}}",
           "round": 1,
           "format": "1v1",
           "player1": "游樂比",
@@ -2257843,7 +2257913,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 25, 2026 - 13:00 {{abbr/GMT}}",
           "round": 1,
           "format": "1v1",
           "player1": "游樂比",
@@ -2257862,7 +2257932,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 25, 2026 - 13:00 {{abbr/GMT}}",
           "round": 1,
           "format": "1v1",
           "player1": "游樂比",
@@ -2257881,7 +2257951,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 25, 2026 - 13:00 {{abbr/GMT}}",
           "round": 1,
           "format": "1v1",
           "player1": "游樂比",
@@ -2257900,7 +2257970,7 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "2026-11-30",
+          "date": "December 25, 2026 - 13:00 {{abbr/GMT}}",
           "round": 1,
           "format": "1v1",
           "player1": "游樂比",
@@ -2273288,6 +2273358,118 @@
           "map": "Valley",
           "mapTypes": [
             "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 21, 2026 - 16:15 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Dr.Kozmonot",
+          "player2": "zankoku",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Jurchens",
+          "civ2": "Celts",
+          "map": "Valley",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 21, 2026 - 16:15 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Dr.Kozmonot",
+          "player2": "zankoku",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Malay",
+          "civ2": "Hindustanis",
+          "map": "Arabia",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 21, 2026 - 16:15 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Dr.Kozmonot",
+          "player2": "zankoku",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Lithuanians",
+          "civ2": "Dravidians",
+          "map": "Copenhagen",
+          "mapTypes": [
+            "hybrid"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 21, 2026 - 18:00 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "ZinedineZidane",
+          "player2": "Maverick_Taha",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Wei",
+          "civ2": "Bulgarians",
+          "map": "Skukuza",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 21, 2026 - 18:00 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "ZinedineZidane",
+          "player2": "Maverick_Taha",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Georgians",
+          "civ2": "Malay",
+          "map": "Arabia",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 21, 2026 - 18:00 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "ZinedineZidane",
+          "player2": "Maverick_Taha",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Tupi",
+          "civ2": "Chinese",
+          "map": "African Clearing",
+          "mapTypes": [
+            "nomad"
           ],
           "winner": "1"
         },
