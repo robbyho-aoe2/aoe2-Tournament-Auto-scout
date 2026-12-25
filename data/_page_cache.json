@@ -2274584,6 +2274584,118 @@
         {
           "tournament": "Turkiye Challenge League 3",
           "tier": "B-Tier",
+          "date": "December 24, 2026 - 18:30 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "ABUZER KELLE PAÇACI",
+          "player2": "FNUL",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Burgundians",
+          "civ2": "Ethiopians",
+          "map": "Valley",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 24, 2026 - 18:30 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "ABUZER KELLE PAÇACI",
+          "player2": "FNUL",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Italians",
+          "civ2": "Magyars",
+          "map": "Arabia",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 24, 2026 - 18:30 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "ABUZER KELLE PAÇACI",
+          "player2": "FNUL",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Huns",
+          "civ2": "Berbers",
+          "map": "African Clearing",
+          "mapTypes": [
+            "nomad"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 24, 2026 - 17:30 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Fukoti",
+          "player2": "Edelreiss",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Dravidians",
+          "civ2": "Japanese",
+          "map": "African Reed Beds",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 24, 2026 - 17:30 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Fukoti",
+          "player2": "Edelreiss",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Huns",
+          "civ2": "Chinese",
+          "map": "African Clearing",
+          "mapTypes": [
+            "nomad"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 24, 2026 - 17:30 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Fukoti",
+          "player2": "Edelreiss",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Byzantines",
+          "civ2": "Khmer",
+          "map": "Arabia",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
           "date": "December 20, 2026 - 20:30 {{Abbr/GMT}}",
           "round": 0,
           "format": "1v1",
