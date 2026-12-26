@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:05:43.510514+00:00",
+  "generatedAt": "2026-12-26T13:21:07.589679+00:00",
   "sinceDate": "2020-01-01",
   "games": [
     {
@@ -1727692,13 +1727692,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Shu",
+      "civ2": "Teutons",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "2"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1727711,13 +1727711,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Italians",
+      "civ2": "Poles",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1727730,13 +1727730,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Hindustanis",
+      "civ2": "Spanish",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "1"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1727749,13 +1727749,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Vietnamese",
+      "civ2": "Ethiopians",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "2"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1727768,13 +1727768,13 @@
       "teammates": [],
       "team1": null,
       "team2": null,
-      "civ1": null,
-      "civ2": null,
+      "civ1": "Jurchens",
+      "civ2": "Khmer",
       "map": "Arena",
       "mapTypes": [
         "closed"
       ],
-      "winner": null
+      "winner": "2"
     },
     {
       "tournament": "Taiwan Arena Clown Cup 6",
@@ -1977284,6 +1977284,63 @@
       "map": "Festa da Pólvora",
       "mapTypes": [],
       "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 25, 2026 - 17:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Theos",
+      "player2": "Patoshiq",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Mapuche",
+      "civ2": "Maya",
+      "map": "Arabia",
+      "mapTypes": [
+        "open"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 25, 2026 - 17:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Theos",
+      "player2": "Patoshiq",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Japanese",
+      "civ2": "Dravidians",
+      "map": "Copenhagen",
+      "mapTypes": [
+        "hybrid"
+      ],
+      "winner": "2"
+    },
+    {
+      "tournament": "Turkiye Challenge League 3",
+      "tier": "B-Tier",
+      "date": "December 25, 2026 - 17:30 {{Abbr/GMT}}",
+      "round": 0,
+      "format": "1v1",
+      "player1": "Theos",
+      "player2": "Patoshiq",
+      "teammates": [],
+      "team1": null,
+      "team2": null,
+      "civ1": "Berbers",
+      "civ2": "Huns",
+      "map": "African Clearing",
+      "mapTypes": [
+        "nomad"
+      ],
+      "winner": "1"
     },
     {
       "tournament": "Turkiye Challenge League 3",
