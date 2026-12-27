@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:21:07.589679+00:00",
+  "generatedAt": "2026-12-27T13:36:44.800881+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -7006,8 +7006,8 @@
       "url": "https://liquipedia.net/ageofempires/Elysium_(tournament)",
       "tier": "B-Tier",
       "start": "2026-11-09",
-      "end": "2026-12-27",
-      "prize": 72,
+      "end": "2026-12-26",
+      "prize": 289,
       "currency": "USD",
       "organizer": "Tralfamador",
       "format": "1v1, Round Robin & Double Elimination",
@@ -7015,10 +7015,12 @@
       "type": "Online",
       "region": "CIS",
       "players": 12,
-      "first": "IAnTaGoNiStI",
-      "second": "OLADUSHEK",
+      "first": "Wide",
+      "second": "IAnTaGoNiStI",
       "third": "",
       "prizeByPlayer": {
+        "Wide": 130.04,
+        "IAnTaGoNiStI": 86.69,
         "OLADUSHEK": 36.12,
         "WaRRioR": 36.12
       }
@@ -10760,6 +10762,26 @@
       "prizeByPlayer": {
         "Biry": 100
       }
+    },
+    {
+      "id": "La Caída del Estandarte/2",
+      "name": "La Caída del Estandarte",
+      "url": "https://liquipedia.net/ageofempires/La_Caída_del_Estandarte/2",
+      "tier": "C-Tier",
+      "start": "2027-01-28",
+      "end": "2027-03-20",
+      "prize": 100,
+      "currency": "USD",
+      "organizer": "NunezKnight",
+      "format": "1v1, Single Elimination",
+      "formatType": "unknown",
+      "type": "Online/Offline",
+      "region": "Argentina",
+      "players": null,
+      "first": "",
+      "second": "",
+      "third": "",
+      "prizeByPlayer": {}
     },
     {
       "id": "La TakaCopa",
@@ -19299,11 +19321,11 @@
       "type": "Online",
       "region": "World",
       "players": null,
-      "first": "WeGoInfantryAndRamAndWin!!!!!",
-      "second": "Feudal Dropouts(TeamLobo)",
+      "first": "Šašek's Nightmare",
+      "second": "Team NeoZz",
       "third": "",
       "prizeByPlayer": {
-        "WeGoInfantryAndRamAndWin!!!!!": 200
+        "Šašek's Nightmare": 200
       }
     },
     {
@@ -20389,8 +20411,8 @@
       "type": "Online",
       "region": "Turkey",
       "players": 16,
-      "first": "Dr.Kozmonot",
-      "second": "ABUZER KELLE PAÇACI",
+      "first": "Ubetnir",
+      "second": "Kean",
       "third": "",
       "prizeByPlayer": {}
     },
@@ -20582,11 +20604,11 @@
       "type": "Online",
       "region": "World",
       "players": 16,
-      "first": "FreakinAndy",
-      "second": "Ffavorite 1",
+      "first": "Frost 9",
+      "second": "FreakinAndy",
       "third": "",
       "prizeByPlayer": {
-        "FreakinAndy": 200
+        "Frost 9": 200
       }
     },
     {
