@@ -2255570,7 +2255570,7 @@
         "tier": "B-Tier",
         "start": "2026-11-30",
         "end": "2027-01-03",
-        "prize": 303,
+        "prize": 363,
         "currency": "USD",
         "organizer": "aeiouswallow",
         "format": "1v1, Single & Double Elimination",
@@ -2255583,6 +2255583,7 @@
         "third": "",
         "prizeByPlayer": {
           "游樂比": 60.52,
+          "Tank20089": 60.52,
           "Kevin10_7414": 30.26,
           "星空夜羽": 30.26,
           "CharlieLoki": 30.26,
@@ -2258265,13 +2258266,51 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Koreans",
+          "civ2": "Poles",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 15:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "Taeyoon",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Wei",
+          "civ2": "Khmer",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 15:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "Taeyoon",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Britons",
+          "civ2": "Ethiopians",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258314,11 +2258353,11 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 27, 2026 - 15:00 {{abbr/GMT}}",
-          "round": 2,
+          "date": "December 30, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 4,
           "format": "1v1",
-          "player1": "Jian Hei",
-          "player2": "Taeyoon",
+          "player1": "Blve",
+          "player2": "Jian Hei",
           "teammates": [],
           "team1": null,
           "team2": null,
@@ -2258333,11 +2258372,68 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 27, 2026 - 15:00 {{abbr/GMT}}",
-          "round": 2,
+          "date": "December 30, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 4,
           "format": "1v1",
-          "player1": "Jian Hei",
-          "player2": "Taeyoon",
+          "player1": "Blve",
+          "player2": "Jian Hei",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Blve",
+          "player2": "Jian Hei",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Blve",
+          "player2": "Jian Hei",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Blve",
+          "player2": "Jian Hei",
           "teammates": [],
           "team1": null,
           "team2": null,
@@ -2258455,13 +2258551,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Italians",
+          "civ2": "Poles",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258471,6 +2258567,82 @@
           "format": "1v1",
           "player1": "liang0312",
           "player2": "Tank20089",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Vietnamese",
+          "civ2": "Muisca",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 1,
+          "format": "1v1",
+          "player1": "liang0312",
+          "player2": "Tank20089",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Aztecs",
+          "civ2": "Malay",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 1,
+          "format": "1v1",
+          "player1": "liang0312",
+          "player2": "Tank20089",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Byzantines",
+          "civ2": "Koreans",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 1,
+          "format": "1v1",
+          "player1": "liang0312",
+          "player2": "Tank20089",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Spanish",
+          "civ2": "Jurchens",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Taeyoon",
+          "player2": "LeeChia",
           "teammates": [],
           "team1": null,
           "team2": null,
@@ -2258485,11 +2258657,11 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 27, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 1,
+          "date": "December 28, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 2,
           "format": "1v1",
-          "player1": "liang0312",
-          "player2": "Tank20089",
+          "player1": "Taeyoon",
+          "player2": "LeeChia",
           "teammates": [],
           "team1": null,
           "team2": null,
@@ -2258504,11 +2258676,11 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 27, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 1,
+          "date": "December 28, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 2,
           "format": "1v1",
-          "player1": "liang0312",
-          "player2": "Tank20089",
+          "player1": "Taeyoon",
+          "player2": "LeeChia",
           "teammates": [],
           "team1": null,
           "team2": null,
@@ -2258523,11 +2258695,125 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 27, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 1,
+          "date": "December 28, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 2,
           "format": "1v1",
-          "player1": "liang0312",
-          "player2": "Tank20089",
+          "player1": "Taeyoon",
+          "player2": "LeeChia",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 14:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Taeyoon",
+          "player2": "LeeChia",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
           "teammates": [],
           "team1": null,
           "team2": null,
@@ -2273683,6 +2273969,131 @@
           "map": "Sunburn",
           "mapTypes": [],
           "winner": null
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Jurchens",
+          "civ2": "Goths",
+          "map": "Frisia",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Koreans",
+          "civ2": "Malay",
+          "map": "Golden Swamp",
+          "mapTypes": [
+            "hybrid",
+            "open",
+            "semi-open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Hindustanis",
+          "civ2": "Cumans",
+          "map": "Hengehold",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Vietnamese",
+          "civ2": "Gurjaras",
+          "map": "Terrace",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Runestones",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Fez",
+          "mapTypes": [],
+          "winner": null
+        },
+        {
+          "tournament": "Unveiled Deathmatch",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 20:30 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "HazZy",
+          "player2": "TwEpY",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Acaray",
+          "mapTypes": [],
+          "winner": null
         }
       ]
     },
@@ -2273734,8 +2274145,8 @@
         "type": "Online",
         "region": "Turkey",
         "players": 16,
-        "first": "Ubetnir",
-        "second": "Kean",
+        "first": "Theos",
+        "second": "AC",
         "third": "",
         "prizeByPlayer": {}
       },
@@ -2275490,6 +2275901,118 @@
             "nomad"
           ],
           "winner": "2"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 18:45 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "koteshii",
+          "player2": "Edelreiss",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Wu",
+          "civ2": "Persians",
+          "map": "African Reed Beds",
+          "mapTypes": [],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 18:45 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "koteshii",
+          "player2": "Edelreiss",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Vietnamese",
+          "civ2": "Mapuche",
+          "map": "African Clearing",
+          "mapTypes": [
+            "nomad"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 18:45 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "koteshii",
+          "player2": "Edelreiss",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Chinese",
+          "civ2": "Khmer",
+          "map": "Arabia",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 18:45 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Theos",
+          "player2": "AC",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Celts",
+          "civ2": "Persians",
+          "map": "Valley",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 18:45 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Theos",
+          "player2": "AC",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Hindustanis",
+          "civ2": "Ethiopians",
+          "map": "Arabia",
+          "mapTypes": [
+            "open"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Turkiye Challenge League 3",
+          "tier": "B-Tier",
+          "date": "December 27, 2026 - 18:45 {{Abbr/GMT}}",
+          "round": 0,
+          "format": "1v1",
+          "player1": "Theos",
+          "player2": "AC",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Burgundians",
+          "civ2": "Lithuanians",
+          "map": "Copenhagen",
+          "mapTypes": [
+            "hybrid"
+          ],
+          "winner": "1"
         }
       ]
     },
@@ -2276638,6 +2277161,29 @@
     },
     "World Cyber Games/2001/Taiwan": {
       "tournament": null,
+      "games": []
+    },
+    "Nano Cup/3": {
+      "tournament": {
+        "id": "Nano Cup/3",
+        "name": "Nano Cup 3",
+        "url": "https://liquipedia.net/ageofempires/Nano_Cup/3",
+        "tier": "C-Tier",
+        "start": "2026-12-27",
+        "end": "TBA",
+        "prize": null,
+        "currency": "USD",
+        "organizer": "GriN",
+        "format": "1v1, Double Elimination",
+        "formatType": "unknown",
+        "type": "Online",
+        "region": "CIS",
+        "players": 26,
+        "first": "",
+        "second": "",
+        "third": "",
+        "prizeByPlayer": {}
+      },
       "games": []
     }
   }
