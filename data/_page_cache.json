@@ -2255570,7 +2255570,7 @@
         "tier": "B-Tier",
         "start": "2026-11-30",
         "end": "2027-01-03",
-        "prize": 363,
+        "prize": 545,
         "currency": "USD",
         "organizer": "aeiouswallow",
         "format": "1v1, Single & Double Elimination",
@@ -2255582,6 +2255582,8 @@
         "second": "SSS66618",
         "third": "",
         "prizeByPlayer": {
+          "Taeyoon": 90.78,
+          "Rayz": 90.78,
           "游樂比": 60.52,
           "Tank20089": 60.52,
           "Kevin10_7414": 30.26,
@@ -2258646,13 +2258648,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Koreans",
+          "civ2": "Britons",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "2"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258665,13 +2258667,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Vietnamese",
+          "civ2": "Italians",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258684,13 +2258686,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Spanish",
+          "civ2": "Khmer",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "2"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258703,13 +2258705,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Jurchens",
+          "civ2": "Hindustanis",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "2"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258741,13 +2258743,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Vietnamese",
+          "civ2": "Italians",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "2"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258756,6 +2258758,82 @@
           "round": 2,
           "format": "1v1",
           "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Khmer",
+          "civ2": "Shu",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Romans",
+          "civ2": "Malay",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Spanish",
+          "civ2": "Ethiopians",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 2,
+          "format": "1v1",
+          "player1": "Rayz",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Koreans",
+          "civ2": "Byzantines",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "LeeChia",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2258771,10 +2258849,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 2,
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
           "format": "1v1",
-          "player1": "Rayz",
+          "player1": "LeeChia",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2258790,10 +2258868,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 2,
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
           "format": "1v1",
-          "player1": "Rayz",
+          "player1": "LeeChia",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2258809,10 +2258887,29 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 28, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 2,
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
           "format": "1v1",
-          "player1": "Rayz",
+          "player1": "LeeChia",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "LeeChia",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2277139,7 +2277236,7 @@
     "La Caída del Estandarte/2": {
       "tournament": {
         "id": "La Caída del Estandarte/2",
-        "name": "La Caída del Estandarte",
+        "name": "La Caída del Estandarte 2",
         "url": "https://liquipedia.net/ageofempires/La_Caída_del_Estandarte/2",
         "tier": "C-Tier",
         "start": "2027-01-28",
@@ -2277170,8 +2277267,8 @@
         "url": "https://liquipedia.net/ageofempires/Nano_Cup/3",
         "tier": "C-Tier",
         "start": "2026-12-27",
-        "end": "TBA",
-        "prize": null,
+        "end": "2026-12-28",
+        "prize": 183,
         "currency": "USD",
         "organizer": "GriN",
         "format": "1v1, Double Elimination",
@@ -2277182,8 +2277279,21 @@
         "first": "",
         "second": "",
         "third": "",
-        "prizeByPlayer": {}
+        "prizeByPlayer": {
+          "IAnTaGoNiStI": 91.33,
+          "DzeDanik": 45.66,
+          "Li 78": 27.39,
+          "Kiritastrich": 18.27
+        }
       },
+      "games": []
+    },
+    "CastleRush Duo Clash/24": {
+      "tournament": null,
+      "games": []
+    },
+    "Vinch Arena/2": {
+      "tournament": null,
       "games": []
     }
   }
