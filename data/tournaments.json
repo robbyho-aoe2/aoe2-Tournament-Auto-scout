@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:40:53.793933+00:00",
+  "generatedAt": "2026-12-31T14:51:14.675591+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3326,6 +3326,26 @@
         "Ryuutaku": 29.54,
         "TheKroks": 29.54
       }
+    },
+    {
+      "id": "Betyár Kupa",
+      "name": "Betyár Kupa",
+      "url": "https://liquipedia.net/ageofempires/Betyár_Kupa",
+      "tier": "B-Tier",
+      "start": "2026-12-30",
+      "end": "2027-03-31",
+      "prize": 356,
+      "currency": "USD",
+      "organizer": "Misplaymaker, Peppsi96, Danager",
+      "format": "4v4, Round Robin & Double Elimination",
+      "formatType": "unknown",
+      "type": "Online",
+      "region": "Hungary",
+      "players": null,
+      "first": "",
+      "second": "",
+      "third": "",
+      "prizeByPlayer": {}
     },
     {
       "id": "Blue Carbon Cup",
@@ -12131,7 +12151,7 @@
       "tier": "C-Tier",
       "start": "2027-01-18",
       "end": "2027-03-28",
-      "prize": 100,
+      "prize": 150,
       "currency": "USD",
       "organizer": "",
       "format": "1v1, Group Stage, Single Elimination",
@@ -18279,7 +18299,7 @@
       "tier": "B-Tier",
       "start": "2026-11-30",
       "end": "2027-01-03",
-      "prize": 545,
+      "prize": 666,
       "currency": "USD",
       "organizer": "aeiouswallow",
       "format": "1v1, Single & Double Elimination",
@@ -18287,10 +18307,11 @@
       "type": "Online",
       "region": "Taiwan",
       "players": 41,
-      "first": "游樂比",
-      "second": "SSS66618",
+      "first": "Blve",
+      "second": "Jian Hei",
       "third": "",
       "prizeByPlayer": {
+        "LeeChia": 121.04,
         "Taeyoon": 90.78,
         "Rayz": 90.78,
         "游樂比": 60.52,
@@ -19350,7 +19371,7 @@
       "region": "World",
       "players": null,
       "first": "Šašek's Nightmare",
-      "second": "Team NeoZz",
+      "second": "The French Americans ( gay )",
       "third": "",
       "prizeByPlayer": {
         "Šašek's Nightmare": 200

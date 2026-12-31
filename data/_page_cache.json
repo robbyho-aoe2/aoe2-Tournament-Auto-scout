@@ -2255570,7 +2255570,7 @@
         "tier": "B-Tier",
         "start": "2026-11-30",
         "end": "2027-01-03",
-        "prize": 545,
+        "prize": 666,
         "currency": "USD",
         "organizer": "aeiouswallow",
         "format": "1v1, Single & Double Elimination",
@@ -2255578,10 +2255578,11 @@
         "type": "Online",
         "region": "Taiwan",
         "players": 41,
-        "first": "游樂比",
-        "second": "SSS66618",
+        "first": "Blve",
+        "second": "Jian Hei",
         "third": "",
         "prizeByPlayer": {
+          "LeeChia": 121.04,
           "Taeyoon": 90.78,
           "Rayz": 90.78,
           "游樂比": 60.52,
@@ -2258363,13 +2258364,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Japanese",
+          "civ2": "Jurchens",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258382,13 +2258383,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Armenians",
+          "civ2": "Portuguese",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258401,13 +2258402,13 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Georgians",
+          "civ2": "Britons",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258838,13 +2258839,70 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Slavs",
+          "civ2": "Shu",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "LeeChia",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Britons",
+          "civ2": "Byzantines",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "LeeChia",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Khmer",
+          "civ2": "Italians",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
+          "round": 3,
+          "format": "1v1",
+          "player1": "LeeChia",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Sax",
+          "civ2": "Wei",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258868,10 +2258926,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 3,
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
           "format": "1v1",
-          "player1": "LeeChia",
+          "player1": "Jian Hei",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2258887,10 +2258945,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 3,
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
           "format": "1v1",
-          "player1": "LeeChia",
+          "player1": "Jian Hei",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2258906,10 +2258964,86 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "December 30, 2026 - 12:00 {{abbr/GMT}}",
-          "round": 3,
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
           "format": "1v1",
-          "player1": "LeeChia",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2261174,7 +2261308,7 @@
         "region": "World",
         "players": null,
         "first": "Šašek's Nightmare",
-        "second": "Team NeoZz",
+        "second": "The French Americans ( gay )",
         "third": "",
         "prizeByPlayer": {}
       },
@@ -2261192,7 +2261326,7 @@
             "Cadora"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Inca",
           "civ2": null,
           "map": "Arena",
@@ -2261214,7 +2261348,7 @@
             "Cadora"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Poles",
           "civ2": null,
           "map": "Arena",
@@ -2261236,7 +2261370,7 @@
             "Kalamalahala"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Vietnamese",
           "civ2": null,
           "map": "Arena",
@@ -2261257,7 +2261391,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Burgundians",
           "civ2": null,
@@ -2261279,7 +2261413,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Malians",
           "civ2": null,
@@ -2261301,7 +2261435,7 @@
             "Loris",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Italians",
           "civ2": null,
@@ -2261324,7 +2261458,7 @@
             "Cadora"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Tatars",
           "civ2": null,
           "map": "Arena",
@@ -2261346,7 +2261480,7 @@
             "Cadora"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Lithuanians",
           "civ2": null,
           "map": "Arena",
@@ -2261368,7 +2261502,7 @@
             "Kalamalahala"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Gurjaras",
           "civ2": null,
           "map": "Arena",
@@ -2261389,7 +2261523,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Hindustanis",
           "civ2": null,
@@ -2261411,7 +2261545,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Turks",
           "civ2": null,
@@ -2261433,7 +2261567,7 @@
             "Loris",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Portuguese",
           "civ2": null,
@@ -2261456,7 +2261590,7 @@
             "Cadora"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Mongols",
           "civ2": null,
           "map": "Arena",
@@ -2261478,7 +2261612,7 @@
             "Cadora"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Burmese",
           "civ2": null,
           "map": "Arena",
@@ -2261500,7 +2261634,7 @@
             "Kalamalahala"
           ],
           "team1": "YumYumYum",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Ethiopians",
           "civ2": null,
           "map": "Arena",
@@ -2261521,7 +2261655,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Jurchens",
           "civ2": null,
@@ -2261543,7 +2261677,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Mapuche",
           "civ2": null,
@@ -2261565,7 +2261699,7 @@
             "Loris",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "YumYumYum",
           "civ1": "Bengalis",
           "civ2": null,
@@ -2262379,7 +2262513,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Italians",
           "civ2": null,
@@ -2262401,7 +2262535,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Slavs",
           "civ2": null,
@@ -2262423,7 +2262557,7 @@
             "NeoZz",
             "con_man1132"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Britons",
           "civ2": null,
@@ -2262446,7 +2262580,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Goths",
           "civ2": null,
           "map": "Arena",
@@ -2262468,7 +2262602,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Romans",
           "civ2": null,
           "map": "Arena",
@@ -2262490,7 +2262624,7 @@
             "diamonds"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Burmese",
           "civ2": null,
           "map": "Arena",
@@ -2262511,7 +2262645,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Ethiopians",
           "civ2": null,
@@ -2262533,7 +2262667,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Hindustanis",
           "civ2": null,
@@ -2262555,7 +2262689,7 @@
             "NeoZz",
             "con_man1132"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Shu",
           "civ2": null,
@@ -2262578,7 +2262712,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Magyars",
           "civ2": null,
           "map": "Arena",
@@ -2262600,7 +2262734,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Gurjaras",
           "civ2": null,
           "map": "Arena",
@@ -2262622,7 +2262756,7 @@
             "diamonds"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Poles",
           "civ2": null,
           "map": "Arena",
@@ -2262643,7 +2262777,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Bengalis",
           "civ2": null,
@@ -2262665,7 +2262799,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Saracens",
           "civ2": null,
@@ -2262687,7 +2262821,7 @@
             "NeoZz",
             "con_man1132"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Georgians",
           "civ2": null,
@@ -2262710,7 +2262844,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Vietnamese",
           "civ2": null,
           "map": "Arena",
@@ -2262732,7 +2262866,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Celts",
           "civ2": null,
           "map": "Arena",
@@ -2262754,7 +2262888,7 @@
             "diamonds"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Byzantines",
           "civ2": null,
           "map": "Arena",
@@ -2264227,7 +2264361,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Burgundians",
           "civ2": null,
@@ -2264249,7 +2264383,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Celts",
           "civ2": null,
@@ -2264271,7 +2264405,7 @@
             "NeoZz",
             "con_man1132"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Shu",
           "civ2": null,
@@ -2264294,7 +2264428,7 @@
             "Mr. Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Vietnamese",
           "civ2": null,
           "map": "Arena",
@@ -2264316,7 +2264450,7 @@
             "Mr. Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Franks",
           "civ2": null,
           "map": "Arena",
@@ -2264338,7 +2264472,7 @@
             "Fost"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Berbers",
           "civ2": null,
           "map": "Arena",
@@ -2264359,7 +2264493,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Portuguese",
           "civ2": null,
@@ -2264381,7 +2264515,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Khmer",
           "civ2": null,
@@ -2264403,7 +2264537,7 @@
             "NeoZz",
             "con_man1132"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Britons",
           "civ2": null,
@@ -2264426,7 +2264560,7 @@
             "Mr. Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Malay",
           "civ2": null,
           "map": "Arena",
@@ -2264448,7 +2264582,7 @@
             "Mr. Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Lithuanians",
           "civ2": null,
           "map": "Arena",
@@ -2264470,7 +2264604,7 @@
             "Fost"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Mapuche",
           "civ2": null,
           "map": "Arena",
@@ -2264491,7 +2264625,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Magyars",
           "civ2": null,
@@ -2264513,7 +2264647,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Japanese",
           "civ2": null,
@@ -2264535,7 +2264669,7 @@
             "NeoZz",
             "con_man1132"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Byzantines",
           "civ2": null,
@@ -2264558,7 +2264692,7 @@
             "Mr. Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Var",
           "civ2": null,
           "map": "Arena",
@@ -2264580,7 +2264714,7 @@
             "Mr. Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Hindustanis",
           "civ2": null,
           "map": "Arena",
@@ -2264602,7 +2264736,7 @@
             "Fost"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Malians",
           "civ2": null,
           "map": "Arena",
@@ -2264610,6 +2264744,402 @@
             "closed"
           ],
           "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Fost",
+          "player2": null,
+          "teammates": [
+            "LobodeLaNieve",
+            "Mr. Adam"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Hindustanis",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "LobodeLaNieve",
+          "player2": null,
+          "teammates": [
+            "Fost",
+            "Mr. Adam"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Koreans",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Mr. Adam",
+          "player2": null,
+          "teammates": [
+            "Fost",
+            "LobodeLaNieve"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Vietnamese",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "crumpet",
+          "player2": null,
+          "teammates": [
+            "zWraithhh",
+            "v"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Romans",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "zWraithhh",
+          "player2": null,
+          "teammates": [
+            "crumpet",
+            "v"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Huns",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "v",
+          "player2": null,
+          "teammates": [
+            "crumpet",
+            "zWraithhh"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Wei",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Fost",
+          "player2": null,
+          "teammates": [
+            "LobodeLaNieve",
+            "Mr. Adam"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Britons",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "LobodeLaNieve",
+          "player2": null,
+          "teammates": [
+            "Fost",
+            "Mr. Adam"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Persians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Mr. Adam",
+          "player2": null,
+          "teammates": [
+            "Fost",
+            "LobodeLaNieve"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Teutons",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "crumpet",
+          "player2": null,
+          "teammates": [
+            "zWraithhh",
+            "v"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Georgians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "zWraithhh",
+          "player2": null,
+          "teammates": [
+            "crumpet",
+            "v"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Dan",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "v",
+          "player2": null,
+          "teammates": [
+            "crumpet",
+            "zWraithhh"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Tatars",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Fost",
+          "player2": null,
+          "teammates": [
+            "LobodeLaNieve",
+            "Mr. Adam"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Italians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "LobodeLaNieve",
+          "player2": null,
+          "teammates": [
+            "Fost",
+            "Mr. Adam"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Dravidians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Mr. Adam",
+          "player2": null,
+          "teammates": [
+            "Fost",
+            "LobodeLaNieve"
+          ],
+          "team1": "Feudal Dropouts(TeamLobo)",
+          "team2": "The Real Clowns",
+          "civ1": "Lithuanians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "crumpet",
+          "player2": null,
+          "teammates": [
+            "zWraithhh",
+            "v"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Ethiopians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "zWraithhh",
+          "player2": null,
+          "teammates": [
+            "crumpet",
+            "v"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Japanese",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 30, 2026 - 20:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "v",
+          "player2": null,
+          "teammates": [
+            "crumpet",
+            "zWraithhh"
+          ],
+          "team1": "The Real Clowns",
+          "team2": "Feudal Dropouts(TeamLobo)",
+          "civ1": "Magyars",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
         },
         {
           "tournament": "The Great Clownage",
@@ -2264623,7 +2265153,7 @@
             "Loris",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Italians",
           "civ2": null,
@@ -2264645,7 +2265175,7 @@
             "Feisty",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Slavs",
           "civ2": null,
@@ -2264667,7 +2265197,7 @@
             "Feisty",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Koreans",
           "civ2": null,
@@ -2264690,7 +2265220,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Georgians",
           "civ2": null,
           "map": "Arena",
@@ -2264712,7 +2265242,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Poles",
           "civ2": null,
           "map": "Arena",
@@ -2264734,7 +2265264,7 @@
             "Benanji"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Dravidians",
           "civ2": null,
           "map": "Arena",
@@ -2264755,7 +2265285,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Mapuche",
           "civ2": null,
@@ -2264777,7 +2265307,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Burgundians",
           "civ2": null,
@@ -2264799,7 +2265329,7 @@
             "Phish 'n' Tofu",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Wu",
           "civ2": null,
@@ -2264822,7 +2265352,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Aztecs",
           "civ2": null,
           "map": "Arena",
@@ -2264844,7 +2265374,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Lithuanians",
           "civ2": null,
           "map": "Arena",
@@ -2264866,7 +2265396,7 @@
             "Benanji"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Portuguese",
           "civ2": null,
           "map": "Arena",
@@ -2264887,7 +2265417,7 @@
             "Loris",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Muisca",
           "civ2": null,
@@ -2264909,7 +2265439,7 @@
             "Feisty",
             "Phish 'n' Tofu"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Franks",
           "civ2": null,
@@ -2264931,7 +2265461,7 @@
             "Feisty",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WeGoInfantryAndRamAndWin!!!!!",
           "civ1": "Tupi",
           "civ2": null,
@@ -2264954,7 +2265484,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Berbers",
           "civ2": null,
           "map": "Arena",
@@ -2264976,7 +2265506,7 @@
             "AAnrrat"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Shu",
           "civ2": null,
           "map": "Arena",
@@ -2264998,7 +2265528,7 @@
             "Benanji"
           ],
           "team1": "WeGoInfantryAndRamAndWin!!!!!",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Byzantines",
           "civ2": null,
           "map": "Arena",
@@ -2265019,7 +2265549,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Hindustanis",
           "civ2": null,
@@ -2265041,7 +2265571,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Ethiopians",
           "civ2": null,
@@ -2265063,7 +2265593,7 @@
             "con_man1132",
             "NeoZz"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Britons",
           "civ2": null,
@@ -2265086,7 +2265616,7 @@
             "Mushu"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Wu",
           "civ2": null,
           "map": "Arena",
@@ -2265108,7 +2265638,7 @@
             "Mushu"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Saracens",
           "civ2": null,
           "map": "Arena",
@@ -2265130,7 +2265660,7 @@
             "zWraithhh"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Vietnamese",
           "civ2": null,
           "map": "Arena",
@@ -2265151,7 +2265681,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Persians",
           "civ2": null,
@@ -2265173,7 +2265703,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Bengalis",
           "civ2": null,
@@ -2265195,7 +2265725,7 @@
             "con_man1132",
             "NeoZz"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Portuguese",
           "civ2": null,
@@ -2265218,7 +2265748,7 @@
             "Mushu"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Cumans",
           "civ2": null,
           "map": "Arena",
@@ -2265240,7 +2265770,7 @@
             "Mushu"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Jurchens",
           "civ2": null,
           "map": "Arena",
@@ -2265262,7 +2265792,7 @@
             "zWraithhh"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Koreans",
           "civ2": null,
           "map": "Arena",
@@ -2265283,7 +2265813,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Teutons",
           "civ2": null,
@@ -2265305,7 +2265835,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Mongols",
           "civ2": null,
@@ -2265327,7 +2265857,7 @@
             "con_man1132",
             "NeoZz"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "The Real Clowns",
           "civ1": "Italians",
           "civ2": null,
@@ -2265350,7 +2265880,7 @@
             "Mushu"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Malians",
           "civ2": null,
           "map": "Arena",
@@ -2265372,7 +2265902,7 @@
             "Mushu"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Franks",
           "civ2": null,
           "map": "Arena",
@@ -2265394,7 +2265924,7 @@
             "zWraithhh"
           ],
           "team1": "The Real Clowns",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Berbers",
           "civ2": null,
           "map": "Arena",
@@ -2265811,7 +2266341,7 @@
             "Loris",
             "Smokealot"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Franks",
           "civ2": null,
@@ -2265833,7 +2266363,7 @@
             "LuxRay",
             "Smokealot"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Koreans",
           "civ2": null,
@@ -2265855,7 +2266385,7 @@
             "LuxRay",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Guj",
           "civ2": null,
@@ -2265878,7 +2266408,7 @@
             "Mr.Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Sax",
           "civ2": null,
           "map": "Arena",
@@ -2265900,7 +2266430,7 @@
             "Mr.Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Burmese",
           "civ2": null,
           "map": "Arena",
@@ -2265922,7 +2266452,7 @@
             "LobodeLaNieve"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Ethiopians",
           "civ2": null,
           "map": "Arena",
@@ -2265943,7 +2266473,7 @@
             "Loris",
             "Smokealot"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Magyars",
           "civ2": null,
@@ -2265965,7 +2266495,7 @@
             "LuxRay",
             "Smokealot"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Mongols",
           "civ2": null,
@@ -2265987,7 +2266517,7 @@
             "LuxRay",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Vietnamese",
           "civ2": null,
@@ -2266010,7 +2266540,7 @@
             "Mr.Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Berbers",
           "civ2": null,
           "map": "Arena",
@@ -2266032,7 +2266562,7 @@
             "Mr.Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Saracens",
           "civ2": null,
           "map": "Arena",
@@ -2266054,7 +2266584,7 @@
             "LobodeLaNieve"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Japanese",
           "civ2": null,
           "map": "Arena",
@@ -2266075,7 +2266605,7 @@
             "Loris",
             "Smokealot"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Jurchens",
           "civ2": null,
@@ -2266097,7 +2266627,7 @@
             "LuxRay",
             "Smokealot"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Dravidians",
           "civ2": null,
@@ -2266119,7 +2266649,7 @@
             "LuxRay",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Feudal Dropouts(TeamLobo)",
           "civ1": "Burmese",
           "civ2": null,
@@ -2266142,7 +2266672,7 @@
             "Mr.Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Mapuche",
           "civ2": null,
           "map": "Arena",
@@ -2266164,7 +2266694,7 @@
             "Mr.Adam"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Persians",
           "civ2": null,
           "map": "Arena",
@@ -2266186,7 +2266716,7 @@
             "LobodeLaNieve"
           ],
           "team1": "Feudal Dropouts(TeamLobo)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Turks",
           "civ2": null,
           "map": "Arena",
@@ -2267395,7 +2267925,7 @@
             "Yuki",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Bengalis",
           "civ2": null,
@@ -2267417,7 +2267947,7 @@
             "Fost",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Hindustanis",
           "civ2": null,
@@ -2267439,7 +2267969,7 @@
             "Fost",
             "Yuki"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Wei",
           "civ2": null,
@@ -2267462,7 +2267992,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Guj",
           "civ2": null,
           "map": "Arena",
@@ -2267484,7 +2268014,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Franks",
           "civ2": null,
           "map": "Arena",
@@ -2267506,7 +2268036,7 @@
             "Klobaska"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Mapuche",
           "civ2": null,
           "map": "Arena",
@@ -2267527,7 +2268057,7 @@
             "Yuki",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Japanese",
           "civ2": null,
@@ -2267549,7 +2268079,7 @@
             "Smokealot",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Lithuanians",
           "civ2": null,
@@ -2267571,7 +2268101,7 @@
             "Smokealot",
             "Yuki"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Mapuche",
           "civ2": null,
@@ -2267594,7 +2268124,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Shu",
           "civ2": null,
           "map": "Arena",
@@ -2267616,7 +2268146,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Bulgarians",
           "civ2": null,
           "map": "Arena",
@@ -2267638,7 +2268168,7 @@
             "Klobaska"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Burmese",
           "civ2": null,
           "map": "Arena",
@@ -2267659,7 +2268189,7 @@
             "Yuki",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Saracens",
           "civ2": null,
@@ -2267681,7 +2268211,7 @@
             "Smokealot",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Var",
           "civ2": null,
@@ -2267703,7 +2268233,7 @@
             "Smokealot",
             "Yuki"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "Šašek's Nightmare",
           "civ1": "Ethiopians",
           "civ2": null,
@@ -2267726,7 +2268256,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Armenians",
           "civ2": null,
           "map": "Arena",
@@ -2267748,7 +2268278,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Burgundians",
           "civ2": null,
           "map": "Arena",
@@ -2267770,7 +2268300,7 @@
             "Klobaska"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Georgians",
           "civ2": null,
           "map": "Arena",
@@ -2267791,7 +2268321,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Vietnamese",
           "civ2": null,
@@ -2267813,7 +2268343,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Khmer",
           "civ2": null,
@@ -2267835,7 +2268365,7 @@
             "Phish 'n' Tofu",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Wu",
           "civ2": null,
@@ -2267858,7 +2268388,7 @@
             "calypso1119"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Dan",
           "civ2": null,
           "map": "Arena",
@@ -2267880,7 +2268410,7 @@
             "calypso1119"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Ethiopians",
           "civ2": null,
           "map": "Arena",
@@ -2267902,7 +2268432,7 @@
             "develement"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Jurchens",
           "civ2": null,
           "map": "Arena",
@@ -2267923,7 +2268453,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Wei",
           "civ2": null,
@@ -2267945,7 +2268475,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Georgians",
           "civ2": null,
@@ -2267967,7 +2268497,7 @@
             "Phish 'n' Tofu",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Tupi",
           "civ2": null,
@@ -2267990,7 +2268520,7 @@
             "calypso1119"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Britons",
           "civ2": null,
           "map": "Arena",
@@ -2268012,7 +2268542,7 @@
             "calypso1119"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Mongols",
           "civ2": null,
           "map": "Arena",
@@ -2268034,7 +2268564,7 @@
             "develement"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Celts",
           "civ2": null,
           "map": "Arena",
@@ -2268055,7 +2268585,7 @@
             "Loris",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Malians",
           "civ2": null,
@@ -2268077,7 +2268607,7 @@
             "Phish 'n' Tofu",
             "Feisty"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Slavs",
           "civ2": null,
@@ -2268099,7 +2268629,7 @@
             "Phish 'n' Tofu",
             "Loris"
           ],
-          "team1": "Team Loris",
+          "team1": "Team Boris",
           "team2": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
           "civ1": "Italians",
           "civ2": null,
@@ -2268122,7 +2268652,7 @@
             "calypso1119"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Portuguese",
           "civ2": null,
           "map": "Arena",
@@ -2268144,7 +2268674,7 @@
             "calypso1119"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Koreans",
           "civ2": null,
           "map": "Arena",
@@ -2268166,7 +2268696,7 @@
             "develement"
           ],
           "team1": "WRX Dr.3AMK1LL3rs v5.5 (Unleashed)",
-          "team2": "Team Loris",
+          "team2": "Team Boris",
           "civ1": "Saracens",
           "civ2": null,
           "map": "Arena",
@@ -2268583,7 +2269113,7 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Šašek's Nightmare",
           "civ1": "Persians",
           "civ2": null,
@@ -2268605,7 +2269135,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Šašek's Nightmare",
           "civ1": "Portuguese",
           "civ2": null,
@@ -2268627,7 +2269157,7 @@
             "con_man1132",
             "NeoZz"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Šašek's Nightmare",
           "civ1": "Britons",
           "civ2": null,
@@ -2268650,7 +2269180,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Poles",
           "civ2": null,
           "map": "Arena",
@@ -2268672,7 +2269202,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Koreans",
           "civ2": null,
           "map": "Arena",
@@ -2268694,7 +2269224,7 @@
             "Klobaska"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Mapuche",
           "civ2": null,
           "map": "Arena",
@@ -2268715,7 +2269245,139 @@
             "NeoZz",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
+          "team2": "Šašek's Nightmare",
+          "civ1": "Romans",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 26, 2026 - 18:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "NeoZz",
+          "player2": null,
+          "teammates": [
+            "con_man1132",
+            "alfa spud"
+          ],
+          "team1": "The French Americans ( gay )",
+          "team2": "Šašek's Nightmare",
+          "civ1": "Burmese",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 26, 2026 - 18:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "alfa spud",
+          "player2": null,
+          "teammates": [
+            "con_man1132",
+            "NeoZz"
+          ],
+          "team1": "The French Americans ( gay )",
+          "team2": "Šašek's Nightmare",
+          "civ1": "Malians",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 26, 2026 - 18:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Antymon",
+          "player2": null,
+          "teammates": [
+            "Klobaska",
+            "v"
+          ],
+          "team1": "Šašek's Nightmare",
+          "team2": "The French Americans ( gay )",
+          "civ1": "Celts",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 26, 2026 - 18:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "Klobaska",
+          "player2": null,
+          "teammates": [
+            "Antymon",
+            "v"
+          ],
+          "team1": "Šašek's Nightmare",
+          "team2": "The French Americans ( gay )",
+          "civ1": "Khmer",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 26, 2026 - 18:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "v",
+          "player2": null,
+          "teammates": [
+            "Antymon",
+            "Klobaska"
+          ],
+          "team1": "Šašek's Nightmare",
+          "team2": "The French Americans ( gay )",
+          "civ1": "Teutons",
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "The Great Clownage",
+          "tier": "C-Tier",
+          "date": "December 26, 2026 - 18:00 {{abbr/GMT}}",
+          "round": 0,
+          "format": "team",
+          "player1": "con_man1132",
+          "player2": null,
+          "teammates": [
+            "NeoZz",
+            "alfa spud"
+          ],
+          "team1": "The French Americans ( gay )",
           "team2": "Šašek's Nightmare",
           "civ1": "Saracens",
           "civ2": null,
@@ -2268737,7 +2269399,7 @@
             "con_man1132",
             "alfa spud"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Šašek's Nightmare",
           "civ1": "Vietnamese",
           "civ2": null,
@@ -2268759,7 +2269421,7 @@
             "con_man1132",
             "NeoZz"
           ],
-          "team1": "Team NeoZz",
+          "team1": "The French Americans ( gay )",
           "team2": "Šašek's Nightmare",
           "civ1": "Bengalis",
           "civ2": null,
@@ -2268782,7 +2269444,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Sicilians",
           "civ2": null,
           "map": "Arena",
@@ -2268804,7 +2269466,7 @@
             "v"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Jurchens",
           "civ2": null,
           "map": "Arena",
@@ -2268826,7 +2269488,7 @@
             "Klobaska"
           ],
           "team1": "Šašek's Nightmare",
-          "team2": "Team NeoZz",
+          "team2": "The French Americans ( gay )",
           "civ1": "Goths",
           "civ2": null,
           "map": "Arena",
@@ -2276371,7 +2277033,7 @@
         "tier": "C-Tier",
         "start": "2027-01-18",
         "end": "2027-03-28",
-        "prize": 100,
+        "prize": 150,
         "currency": "USD",
         "organizer": "",
         "format": "1v1, Group Stage, Single Elimination",
@@ -2277294,6 +2277956,29 @@
     },
     "Vinch Arena/2": {
       "tournament": null,
+      "games": []
+    },
+    "Betyár Kupa": {
+      "tournament": {
+        "id": "Betyár Kupa",
+        "name": "Betyár Kupa",
+        "url": "https://liquipedia.net/ageofempires/Betyár_Kupa",
+        "tier": "B-Tier",
+        "start": "2026-12-30",
+        "end": "2027-03-31",
+        "prize": 356,
+        "currency": "USD",
+        "organizer": "Misplaymaker, Peppsi96, Danager",
+        "format": "4v4, Round Robin & Double Elimination",
+        "formatType": "unknown",
+        "type": "Online",
+        "region": "Hungary",
+        "players": null,
+        "first": "",
+        "second": "",
+        "third": "",
+        "prizeByPlayer": {}
+      },
       "games": []
     }
   }
