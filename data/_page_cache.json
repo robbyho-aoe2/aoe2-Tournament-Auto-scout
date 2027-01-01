@@ -2255570,7 +2255570,7 @@
         "tier": "B-Tier",
         "start": "2026-11-30",
         "end": "2027-01-03",
-        "prize": 666,
+        "prize": 847,
         "currency": "USD",
         "organizer": "aeiouswallow",
         "format": "1v1, Single & Double Elimination",
@@ -2255578,10 +2255578,11 @@
         "type": "Online",
         "region": "Taiwan",
         "players": 41,
-        "first": "Blve",
+        "first": "liang0312",
         "second": "Jian Hei",
         "third": "",
         "prizeByPlayer": {
+          "Jian Hei": 181.56,
           "LeeChia": 121.04,
           "Taeyoon": 90.78,
           "Rayz": 90.78,
@@ -2258934,13 +2258935,108 @@
           "teammates": [],
           "team1": null,
           "team2": null,
-          "civ1": null,
-          "civ2": null,
+          "civ1": "Saracens",
+          "civ2": "Vietnamese",
           "map": "Arena",
           "mapTypes": [
             "closed"
           ],
-          "winner": null
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Koreans",
+          "civ2": "Aztecs",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Italians",
+          "civ2": "Byzantines",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Malay",
+          "civ2": "Khmer",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "1"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Georgians",
+          "civ2": "Bengalis",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 4,
+          "format": "1v1",
+          "player1": "Jian Hei",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": "Poles",
+          "civ2": "Wei",
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": "2"
         },
         {
           "tournament": "Taiwan Arena Clown Cup 6",
@@ -2258964,10 +2259060,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
-          "round": 4,
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
           "format": "1v1",
-          "player1": "Jian Hei",
+          "player1": "Blve",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2258983,10 +2259079,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
-          "round": 4,
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
           "format": "1v1",
-          "player1": "Jian Hei",
+          "player1": "Blve",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2259002,10 +2259098,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
-          "round": 4,
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
           "format": "1v1",
-          "player1": "Jian Hei",
+          "player1": "Blve",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2259021,10 +2259117,10 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
-          "round": 4,
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
           "format": "1v1",
-          "player1": "Jian Hei",
+          "player1": "Blve",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2259040,10 +2259136,48 @@
         {
           "tournament": "Taiwan Arena Clown Cup 6",
           "tier": "B-Tier",
-          "date": "January 01, 2027 - 12:00 {{abbr/GMT}}",
-          "round": 4,
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
           "format": "1v1",
-          "player1": "Jian Hei",
+          "player1": "Blve",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
+          "format": "1v1",
+          "player1": "Blve",
+          "player2": "liang0312",
+          "teammates": [],
+          "team1": null,
+          "team2": null,
+          "civ1": null,
+          "civ2": null,
+          "map": "Arena",
+          "mapTypes": [
+            "closed"
+          ],
+          "winner": null
+        },
+        {
+          "tournament": "Taiwan Arena Clown Cup 6",
+          "tier": "B-Tier",
+          "date": "January 03, 2027 - 12:00 {{abbr/GMT}}",
+          "round": 5,
+          "format": "1v1",
+          "player1": "Blve",
           "player2": "liang0312",
           "teammates": [],
           "team1": null,
@@ -2274896,7 +2275030,7 @@
         "tier": "B-Tier",
         "start": "2026-12-12",
         "end": "2027-01-17",
-        "prize": null,
+        "prize": 39,
         "currency": "USD",
         "organizer": "YuYa_AoE",
         "format": "League + Single-elimination playoffs",
@@ -2274907,7 +2275041,9 @@
         "first": "Theos",
         "second": "AC",
         "third": "",
-        "prizeByPlayer": {}
+        "prizeByPlayer": {
+          "FNUL": 39.04
+        }
       },
       "games": [
         {
