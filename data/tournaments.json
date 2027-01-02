@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:16:50.219718+00:00",
+  "generatedAt": "2027-01-02T14:00:31.590422+00:00",
   "sinceDate": "2020-01-01",
   "tournaments": [
     {
@@ -3334,9 +3334,9 @@
       "tier": "B-Tier",
       "start": "2026-12-30",
       "end": "2027-03-31",
-      "prize": 356,
+      "prize": null,
       "currency": "USD",
-      "organizer": "Misplaymaker, Peppsi96, Danager",
+      "organizer": "Misplaymaker",
       "format": "4v4, Round Robin & Double Elimination",
       "formatType": "unknown",
       "type": "Online",
@@ -19848,7 +19848,7 @@
       "formatType": "unknown",
       "type": "Online",
       "region": "Denmark",
-      "players": null,
+      "players": 50,
       "first": "",
       "second": "",
       "third": "",
